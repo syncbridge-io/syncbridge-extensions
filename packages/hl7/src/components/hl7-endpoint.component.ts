@@ -116,8 +116,12 @@ export class HL7EndpointComponent<
     this.messages?.errors.set(0);
     this.on('message', (message, info) => this._show('in', message, info));
     this.on('send', (message, info) => this._show('out', message, info));
-    this.on('error', () => {
-      this.messages?.errors.set(++this._errors);
+    this.on('error', (error: Error) => {
+      /* In warning once there is one, the last one told beside it */
+      this.messages?.errors.set(++this._errors, {
+        tone: 'warning',
+        hint: error?.message?.slice(0, 500),
+      });
       this._perMinute.errors.add();
       this._renewActivity();
     });

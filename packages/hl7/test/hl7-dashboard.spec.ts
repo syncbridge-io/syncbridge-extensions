@@ -82,5 +82,11 @@ describe('HL7 dashboard', () => {
       text: '1 client · ↓ 2 ↑ 2 msg/min · last ADT^A01 · 1 error',
       tone: 'warning',
     });
+    /* The count in warning, the last error beside it */
+    expect(env.dashboard(app, 'receiver/messages/errors')).toMatchObject({
+      value: 1,
+      tone: 'warning',
+      hint: 'bad frame',
+    });
   });
 });

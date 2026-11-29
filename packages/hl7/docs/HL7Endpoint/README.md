@@ -44,7 +44,7 @@ written at all.
 | Widget           | Id       | Shows                                                                     |
 | ---------------- | -------- | ------------------------------------------------------------------------- |
 | Messages         | `rate`   | Messages a second received and sent, a chart of the last 200 seconds.     |
-| Errors           | `errors` | Errors since the worker started, a warning from the first.                |
+| Errors           | `errors` | Errors since the worker started, a warning from the first, the last error shown beside it.                |
 | Received by type | `types`  | A bar per message type received (`ORU^R01`, `ADT^A01`).                   |
 | Last messages    | `last`   | The last 50 received and sent: direction, type, control ID, an acknowledgment's code (MSA-1), peer. |
 

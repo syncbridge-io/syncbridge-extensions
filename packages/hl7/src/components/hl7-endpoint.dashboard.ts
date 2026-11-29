@@ -24,7 +24,7 @@ export class HL7Dashboard extends DashboardBase {
   })
   declare readonly rate: Widget.Chart;
 
-  @Widget.Stat({ title: 'Errors', thresholds: { warning: 1 } })
+  @Widget.Stat({ title: 'Errors' })
   declare readonly errors: Widget.Stat;
 
   @Widget.Bars({ title: 'Received by type' })

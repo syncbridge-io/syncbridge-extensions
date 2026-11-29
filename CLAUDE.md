@@ -161,6 +161,10 @@ build` is what catches that.
   when another module does, otherwise in `dependencies`. `spm verify` catches an undeclared one.
 - Terminology: "app" (never "applet"), "module", "component"; SyncBridge
   itself is "the engine".
+- Test a module with `@syncbridge/testing` as
+  `packages/builtins/test/virtual-network.spec.ts` and
+  `packages/serialport/test/virtual-serial.spec.ts` do: import it before the
+  module under test.
 
 ## Documenting a module
 
@@ -211,30 +215,15 @@ install, a short example, link to its docs.
 - `"private": true` in a module's `package.json`, beside its
   `publishConfig`, only guards against a stray `npm publish`: rman drops it
   and publishes the module like the others. It keeps nothing out of a release.
-- The first release bumps all eight modules: the published 1.0.x builds are
-  stale against `@syncbridge/common` 2.
+- A rename of this repository needs nothing in the registry: its trusted
+  publisher matches the repository by its GitHub id, not its name.
 
-## State when this repository was started (2026-10-19)
+## History
 
-- The modules were moved here from the platform repository's
-  `packages/extensions`, without history. They are already on npm
-  (`@syncbridge/builtins` 1.0.4, ...), then licensed UNLICENSED.
-- They needed an `@syncbridge/common` newer than npm's 1.1.4; the platform
-  released 2.0.0, and the modules' peer ranges and the root devDependencies
-  follow it.
-- `@syncbridge/net` was folded into `@syncbridge/builtins` (2026-10-20): its
-  components are `@syncbridge/builtins:TcpClient` and so on now. The package
-  is gone, from npm too.
-- The platform's `@syncbridge/testing` tests of the virtual network and
-  serial port moved here: `packages/builtins/test/virtual-network.spec.ts` and
-  `packages/serialport/test/virtual-serial.spec.ts`, with their
-  `_fixtures/echo-ext` / `serial-ext`. They are also the example of how to
-  test a module with `@syncbridge/testing` (import it before the module
-  under test).
-- The repository is public, at `github.com/syncbridge-io/syncbridge-extensions`
-  (renamed from `public-modules` on 2026-10-28, and this directory from
-  `public-modules` to `extensions`). The registry's trusted publisher matches the
-  repository by its GitHub id, not its name, so a rename needs nothing there.
+How the repository started - the modules moved from the platform
+repository, `@syncbridge/net` folded into builtins, the rename from
+`public-modules` - is in
+[docs/decisions/repository-origin.md](docs/decisions/repository-origin.md).
 
 ## graphify
 

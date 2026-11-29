@@ -77,7 +77,11 @@ export class IOBridgeApp extends AppBase {
     } catch (err: any) {
       err.message = `Failed to write data to ${to}: ${err.message}`;
       this._dropped += data.length;
-      this.bridge?.dropped.set(this._dropped);
+      /* In warning once there is one, the last one told beside it */
+      this.bridge?.dropped.set(this._dropped, {
+        tone: 'warning',
+        hint: err.message.slice(0, 500),
+      });
       this.bridge?.lastError.set('error', err.message);
       this._renewActivity();
       this.emit('error', err);

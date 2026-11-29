@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" fill="none" stroke="currentColor" stroke-width="26" stroke-linecap="round" stroke-linejoin="round">
+  <rect x="36" y="56" width="440" height="272" rx="36"/>
+  <path d="M256 328V384M36 416H224M288 416H476"/>
+  <rect x="224" y="384" width="64" height="64" rx="10"/>
+  <text x="256" y="258" text-anchor="middle" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="168" font-weight="900" fill="currentColor" stroke="currentColor" stroke-width="9">HL7</text>
+</svg>

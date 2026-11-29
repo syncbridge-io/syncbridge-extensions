@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" fill="none" stroke="currentColor" stroke-width="26" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M88 320V196C88 103 163 28 256 28S424 103 424 196V320"/>
+  <path d="M40 320H472"/>
+  <path d="M132 232H380M332 184L380 232L332 280"/>
+  <text x="256" y="474" text-anchor="middle" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="122" font-weight="900" fill="currentColor" stroke="currentColor" stroke-width="7">Pinggy</text>
+</svg>

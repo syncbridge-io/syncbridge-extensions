@@ -86,6 +86,21 @@ describe('Kafka dashboard', () => {
     });
     expect(env.dashboard(app, 'producer/kafka/errors')).toMatchObject({
       value: 1,
+      tone: 'warning',
+      hint: 'No leader',
+    });
+    /* A hint is 500 characters at most: a longer error is cut, not refused */
+    (producer.producer as any).send = async () => {
+      throw new Error('x'.repeat(600));
+    };
+    await expect(
+      producer.send({
+        messages: [{ topic: 'invoices', value: Buffer.from('3') }],
+      }),
+    ).rejects.toThrow();
+    expect(env.dashboard(app, 'producer/kafka/errors')).toMatchObject({
+      value: 2,
+      hint: 'x'.repeat(500),
     });
     producer.producer.emit('client:broker:failed', {} as any);
     expect(env.dashboard(app, 'producer/kafka/link')).toMatchObject({

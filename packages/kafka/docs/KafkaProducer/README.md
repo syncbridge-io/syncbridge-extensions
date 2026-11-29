@@ -55,7 +55,7 @@ widgets are not a tab of their own: an app shows those it takes with
 | ----------------- | -------- | ------------------------------------------------------------------- |
 | Brokers           | `link`   | `Not connected` at first; `Connected`; `Disconnected` (a warning) or `Kafka broker failed` (an error). |
 | Messages          | `rate`   | Messages a second sent, a chart of the last 200 seconds.      |
-| Errors            | `errors` | The `error` events and the `send()` calls that failed, since the worker started; a warning from the first.                               |
+| Errors            | `errors` | The `error` events and the `send()` calls that failed, since the worker started; a warning from the first, the last error shown beside it.                               |
 | Messages by topic | `topics` | A bar per topic, the messages sent since the worker started.  |
 
 The rate is counted with the chart's `count()`: summed in the worker and

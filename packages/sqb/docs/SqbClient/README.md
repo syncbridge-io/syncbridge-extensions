@@ -59,7 +59,7 @@ takes with `include`, and the others are not written at all.
 | ------------------ | -------- | ------------------------------------------------------------------- |
 | Database           | `link`   | `Not connected` at first; `Connected to <dialect>` when the connection test passes; `Database connection failed. <error>` (an error) when it fails. It is tested on start, and every 5 seconds once the pool was used. |
 | Queries            | `rate`   | Queries a second, and of them those that failed, a chart of the last 200 seconds. |
-| Errors             | `errors` | The client's errors since the worker started; a warning from the first. |
+| Errors             | `errors` | The client's errors since the worker started; a warning from the first, the last error shown beside it. |
 | Connections in use | `inUse`  | The pool's connections taken and not yet returned.                  |
 
 The rate is counted with the chart's `count()`: summed in the worker and

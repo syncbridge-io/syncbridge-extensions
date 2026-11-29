@@ -28,6 +28,8 @@ describe('SqbClient dashboard', () => {
     expect(env.dashboard(app, 'db/database/inUse')).toMatchObject({ value: 0 });
     expect(env.dashboard(app, 'db/database/errors')).toMatchObject({
       value: 1,
+      tone: 'warning',
+      hint: expect.stringMatching(/missing/),
     });
     env.flushCounts(app);
     expect(env.dashboard(app, 'db/database/rate')).toMatchObject({

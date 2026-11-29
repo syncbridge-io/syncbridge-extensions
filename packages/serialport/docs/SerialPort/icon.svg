@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <path d="M60 92H452C470 92 482 108 478 126L446 254C442 270 428 282 412 282H100C84 282 70 270 66 254L34 126C30 108 42 92 60 92Z" fill="none" stroke="currentColor" stroke-width="26" stroke-linejoin="round"/>
+  <g fill="currentColor"><circle cx="144" cy="150" r="15"/><circle cx="200" cy="150" r="15"/><circle cx="256" cy="150" r="15"/><circle cx="312" cy="150" r="15"/><circle cx="368" cy="150" r="15"/><circle cx="172" cy="218" r="15"/><circle cx="228" cy="218" r="15"/><circle cx="284" cy="218" r="15"/><circle cx="340" cy="218" r="15"/></g>
+  <text x="256" y="474" text-anchor="middle" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="124" font-weight="900" fill="currentColor" stroke="currentColor" stroke-width="7">Serial</text>
+</svg>

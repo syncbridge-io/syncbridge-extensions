@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" fill="none" stroke="currentColor" stroke-width="26" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M196 76L340 140L196 204L52 140Z"/>
+  <path d="M52 216L196 280L340 216"/>
+  <path d="M424 104L478 126V192C478 236 456 266 424 282C392 266 370 236 370 192V126Z"/>
+  <text x="256" y="486" text-anchor="middle" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="132" font-weight="900" fill="currentColor" stroke="currentColor" stroke-width="7">Redis</text>
+</svg>

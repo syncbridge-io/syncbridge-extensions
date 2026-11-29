@@ -1,6 +1,24 @@
 # Changelog
 
-<!-- rman:documented-up-to ec7a763bfbc479a8ba0683fb181ece7a6f0dc331 -->
+<!-- rman:documented-up-to c8ded7b6f979d837eb745fd7457562f26be74d6e -->
+
+## v2026.11.29-1155 (2026-11-29)
+
+### 📚 Documentation
+
+- SyncBridge registry version badges, and coverage of main (8023917)
+- the repository's origin moves from CLAUDE.md to docs/decisions (2b436ab)
+
+### 🧹 Chores
+
+- send coverage to Coveralls from the release, under main (1d9b3b6)
+- the handoff note goes in .claude/local/, which git ignores (f3f3781)
+- syncbuild 2.19, testing 2.7 (root dev common 2.30.1), and the in-range releases of kafka, ngrok and postgrejs (93a0ff0)
+- syncbuild 2.21, which takes component icons (root dev common ^2.32.0) (fc44c26)
+- eslint 10.16, ts-gems 4.0.5, and the in-range releases of hl7v2, sqb and mssql (94a75ca)
+- ts-gems 4.0.6 and postgrejs 3.16.0 (6476bab)
+
+---
 
 ## v2026.11.24-1305 (2026-11-24)
 

@@ -81,8 +81,12 @@ export class KafkaConsumerComponent<
     );
     this.kafka?.link.set('unknown', 'Not connected');
     this.kafka?.errors.set(0);
-    this.on('error', () => {
-      this.kafka?.errors.set(++this._errors);
+    this.on('error', (error: Error) => {
+      /* In warning once there is one, the last one told beside it */
+      this.kafka?.errors.set(++this._errors, {
+        tone: 'warning',
+        hint: error?.message?.slice(0, 500),
+      });
       this._perMinute.failed.add();
       this._renewActivity();
     });

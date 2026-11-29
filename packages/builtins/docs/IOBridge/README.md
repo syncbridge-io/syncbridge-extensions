@@ -57,7 +57,7 @@ property). Its own widgets are in the **Bridge** section:
 | Widget     | Id          | Shows                                                                 |
 | ---------- | ----------- | --------------------------------------------------------------------- |
 | Forwarded  | `forwarded` | Bytes a second passed on each way, `toPeer2` (shown as Peer 1 → Peer 2) and `toPeer1`, a chart of the last 200 seconds. |
-| Dropped    | `dropped`   | Bytes dropped since the worker started, as their write failed; a warning from the first. |
+| Dropped    | `dropped`   | Bytes dropped since the worker started, as their write failed; a warning from the first, the last error shown beside it. |
 | Last error | `lastError` | `No errors`, or the last write failure's message.                     |
 
 Beside them, in the sections **Peer 1** and **Peer 2**, are the peers'

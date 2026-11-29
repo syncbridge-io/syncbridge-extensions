@@ -140,6 +140,8 @@ describe('IOBridgeApp dashboard', () => {
 
     expect(env.dashboard(app, 'bridge/dropped')).toMatchObject({
       value: 'lost'.length,
+      tone: 'warning',
+      hint: expect.stringMatching(/^Failed to write data to peer2: /),
     });
     expect(env.dashboard(app, 'bridge/lastError')).toMatchObject({
       value: {

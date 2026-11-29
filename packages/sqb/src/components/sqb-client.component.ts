@@ -155,7 +155,11 @@ export class SqbClientComponent<
       this._renewActivity();
     });
     client.on('error', (err: Error) => {
-      this.database?.errors.set(++this._errors);
+      /* In warning once there is one, the last one told beside it */
+      this.database?.errors.set(++this._errors, {
+        tone: 'warning',
+        hint: err.message.slice(0, 500),
+      });
       this.database?.rate.count('errors');
       this._perMinute.errors.add();
       this._renewActivity();

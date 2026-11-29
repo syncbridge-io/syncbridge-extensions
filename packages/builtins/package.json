@@ -24,7 +24,7 @@
     "backoff": "^2.5.0",
     "node-events-async": "^1.5.2",
     "socks": "^2.8.11",
-    "ts-gems": "^4.0.4",
+    "ts-gems": "^4.0.6",
     "tslib": "^2.9.1"
   },
   "peerDependencies": {
@@ -48,7 +48,7 @@
     "access": "public"
   },
   "devDependencies": {
-    "@syncbridge/testing": "^2.6.0",
+    "@syncbridge/testing": "^2.7.0",
     "expect": "^30.5.2"
   }
 }

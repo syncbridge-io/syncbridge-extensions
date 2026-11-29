@@ -84,7 +84,7 @@ export class KafkaProducerComponent<
     );
     this.kafka?.link.set('unknown', 'Not connected');
     this.kafka?.errors.set(0);
-    this.on('error', () => this.kafka?.errors.set(++this._errors));
+    this.on('error', (error: Error) => this._countError(error));
     this.on('values-updated', async () => {
       await this._configureProducer();
     });
@@ -221,8 +221,8 @@ export class KafkaProducerComponent<
     let result: ProduceResult;
     try {
       result = await this.producer.send(options);
-    } catch (err) {
-      this.kafka?.errors.set(++this._errors);
+    } catch (err: any) {
+      this._countError(err);
       this._perMinute.failed.add();
       this._renewActivity();
       throw err;
@@ -247,6 +247,14 @@ export class KafkaProducerComponent<
         'failed',
       ),
     );
+  }
+
+  /** In warning once there is one, the last one told beside it */
+  protected _countError(error: Error): void {
+    this.kafka?.errors.set(++this._errors, {
+      tone: 'warning',
+      hint: error?.message?.slice(0, 500),
+    });
   }
 
   /** A message read or written: its rate, and its topic's bar */

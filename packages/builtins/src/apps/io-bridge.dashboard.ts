@@ -25,7 +25,6 @@ export class IOBridgeDashboard extends DashboardBase {
     title: 'Dropped',
     section: 'bridge',
     format: 'bytes',
-    thresholds: { warning: 1 },
   })
   declare readonly dropped: Widget.Stat;
 

@@ -1,7 +1,15 @@
 # Changelog
 
 
-<!-- rman:documented-up-to 807763c11854f1d09fab101003e720fc16f7fe3c -->
+<!-- rman:documented-up-to c8ded7b6f979d837eb745fd7457562f26be74d6e -->
+
+## @syncbridge/serialport@2.3.0 (2026-11-29)
+
+### ✨ Features
+
+- **serialport:** icons for the components, shown on their cards (5becd2b)
+
+---
 
 ## @syncbridge/serialport@2.2.0 (2026-11-12)
 

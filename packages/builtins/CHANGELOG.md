@@ -1,7 +1,21 @@
 # Changelog
 
 
-<!-- rman:documented-up-to ec7a763bfbc479a8ba0683fb181ece7a6f0dc331 -->
+<!-- rman:documented-up-to c8ded7b6f979d837eb745fd7457562f26be74d6e -->
+
+## @syncbridge/builtins@2.5.0 (2026-11-29)
+
+### ✨ Features
+
+- **builtins:** icons for the components, shown on their cards (0e7567b)
+- **builtins:** the error count's warning comes from its tone, with the last error beside it, not from deprecated thresholds (c804e46)
+
+### 🧹 Chores
+
+- eslint 10.16, ts-gems 4.0.5, and the in-range releases of hl7v2, sqb and mssql (94a75ca)
+- ts-gems 4.0.6 and postgrejs 3.16.0 (6476bab)
+
+---
 
 ## @syncbridge/builtins@2.4.0 (2026-11-24)
 

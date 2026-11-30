@@ -1,5 +1,6 @@
 {
   "NgrokTcpClient": {
+    "@extends": "@syncbridge/builtins:IoClient",
     "displayName": "ngrok TCP İstemci Tüneli",
     "description": "ngrok için TCP istemci tüneli (https://ngrok.com)",
     "summary": "Bileşene bir ngrok TCP tüneli açar; böylece uzaktaki bir cihaz ona bağlanabilir. Baytlarını okuyup yazar.",

@@ -1,5 +1,6 @@
 {
   "SerialPort": {
+    "@extends": "@syncbridge/builtins:IoClient",
     "displayName": "Porta serial",
     "description": "Componente de conexão por porta serial",
     "summary": "Abre uma porta serial, reabre-a quando o dispositivo volta e lê e escreve seus bytes.",

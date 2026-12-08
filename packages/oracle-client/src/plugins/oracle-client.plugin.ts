@@ -299,14 +299,28 @@ export class OracleClientPlugin extends PluginBase<OracleClientSettings> {
       );
     const total = Number(response.headers.get('content-length')) || 0;
     let received = 0;
+    /* A status per chunk is thousands for the client's 80 MB, each one sent
+     * to the engine and on to the page: one per whole percent instead, or
+     * one per quarter second when the size is not known */
+    let percent = 0;
+    let toldAt = Date.now();
     const body = Readable.fromWeb(response.body as any);
     body.on('data', (chunk: Buffer) => {
       received += chunk.length;
-      this.host.status.set({
-        state: 'busy',
-        message: 'Downloading',
-        ...(total ? { progress: received / total } : undefined),
-      });
+      if (total) {
+        const now = Math.floor((received / total) * 100);
+        if (now === percent) return;
+        percent = now;
+        this.host.status.set({
+          state: 'busy',
+          message: 'Downloading',
+          progress: percent / 100,
+        });
+        return;
+      }
+      if (Date.now() - toldAt < 250) return;
+      toldAt = Date.now();
+      this.host.status.set({ state: 'busy', message: 'Downloading' });
     });
     await pipeline(body, createWriteStream(target));
   }

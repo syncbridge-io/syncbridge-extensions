@@ -1,3 +1,4 @@
+import { randomBytes } from 'node:crypto';
 import http from 'node:http';
 import AdmZip from 'adm-zip';
 
@@ -5,7 +6,7 @@ import AdmZip from 'adm-zip';
  * An Instant Client package as Oracle's: the client in a directory beside
  * its signature, and `libclntsh.so` a symlink to the versioned library
  */
-export function clientZip(version = '23.9.0.25.07'): Buffer {
+export function clientZip(version = '23.9.0.25.07', padding = 0): Buffer {
   const zip = new AdmZip();
   const [major, minor] = version.split('.');
   const root = `instantclient_${major}_${minor}`;
@@ -18,6 +19,8 @@ export function clientZip(version = '23.9.0.25.07'): Buffer {
   );
   addSymlink(zip, `${root}/libclntsh.so`, `libclntsh.so.${major}.1`);
   zip.addFile(`${root}/network/admin/README`, Buffer.from('tnsnames here'));
+  /* Bytes that do not compress, for a download of many chunks */
+  if (padding) zip.addFile(`${root}/padding.bin`, randomBytes(padding));
   return zip.toBuffer();
 }
 
@@ -36,8 +39,9 @@ export interface ZipServer {
 }
 
 /**
- * Serves the zip at `/client.zip`, garbage at `/garbage.zip` and nothing at
- * anything else - the download's three answers, without reaching Oracle.
+ * Serves the zip at `/client.zip`, and at `/unsized.zip` in pieces with no
+ * content-length, garbage at `/garbage.zip` and nothing at anything else -
+ * the download's answers, without reaching Oracle.
  */
 export async function zipServer(zip: Buffer): Promise<ZipServer> {
   const requests: string[] = [];
@@ -49,6 +53,18 @@ export async function zipServer(zip: Buffer): Promise<ZipServer> {
         'content-length': String(zip.length),
       });
       res.end(zip);
+      return;
+    }
+    if (req.url === '/unsized.zip') {
+      res.writeHead(200, { 'content-type': 'application/zip' });
+      const piece = Math.ceil(zip.length / 4);
+      let at = 0;
+      const next = () => {
+        if (at >= zip.length) return void res.end();
+        res.write(zip.subarray(at, (at += piece)));
+        setTimeout(next, 150);
+      };
+      next();
       return;
     }
     if (req.url === '/garbage.zip') {

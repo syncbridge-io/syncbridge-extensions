@@ -104,6 +104,35 @@ describe('OracleClientPlugin', () => {
     expect(downloading.at(-1)?.progress).toBe(1);
   });
 
+  it('should tell the progress once per whole percent, not per chunk', async () => {
+    await server.close();
+    server = await zipServer(clientZip(undefined, 8 * 1024 * 1024));
+    const p = plugin();
+    await p.activate();
+    await waitFor(() => env.last()?.state === 'ready', 10000);
+    const progress = env.statuses
+      .filter(s => s.message === 'Downloading')
+      .map(s => s.progress!);
+    expect(progress.length).toBeGreaterThan(2);
+    expect(progress.length).toBeLessThanOrEqual(101);
+    expect(progress.at(-1)).toBe(1);
+    /* Each one ahead of the one before */
+    expect(progress.every((v, i) => !i || v > progress[i - 1])).toBe(true);
+  });
+
+  it('should tell a download of unknown size at most every quarter second', async () => {
+    const p = plugin({}, {}, '/unsized.zip');
+    await p.activate();
+    await waitFor(() => env.last()?.state === 'ready', 5000);
+    const downloading = env.statuses.filter(s => s.message === 'Downloading');
+    /* The first, and one per 250 ms of the four pieces 150 ms apart */
+    expect(downloading.length).toBeGreaterThanOrEqual(1);
+    expect(downloading.length).toBeLessThanOrEqual(3);
+    expect(downloading.slice(1).every(s => s.progress === undefined)).toBe(
+      true,
+    );
+  });
+
   it('should download nothing when the license is declined', async () => {
     const p = plugin({}, { choice: 'decline' });
     await p.activate();

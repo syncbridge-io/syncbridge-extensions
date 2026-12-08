@@ -40,8 +40,8 @@ It needs a SyncBridge built on `@syncbridge/plugin-api` 2.2 or newer; that
 and `@syncbridge/common` are peer dependencies, provided by the engine.
 `libaio` belongs to the server - the Docker image carries it, the Linux
 package depends on it - and the plugin says so when it is missing. On
-Ubuntu 24.04 and later it needs a `libaio.so.1` link, made once by the
-admin: see
+Ubuntu 24.04 and later, which has `libaio.so.1t64` alone, the plugin copies
+it beside the client as `libaio.so.1`: see
 [libaio](https://github.com/syncbridge-io/syncbridge-extensions/tree/main/packages/oracle-client/docs/OracleClientPlugin/README.md#ubuntu-2404-and-later).
 
 ## Actions

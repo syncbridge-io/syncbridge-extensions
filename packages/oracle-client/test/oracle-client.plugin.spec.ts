@@ -149,15 +149,33 @@ describe('OracleClientPlugin', () => {
     expect(env.environments).toEqual([]);
   });
 
-  it("should tell the admin the link to make when the host has Ubuntu 24.04's libaio.so.1t64 alone", async () => {
+  it("should copy Ubuntu 24.04's libaio.so.1t64 beside the client as libaio.so.1, and give it to the workers", async () => {
+    const t64 = path.join(dataDirectory, 'host-lib', 'libaio.so.1t64');
+    fs.mkdirSync(path.dirname(t64));
+    fs.writeFileSync(t64, 'libaio');
     const p = plugin();
-    p.libaio = '/usr/lib/x86_64-linux-gnu/libaio.so.1t64';
+    p.libaio = t64;
+    await p.activate();
+    await waitFor(() => env.last()?.state === 'ready');
+    const copy = path.join(p.clientDirectory, 'libaio.so.1');
+    expect(fs.readFileSync(copy, 'utf8')).toBe('libaio');
+    expect(fs.statSync(copy).mode & 0o777).toBe(0o644);
+    expect(env.environments).toEqual([
+      expect.objectContaining({ LD_LIBRARY_PATH: [p.clientDirectory] }),
+    ]);
+  });
+
+  it('should tell the admin the link to make when libaio.so.1t64 cannot be copied', async () => {
+    const p = plugin();
+    /* Found, but not readable to the plugin */
+    p.libaio = path.join(dataDirectory, 'gone', 'libaio.so.1t64');
+    const link = path.join(dataDirectory, 'gone', 'libaio.so.1');
     await p.activate();
     await waitFor(() => env.last()?.state === 'error');
     expect(env.last()?.message).toContain(
-      '"sudo ln -s libaio.so.1t64 /usr/lib/x86_64-linux-gnu/libaio.so.1"',
+      `"sudo ln -s libaio.so.1t64 ${link}"`,
     );
-    /* The plugin changes nothing of the system, nor gives an unloadable client */
+    /* No unloadable client given to the workers */
     expect(env.environments).toEqual([]);
   });
 

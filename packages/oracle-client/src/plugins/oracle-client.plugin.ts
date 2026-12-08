@@ -7,7 +7,12 @@ import { DefineVariable, PluginPermission } from '@syncbridge/common';
 import { Plugin, PluginBase, type PluginHost } from '@syncbridge/plugin-api';
 import { CLIENT_DIR, INSTALL_RECORD, SHARED_DIR } from '../constants.js';
 import { downloadUrlOf } from '../utils/download-url.js';
-import { findLibaio, LIBAIO_MISSING, libaioT64Only } from '../utils/libaio.js';
+import {
+  findLibaio,
+  LIBAIO_MISSING,
+  libaioT64Only,
+  provideLibaio,
+} from '../utils/libaio.js';
 import { unpackClient } from '../utils/unpack.js';
 import { OracleClientSettings } from './oracle-client.variables.js';
 
@@ -171,7 +176,8 @@ export class OracleClientPlugin extends PluginBase<OracleClientSettings> {
 
   /** The client's directory to every worker, and the version on its card */
   protected _give(record: InstallRecord): void {
-    const libaio = this._findLibaio();
+    let libaio = this._findLibaio();
+    if (typeof libaio === 'string') libaio = this._provideLibaio(libaio);
     if (libaio !== true) {
       /* A client the workers cannot load is not given to them */
       const message = libaio ? libaioT64Only(libaio) : LIBAIO_MISSING;
@@ -192,6 +198,20 @@ export class OracleClientPlugin extends PluginBase<OracleClientSettings> {
   /** The host's libaio, which a test plays */
   protected _findLibaio(): boolean | string {
     return findLibaio();
+  }
+
+  /**
+   * Ubuntu 24.04's `libaio.so.1t64` beside the client, as the `libaio.so.1`
+   * it asks for: `true` once there, `t64` back when the copy failed
+   */
+  protected _provideLibaio(t64: string): true | string {
+    try {
+      provideLibaio(t64, this.clientDirectory);
+      return true;
+    } catch (err: any) {
+      this.logger?.error(`Could not copy ${t64} beside the client: ${err}`);
+      return t64;
+    }
   }
 
   /** Downloads and unpacks, one at a time; `source` for the file action */

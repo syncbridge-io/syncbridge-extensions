@@ -165,9 +165,6 @@ export class HL7ClientComponent<
   }
 }
 
-/**
- * @namespace
- */
 export namespace HL7ClientComponent {
   export interface Events extends HL7EndpointComponent.Events {
     connect: [info: AddressInfo];

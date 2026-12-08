@@ -184,9 +184,6 @@ export class HL7ServerComponent<
   }
 }
 
-/**
- * @namespace
- */
 export namespace HL7ServerComponent {
   export interface Events extends HL7EndpointComponent.Events {
     listening: [];

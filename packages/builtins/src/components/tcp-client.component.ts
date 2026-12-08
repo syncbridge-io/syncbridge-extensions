@@ -142,9 +142,6 @@ export class TcpClientComponent<
   }
 }
 
-/**
- * @namespace
- */
 export namespace TcpClientComponent {
   export interface Events extends IoClientBaseComponent.Events {
     connect: [];

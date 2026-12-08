@@ -269,9 +269,6 @@ export class KafkaConsumerComponent<
   }
 }
 
-/**
- * @namespace
- */
 export namespace KafkaConsumerComponent {
   export interface Events extends ComponentBase.Events {
     message: [msg: Message<any, any, any, any>];

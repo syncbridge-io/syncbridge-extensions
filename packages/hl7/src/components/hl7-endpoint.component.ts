@@ -228,9 +228,6 @@ export class HL7EndpointComponent<
   }
 }
 
-/**
- * @namespace
- */
 export namespace HL7EndpointComponent {
   /** The events both emit; the server adds the peer's socket */
   export interface Events extends ComponentBase.Events {

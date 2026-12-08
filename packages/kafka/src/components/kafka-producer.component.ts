@@ -270,9 +270,6 @@ export class KafkaProducerComponent<
   }
 }
 
-/**
- * @namespace
- */
 export namespace KafkaProducerComponent {
   export interface Events extends ComponentBase.Events {
     connect: [];

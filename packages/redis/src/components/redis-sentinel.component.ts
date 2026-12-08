@@ -93,9 +93,6 @@ export class RedisSentinelComponent<
   }
 }
 
-/**
- * @namespace
- */
 export namespace RedisSentinelComponent {
   export interface Events extends RedisComponent.Events {
     connect: [];

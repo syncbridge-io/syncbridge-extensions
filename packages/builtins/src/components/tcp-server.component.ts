@@ -123,9 +123,6 @@ export class TcpServerComponent<
   }
 }
 
-/**
- * @namespace
- */
 export namespace TcpServerComponent {
   export interface Events extends IoServerBaseComponent.Events {}
 

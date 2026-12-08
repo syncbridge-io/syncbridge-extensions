@@ -126,9 +126,6 @@ export class RedisComponent<
   }
 }
 
-/**
- * @namespace
- */
 export namespace RedisComponent {
   export interface Events extends IoClientBaseComponent.Events {
     connect: [];

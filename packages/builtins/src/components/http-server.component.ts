@@ -160,9 +160,6 @@ export class HttpServerComponent<
   }
 }
 
-/**
- * @namespace
- */
 export namespace HttpServerComponent {
   export interface Events extends IoServerBaseComponent.Events {}
 

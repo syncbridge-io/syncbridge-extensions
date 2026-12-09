@@ -34,7 +34,7 @@ takılmamış bir yol da yazılabilir.
 | `stop`         |                | Bileşen durdurulduğu için port kapandığında (dinleyicileri `await` edilir)                                                            |
 | `error`        | `error: Error` | Port bir hata bildirdiğinde                                                                                                           |
 
-Bir `error` bileşenin log'una da yazılır.
+Bir `error` bileşenin günlüğüne da yazılır.
 
 ## Metotlar
 
@@ -45,10 +45,10 @@ Bir `error` bileşenin log'una da yazılır.
 | `connected`   | Özellik: port açıkken true                                                                                                                                       |
 | `peerAddress` | Özellik: `port` ayarı                                                                                                                                            |
 
-## İletişim kaydı
+## İletişim günlüğü
 
 `communication` (`Communication`) kanalı varsayılan olarak kapalıdır ve
-kayıtlarını 14 gün saklar. Profilin kayıt ayarlarından açılır. Kayıtlarda
+kayıtlarını 14 gün saklar. Profilin günlük ayarlarından açılır. Kayıtlarda
 `details`, portun yoludur.
 
 | Olay         | Yön    | Kayıt                                                                                                                                                                                                |
@@ -58,7 +58,7 @@ kayıtlarını 14 gün saklar. Profilin kayıt ayarlarından açılır. Kayıtla
 | `read`       | `in`   | Cihazın gönderdiği baytlar, her `data` olayından                                                                                                                                                     |
 | `write`      | `out`  | `write()`'a verilen baytlar                                                                                                                                                                          |
 
-Bileşen çalışırken bağlantısı kopan bir cihaz durumda ve metin log'unda da
+Bileşen çalışırken bağlantısı kopan bir cihaz durumda ve metin günlüğünde da
 gösterilir.
 
 ## Durum

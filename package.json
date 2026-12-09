@@ -40,7 +40,7 @@
     "@syncbridge/redis": "workspace:*",
     "@syncbridge/serialport": "workspace:*",
     "@syncbridge/sqb": "workspace:*",
-    "@syncbridge/syncbuild": "^2.21.0",
+    "@syncbridge/syncbuild": "^2.22.0",
     "@syncbridge/testing": "^2.8.0",
     "@types/mocha": "^10.0.10",
     "@types/node": "^26.6.11",

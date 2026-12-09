@@ -13,16 +13,16 @@ Bu türde bir slot tanımlayan uygulama, ikisinden birini alabilir.
 `component.on(name, listener)` ile dinleyin. `info`, sunucunun
 `{ address, port }` bilgisidir; `toString()` `address:port` verir.
 
-| Olay       | Argümanlar        | Ne zaman                                                                                                |
-| ---------- | ----------------- | ------------------------------------------------------------------------------------------------------- |
-| `connect`  | `info`            | Bağlantı açıldığında.                                                                                   |
-| `ready`    | `info`            | Alttaki istemci hazır olduğunu bildirdiğinde.                                                           |
-| `close`    | `info`            | Bağlantı kapandığında.                                                                                  |
-| `message`  | `message`, `info` | Bir mesaj alındığında. `message` bir `HL7Message` nesnesidir.                                           |
-| `send`     | `message`, `info` | Bir mesaj gönderildiğinde.                                                                              |
-| `data`     | `data`, `info`    | Ham baytlar alındığında.                                                                                |
-| `transmit` | `data`, `info`    | Ham baytlar yazıldığında. `data` bir `Buffer`'dır. İletişim kaydı bunları `out` kayıtları olarak yazar. |
-| `error`    | `error`, `info`   | Bir hata olduğunda. Reddedilen bir bağlantının mesajı `Connection refused to host:port` olur.           |
+| Olay       | Argümanlar        | Ne zaman                                                                                                  |
+| ---------- | ----------------- | --------------------------------------------------------------------------------------------------------- |
+| `connect`  | `info`            | Bağlantı açıldığında.                                                                                     |
+| `ready`    | `info`            | Alttaki istemci hazır olduğunu bildirdiğinde.                                                             |
+| `close`    | `info`            | Bağlantı kapandığında.                                                                                    |
+| `message`  | `message`, `info` | Bir mesaj alındığında. `message` bir `HL7Message` nesnesidir.                                             |
+| `send`     | `message`, `info` | Bir mesaj gönderildiğinde.                                                                                |
+| `data`     | `data`, `info`    | Ham baytlar alındığında.                                                                                  |
+| `transmit` | `data`, `info`    | Ham baytlar yazıldığında. `data` bir `Buffer`'dır. İletişim günlüğü bunları `out` kayıtları olarak yazar. |
+| `error`    | `error`, `info`   | Bir hata olduğunda. Reddedilen bir bağlantının mesajı `Connection refused to host:port` olur.             |
 
 ## Metotlar
 
@@ -43,9 +43,9 @@ Bu türde bir slot tanımlayan uygulama, ikisinden birini alabilir.
 Gönderme metotlarının hangi hataları fırlattığını hl7v2-net belgelerinde
 bulabilirsiniz.
 
-## İletişim kaydı
+## İletişim günlüğü
 
-`communication` kanalı varsayılan olarak kapalıdır; profilin kayıt
+`communication` kanalı varsayılan olarak kapalıdır; profilin günlük
 ayarlarından açın. Her kayıtta bir `direction`, isteğe bağlı bir `event`,
 `data`, `message` ve `details` (`address:port` biçiminde sunucu) bulunur.
 

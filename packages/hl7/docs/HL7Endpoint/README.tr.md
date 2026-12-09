@@ -24,7 +24,7 @@ slot'u hangi bileşen doldurursa doldursun aynı şekilde işler.
   değişikliklerinde korunur.
 - `connected`, bir karşı uç bağlıyken `true` olur: istemci için sunucu,
   sunucu için en az bir cihaz.
-- `communication` kayıt kanalı; varsayılan olarak kapalıdır.
+- `communication` günlük kanalı; varsayılan olarak kapalıdır.
 - `message`, `send`, `data`, `transmit` ve `error` olayları. Argümanları her
   bileşenin kendi argümanlarıdır. Sunucu, son argüman olarak karşı ucun
   `socket` nesnesini ekler.

@@ -54,9 +54,9 @@ karşı ucun `{ address, port }` bilgisidir; `toString()` adresi verir.
 - `server`, hl7v2-net'in alttaki `HL7Server` nesnesidir. Bileşen başladığında
   ya da ayarları değiştiğinde yenilenir: ona bir referans saklamayın.
 
-## İletişim kaydı
+## İletişim günlüğü
 
-`communication` kanalı varsayılan olarak kapalıdır; profilin kayıt
+`communication` kanalı varsayılan olarak kapalıdır; profilin günlük
 ayarlarından açın. Her kayıtta bir `direction`, isteğe bağlı bir `event`,
 `data`, `message` ve `details` (`address:port` biçiminde karşı uç) bulunur.
 

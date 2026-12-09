@@ -22,7 +22,7 @@ export class PacketCaptureVariables extends IoClientBaseComponent.Variables {
   @DefineVariable({
     label: 'Filter',
     description:
-      'Which frames to capture, as a BPF filter: "udp port 24000". Empty captures every frame. An admin approves the interface and this filter',
+      'Which frames to capture, as a BPF filter: "udp port 24000". Empty captures every frame',
     index: 101,
   })
   declare filter?: string;

@@ -423,7 +423,7 @@
       },
       "filter": {
         "label": "Filtro",
-        "description": "Quais quadros capturar, como filtro BPF: \"udp port 24000\". Vazio captura todos. Um administrador aprova a interface e este filtro"
+        "description": "Quais quadros capturar, como filtro BPF: \"udp port 24000\". Vazio captura todos"
       },
       "promiscuous": {
         "label": "Promíscuo",

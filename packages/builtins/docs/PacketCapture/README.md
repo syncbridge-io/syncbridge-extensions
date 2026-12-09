@@ -6,9 +6,9 @@ captured, and each UDP datagram a frame carries. Use it to listen to devices
 that talk to someone else, such as patient monitors sending to their central
 station, without sitting between them.
 
-The worker holds no privilege. SyncBridge captures for it with `tcpdump`,
-once an admin approved the interface and the filter, and hands the worker
-the capture. The component reads it in plain JavaScript: no native code.
+The worker holds no privilege. SyncBridge captures for it with `tcpdump`
+the interface and the filter of its settings, and hands the worker the
+capture. The component reads it in plain JavaScript: no native code.
 
 It extends [`IoClient`](../guides/io-client.md) of `@syncbridge/builtins`.
 Its class is `PacketCaptureComponent`, its protocol is `pcap`. It declares
@@ -23,16 +23,22 @@ the worker permission `network:capture`.
 | Promiscuous     | on               | Frames addressed to other machines too, as a mirror port carries them. Off: only its own. |
 | Snapshot length | `65535`          | Bytes of each frame kept. A longer frame is cut, and its datagram is lost.                |
 
-A change of any setting restarts the component. A changed interface or
-filter has to be approved again.
+A change of any setting restarts the component.
 
 ## Approval
 
-The capture starts only after an admin approves this interface and this
-filter for the worker, on the worker's page. Until then the component is
-`unhealthy` with the message `Waiting for an admin to approve capturing
-<interface> (<filter>)`, and asks again every 10 seconds: it starts by itself
-once approved.
+A Packet Capture in the worker's configuration needs no approval: choosing
+it there - as an entry of your own or in a slot its app declares - is the
+approval. It captures the interface and the filter of its settings as soon
+as it starts, and again after they change. It has to be turned on, and so
+has every component above it.
+
+A capture that code asks for, with no Packet Capture in the configuration
+showing it, waits for an admin to approve its interface and filter on the
+worker's page. So does every capture on an older SyncBridge. Until then the
+component is `unhealthy` with the message `Waiting for an admin to approve
+capturing <interface> (<filter>)`, and asks again every 10 seconds: it
+starts by itself once approved.
 
 The server needs `tcpdump` and the capabilities to capture. SyncBridge's
 Linux package has both. In Docker, the container needs

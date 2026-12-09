@@ -423,7 +423,7 @@
       },
       "filter": {
         "label": "Filtre",
-        "description": "Hangi frame'lerin yakalanacağı, BPF filtresi olarak: \"udp port 24000\". Boşsa her frame yakalanır. Arayüzü ve bu filtreyi bir yönetici onaylar"
+        "description": "Hangi frame'lerin yakalanacağı, BPF filtresi olarak: \"udp port 24000\". Boşsa her frame yakalanır"
       },
       "promiscuous": {
         "label": "Promiscuous",

@@ -68,7 +68,7 @@ Ethernet'i, bir ya da iki VLAN etiketini, IPv4'ü, IPv6'yı ve UDP'yi çözümle
 Bütün bir datagram olmayanı atlar: başka protokoller, IP parçaları ve
 snapshot uzunluğu yüzünden kesilmiş frame'ler.
 
-## İletişim kaydı
+## İletişim günlüğü
 
 `communication` kanalı varsayılan olarak kapalıdır. `connect`, `disconnect`,
 `read` ve `write` olaylarını alır.

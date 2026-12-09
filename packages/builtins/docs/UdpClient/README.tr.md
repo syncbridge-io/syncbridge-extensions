@@ -49,7 +49,7 @@ Bir broadcast adresine göndermek için bileşenin `socket` nesnesinde
 salt okunur bir `isBroadcastEnabled` vardır. Bu değer `setBroadcast`
 çağrılarını izler.
 
-## İletişim kaydı
+## İletişim günlüğü
 
 `communication` kanalı varsayılan olarak kapalıdır. `connect`, `disconnect`,
 `read` ve `write` olaylarını alır.
@@ -106,5 +106,5 @@ export class DiscoveryApp extends AppBase {
   bind edilir. Ancak ondan sonra veri alır.
 - `host` ve `port` verilirse soket bağlıdır: işletim sistemi ona yalnız o
   adresten gelen datagramları iletir.
-- Sokette bir hata, örneğin başarısız bir bind, log'a yazılır, `error` olarak
+- Sokette bir hata, örneğin başarısız bir bind, günlüğe yazılır, `error` olarak
   yayılır ve bileşeni `unhealthy` yapar.

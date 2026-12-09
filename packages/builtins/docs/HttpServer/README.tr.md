@@ -5,7 +5,7 @@ isteklerini dinler. Bir Node.js `http.Server` oluşturur (TLS ile
 `https.Server`) ve onu uygulamaya `server` olarak verir. İstekleri uygulama
 karşılar: bir `request` dinleyicisi ekler ve yanıt verir. Bileşen şunları
 üstlenir: dinlemek, keep-alive istemciler bağlıyken durmak, TLS ve her
-isteğin ve yanıtın iletişim kaydına yazılması.
+isteğin ve yanıtın iletişim günlüğüne yazılması.
 
 `@syncbridge/builtins` paketinin
 [`IoServer`](../guides/io-server.md)
@@ -43,7 +43,7 @@ this.web.server.on('request', (req, res) => { /* ... */ });
 `"HttpServerComponent" component do not support write operations.` Bir
 isteği kendi `res` nesnesi üzerinden yanıtlayın.
 
-## İletişim kaydı
+## İletişim günlüğü
 
 Bileşen kendi `communication` kanalını tanımlar ve temel sınıfınkinin
 yerine geçer. Açıklaması "The requests it is sent and what it answers",
@@ -72,7 +72,7 @@ yanıtın `response` kaydı olmaz.
 Sunucu dinleyemezse başlatma başarısız olur ve hatası bildirilir.
 
 Sunucu dinlemeye başlayınca bileşen `Http listener started on` ve ardından
-URL'yi log'a yazar.
+URL'yi günlüğe yazar.
 
 ## Örnek
 
@@ -107,6 +107,6 @@ export class WebhookApp extends AppBase {
   başlar.
 - `TcpServer`'ın `socket` seçenekleri ve engelleme listeleri HTTP
   sunucusunun oluşturma seçeneklerine de konur.
-- Başlangıçtaki log satırı adresi şemadan sonra
+- Başlangıçtaki günlük satırı adresi şemadan sonra
   `<bindInterface or localhost>:<port>` olarak gösterir, örneğin
   `http://localhost:8080`.

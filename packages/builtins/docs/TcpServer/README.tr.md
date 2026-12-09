@@ -5,7 +5,7 @@ eder. Bir Node.js `net.Server` oluşturur (TLS açıksa bir `tls.Server`) ve
 onu uygulamanıza `server` olarak verir. Bağlantıları uygulama karşılar.
 Bileşen, uygulamanın tekrar yazmaması gerekenleri ekler: dinlemek, bağlı
 istemciler varken durmak, TLS ve soket seçenekleri, bir IP engelleme
-listesi ve her bağlantının trafiğinin iletişim kaydına yazılması.
+listesi ve her bağlantının trafiğinin iletişim günlüğüne yazılması.
 
 `@syncbridge/builtins` paketinin
 [`IoServer`](../guides/io-server.md)
@@ -63,7 +63,7 @@ Sunucu `_init()` içinde oluşturulur. Bu yüzden bileşen hazırlandıktan sonr
 çağırmak `"TcpServerComponent" component do not support write operations.`
 hatasını fırlatır. Bağlantının soketine yazın.
 
-## İletişim kaydı
+## İletişim günlüğü
 
 `communication` kanalı varsayılan olarak kapalıdır. `connect`, `disconnect`,
 `read` ve `write` olaylarını alır.

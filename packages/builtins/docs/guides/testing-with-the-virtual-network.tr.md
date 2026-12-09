@@ -107,7 +107,7 @@ await env.waitForEvent(app.device!, 'data');
 expect(app.fromDevice).toEqual(['result 42']);
 ```
 
-## İletişim kaydını okumak
+## İletişim günlüğünü okumak
 
 `env.channelLogs(app, 'device/communication')`, `device` bileşeninin
 `communication` kanalına yazdığı kayıtları döndürür. Testte kanallar

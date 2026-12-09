@@ -7,15 +7,16 @@ order: 3
 
 `IoServer` soyut bir bileşendir. Birçok karşı uçtan bağlantı kabul eden
 bileşenlerin temelidir: TCP sunucusu ya da HTTP sunucusu gibi. `data` ve
-`transmit` olaylarını tanımlar ve bunları `communication` kayıt kanalına
+`transmit` olaylarını tanımlar ve bunları `communication` günlük kanalına
 yazar. Ayarı yoktur ve tek başına bir uygulamaya eklenemez.
 
 Sınıfı `IoServerBaseComponent`. Kayıtlı sınıf adı `IoServer`'dır ve
 `abstract` olarak tanımlanmıştır.
 
-[`IoClient`](io-client.md)'tan iki yönden ayrılır. `connect` ve
-`disconnect` olayları ve `peerAddress`'i yoktur, çünkü birçok karşı ucu
-vardır. Bunun yerine her olay ilgili olduğu karşı ucu taşır.
+[`IoClient`](io-client.md)'tan iki yönden ayrılır, çünkü birçok karşı ucu
+vardır. `peerAddress`'i yoktur. Ayrıca her olay ilgili olduğu karşı ucu
+taşır: `connect` ve `disconnect`, bileşenin değil, tek bir bağlantının
+açıldığını ya da kapandığını bildirir.
 
 ## Değişkenler
 
@@ -56,9 +57,9 @@ yanıtına yazar.
 
 Salt okunur bir özellik. Temel sınıfta boş string'dir.
 
-## İletişim kaydı
+## İletişim günlüğü
 
-Bileşen `communication` kayıt kanalını tanımlar (türü `transmit`,
+Bileşen `communication` günlük kanalını tanımlar (türü `transmit`,
 varsayılan olarak kapalı, saklama süresi 14 gün). Temel sınıf iki kayıt
 yazar:
 

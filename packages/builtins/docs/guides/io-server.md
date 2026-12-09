@@ -14,9 +14,10 @@ app by itself.
 The class is `IoServerBaseComponent`. Its registered class name is
 `IoServer`, and it is declared `abstract`.
 
-It differs from [`IoClient`](io-client.md) in two ways. It has no
-`connect` and `disconnect` events and no `peerAddress`, because it has many
-peers. Each event carries the peer it is about instead.
+It differs from [`IoClient`](io-client.md) in two ways, because it has
+many peers. It has no `peerAddress`. And each event carries the peer it is
+about: `connect` and `disconnect` tell that one connection opened or closed,
+not that the component did.
 
 ## Variables
 

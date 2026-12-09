@@ -38,7 +38,7 @@ PEM metnidir ve Node'un `tls.connect()` fonksiyonuna verilir; bkz.
 | `transmit`     | `data: string \| Buffer, peer` | `write()` veri göndermek üzereyken.                                                                         |
 | `error`        | `error: Error`                 | Bir bağlanma denemesi başarısız olduğunda ya da soket bir hata bildirdiğinde.                               |
 
-Bağlantı koptuğunda `disconnect` hatayı taşır. Hata ayrıca log'a yazılır ve
+Bağlantı koptuğunda `disconnect` hatayı taşır. Hata ayrıca günlüğe yazılır ve
 durum mesajı olur.
 
 Reddedilen bir bağlantının mesajı `Connection refused to <address>:<port>`
@@ -61,9 +61,9 @@ Bir getter. Bir soket açık olduğu sürece `true`.
 
 Bir getter. Ayarlardaki `host:port` (boşsa `127.0.0.1` ve `0`).
 
-## İletişim kaydı
+## İletişim günlüğü
 
-`communication` kanalı varsayılan olarak kapalıdır. Onu profilin kayıt
+`communication` kanalı varsayılan olarak kapalıdır. Onu profilin günlük
 ayarlarında açın. Kanal `connect`, `disconnect`, `read` ve `write`
 olaylarını alır.
 

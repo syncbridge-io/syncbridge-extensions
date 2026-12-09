@@ -49,7 +49,7 @@ göndericisine yanıt verir. `host` zorunludur: verilmezse metot
 hatası fırlatır. `port` verilmezse `port` ayarı kullanılır. Gönderme
 çağrısından sonra `transmit` yayar.
 
-## İletişim kaydı
+## İletişim günlüğü
 
 `communication` kanalı varsayılan olarak kapalıdır. `connect`, `disconnect`,
 `read` ve `write` olaylarını alır.
@@ -101,6 +101,6 @@ export class BeaconReaderApp extends AppBase {
 
 - Bileşen, soket bind edilince multicast gruplarına katılır ve broadcast'i
   ayarlar.
-- Sokette bir hata, örneğin başarısız bir bind, log'a yazılır, `error` olarak
+- Sokette bir hata, örneğin başarısız bir bind, günlüğe yazılır, `error` olarak
   yayılır ve bileşeni `unhealthy` yapar. Bir multicast grubuna
   katılamamak ya da broadcast'i açamamak da aynı biçimde bildirilir.

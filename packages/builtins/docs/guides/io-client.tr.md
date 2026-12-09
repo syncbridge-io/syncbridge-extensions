@@ -8,7 +8,7 @@ order: 2
 `IoClient` soyut bir bileşendir. Tek bir karşı uca bağlanan her bileşenin
 temelidir: TCP istemcisi, UDP istemcisi, seri port ya da tünel gibi.
 Uygulamaların bu bileşenlerde kullandığı olayları ve `write()` metodunu
-tanımlar. Bu bileşenlerin trafiğini `communication` kayıt kanalına yazar.
+tanımlar. Bu bileşenlerin trafiğini `communication` günlük kanalına yazar.
 Ayarı yoktur ve tek başına bir uygulamaya eklenemez.
 
 Sınıfı `IoClientBaseComponent`. Kayıtlı sınıf adı `IoClient`'tır ve
@@ -73,12 +73,12 @@ sınıfta `undefined` döndürür. Override edin.
 Salt okunur bir özellik. Temel sınıfta boş string'dir. Alt sınıf bunu
 ayarlar (`'tcp'`, `'udp'`).
 
-## İletişim kaydı
+## İletişim günlüğü
 
-Bileşen `communication` adlı bir kayıt kanalı tanımlar
-(`communicationLog`, türü `transmit`). Trafik, kayıtları hızla büyüttüğü
+Bileşen `communication` adlı bir günlük kanalı tanımlar
+(`communicationLog`, türü `transmit`). Trafik, günlükleri hızla büyüttüğü
 için kanal varsayılan olarak kapalıdır. Saklama süresi 14 gündür. Profilin
-kayıt ayarlarından açın.
+günlük ayarlarından açın.
 
 Temel sınıf şu kayıtları yazar:
 
@@ -245,5 +245,5 @@ ve `host` ile `port` değişkenlerini tanımlar. Temel sınıf `connect`,
 
 - `transmit` dinleyicisi veriyi verildiği gibi alır. Mümkünse bir `Buffer`
   yayın: olayın tipi `Buffer`'dır.
-- `transmit`'i yazmadan önce yayın. Böylece başarısız bir yazma da kayıtta
+- `transmit`'i yazmadan önce yayın. Böylece başarısız bir yazma da günlükte
   görünür. `TcpClient` bu sırayla yapar.

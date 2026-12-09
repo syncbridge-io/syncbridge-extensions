@@ -42,9 +42,9 @@ Yazılamayan veri atılır. Uygulama onu kuyruğa almaz.
 
 ## Olaylar
 
-Uygulama yalnızca `error` yayar, yukarıdaki yazma hataları için. SyncBridge bunu log'a yazar.
+Uygulama yalnızca `error` yayar, yukarıdaki yazma hataları için. SyncBridge bunu günlüğe yazar.
 
-## İletişim kaydı
+## İletişim günlüğü
 
 Uygulama kendine ait kayıt yazmaz. Her uç, kanalı açıksa trafiğini kendi
 `communication` kanalına yazar.

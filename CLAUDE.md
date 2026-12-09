@@ -179,6 +179,14 @@ Marketplace and Console (it is stripped from what servers install):
 - Languages: `name.md` is the package's language (`docsLanguage` in the
   manifest, default `en`); others are `name.tr.md`, `name.pt-BR.md`. All
   languages of a document share its name. This rule never changes.
+- Every page has its Turkish translation beside it (`README.tr.md`): a
+  change to an English page changes its `.tr.md` in the same commit. In
+  it, setting names are the UI's labels from `locales/tr.json`; technical
+  words stay English where the UI keeps them (frame, worker, widget); a log
+  is "günlük" and an entry in it "kayıt", as SyncBridge's own UI says;
+  links keep the English file name, and `#dashboard` anchors are `#pano`.
+  Prettier skips Markdown here: do not run it on a page, it rewrites the
+  code blocks.
 - Optional `sidebar.json` (in `docs/` or `docs/<ClassName>/`) orders and
   titles them; otherwise front matter `title` / `order`.
 - Links are relative inside `docs/`; outside it only http(s) and mailto.

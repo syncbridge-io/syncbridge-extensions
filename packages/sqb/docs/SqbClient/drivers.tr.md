@@ -90,5 +90,5 @@ Node.js 22.12'de `--experimental-sqlite` bayrağı gerekir.
 
 Bileşeni başlatın. Başarısız olursa durumu `unhealthy` olur, mesajı
 `Database connection failed. <reason>` olur. Neden, sürücünün hatasıdır.
-Ardından çalışan SQL'i görmek için `queries` kayıt kanalını açın (bkz.
+Ardından çalışan SQL'i görmek için `queries` günlük kanalını açın (bkz.
 [SqbClient](README.md)).

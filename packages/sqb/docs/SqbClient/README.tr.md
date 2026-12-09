@@ -32,9 +32,9 @@ Bileşenin kendi olayı yoktur. Döndürdüğü istemci şu olayları yayar:
 sonucu saklamaz, her kullanımda `getClient()` çağırır. İstemcinin kendi API'si
 (`execute`, `acquire`, repository'ler) için SQB belgelerine bakın.
 
-## İletişim kaydı
+## İletişim günlüğü
 
-Bileşenin bir kayıt kanalı vardır: `queries` (`Queries`). Varsayılan olarak
+Bileşenin bir günlük kanalı vardır: `queries` (`Queries`). Varsayılan olarak
 kapalıdır ve kayıtlarını 7 gün tutar. Olayları `execute` ve `error`'dur.
 
 | Olay      | Düzey   | Mesaj                                                           | Alanlar                               |
@@ -45,7 +45,7 @@ kapalıdır ve kayıtlarını 7 gün tutar. Olayları `execute` ve `error`'dur.
 Parametreler oldukları gibi yazılır. Saklanmaması gereken veri içerebilirler.
 Kanalın varsayılan olarak kapalı olmasının nedeni budur. Bileşenin logger'ı
 `debug` düzeyindeyse başarısız bir sorgu SQL'i ve parametreleriyle metin
-log'una da yazılır.
+günlüğüne da yazılır.
 
 ## Pano
 
@@ -62,7 +62,7 @@ gösterir, diğerleri hiç yazılmaz.
 
 Hız, grafiğin `count()` metoduyla sayılır. Worker'da toplanır ve saniyede bir
 nokta olarak yazılır; kaç sorgu çalışırsa çalışsın. SQL'in kendisi
-gösterilmez. O, açıksa `queries` kayıt kanalındadır.
+gösterilmez. O, açıksa `queries` günlük kanalındadır.
 
 ```ts
 @App({ displayName: 'Records' })

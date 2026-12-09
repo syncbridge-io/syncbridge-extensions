@@ -488,7 +488,7 @@ importers:
         version: 6.8.2(@sqb/builder@6.8.2(supports-color@8.1.1))(@sqb/connect@6.8.2(@sqb/builder@6.8.2(supports-color@8.1.1))(reflect-metadata@0.2.2)(supports-color@8.1.1))(@sqb/mssql-dialect@6.8.2(@sqb/builder@6.8.2(supports-color@8.1.1)))(mssql@12.8.4(supports-color@8.1.1))
       '@sqb/mysql':
         specifier: '>=6.3.1 <7'
-        version: 6.8.2(@sqb/builder@6.8.2(supports-color@8.1.1))(@sqb/connect@6.8.2(@sqb/builder@6.8.2(supports-color@8.1.1))(reflect-metadata@0.2.2)(supports-color@8.1.1))(@sqb/mysql-dialect@6.8.2(@sqb/builder@6.8.2(supports-color@8.1.1)))(mysql2@3.26.1(@types/node@26.6.11))
+        version: 6.8.2(@sqb/builder@6.8.2(supports-color@8.1.1))(@sqb/connect@6.8.2(@sqb/builder@6.8.2(supports-color@8.1.1))(reflect-metadata@0.2.2)(supports-color@8.1.1))(@sqb/mysql-dialect@6.8.2(@sqb/builder@6.8.2(supports-color@8.1.1)))(mysql2@3.26.4(@types/node@26.6.11))
       '@sqb/oracle':
         specifier: '>=6.3.1 <7'
         version: 6.8.2(@sqb/builder@6.8.2(supports-color@8.1.1))(@sqb/connect@6.8.2(@sqb/builder@6.8.2(supports-color@8.1.1))(reflect-metadata@0.2.2)(supports-color@8.1.1))(@sqb/oracle-dialect@6.8.2(@sqb/builder@6.8.2(supports-color@8.1.1)))(oracledb@26.1.0)
@@ -512,7 +512,7 @@ importers:
         version: 12.8.4(supports-color@8.1.1)
       mysql2:
         specifier: '>=3.24.6 <4'
-        version: 3.26.1(@types/node@26.6.11)
+        version: 3.26.4(@types/node@26.6.11)
       oracledb:
         specifier: '>=7.0.1'
         version: 26.1.0
@@ -2926,8 +2926,8 @@ packages:
     engines: {node: '>=18.19.0'}
     hasBin: true
 
-  mysql2@3.26.1:
-    resolution: {integrity: sha512-oaKGziozCVXn3/UQyGIvtSqdWyjbPx04+7/p9QAWOmPkUVSirQpzYaiT6stQys2dOeakrHvM4q46YUXpmUkt8w==}
+  mysql2@3.26.4:
+    resolution: {integrity: sha512-BNb7IMf9YLc6sQ0atVCRmFPn0khChpsrsFq9OtmMGfOG8FDGHDP9yHrtniXcsrqGNHpI73Ar22VohguFXhC/0w==}
     engines: {node: '>= 8.0'}
     peerDependencies:
       '@types/node': '>= 8'
@@ -3979,44 +3979,31 @@ snapshots:
       '@ngrok/ngrok-win32-ia32-msvc': 1.8.1
       '@ngrok/ngrok-win32-x64-msvc': 1.8.1
 
-  '@node-rs/crc32-android-arm-eabi@1.10.8':
-    optional: true
+  '@node-rs/crc32-android-arm-eabi@1.10.8': {}
 
-  '@node-rs/crc32-android-arm64@1.10.8':
-    optional: true
+  '@node-rs/crc32-android-arm64@1.10.8': {}
 
-  '@node-rs/crc32-darwin-arm64@1.10.8':
-    optional: true
+  '@node-rs/crc32-darwin-arm64@1.10.8': {}
 
-  '@node-rs/crc32-darwin-x64@1.10.8':
-    optional: true
+  '@node-rs/crc32-darwin-x64@1.10.8': {}
 
-  '@node-rs/crc32-freebsd-x64@1.10.8':
-    optional: true
+  '@node-rs/crc32-freebsd-x64@1.10.8': {}
 
-  '@node-rs/crc32-linux-arm-gnueabihf@1.10.8':
-    optional: true
+  '@node-rs/crc32-linux-arm-gnueabihf@1.10.8': {}
 
-  '@node-rs/crc32-linux-arm64-gnu@1.10.8':
-    optional: true
+  '@node-rs/crc32-linux-arm64-gnu@1.10.8': {}
 
-  '@node-rs/crc32-linux-arm64-musl@1.10.8':
-    optional: true
+  '@node-rs/crc32-linux-arm64-musl@1.10.8': {}
 
-  '@node-rs/crc32-linux-x64-gnu@1.10.8':
-    optional: true
+  '@node-rs/crc32-linux-x64-gnu@1.10.8': {}
 
-  '@node-rs/crc32-linux-x64-musl@1.10.8':
-    optional: true
+  '@node-rs/crc32-linux-x64-musl@1.10.8': {}
 
-  '@node-rs/crc32-win32-arm64-msvc@1.10.8':
-    optional: true
+  '@node-rs/crc32-win32-arm64-msvc@1.10.8': {}
 
-  '@node-rs/crc32-win32-ia32-msvc@1.10.8':
-    optional: true
+  '@node-rs/crc32-win32-ia32-msvc@1.10.8': {}
 
-  '@node-rs/crc32-win32-x64-msvc@1.10.8':
-    optional: true
+  '@node-rs/crc32-win32-x64-msvc@1.10.8': {}
 
   '@node-rs/crc32@1.10.8':
     optionalDependencies:
@@ -4033,7 +4020,6 @@ snapshots:
       '@node-rs/crc32-win32-arm64-msvc': 1.10.8
       '@node-rs/crc32-win32-ia32-msvc': 1.10.8
       '@node-rs/crc32-win32-x64-msvc': 1.10.8
-    optional: true
 
   '@node-rs/xxhash-android-arm-eabi@1.7.8':
     optional: true
@@ -4144,7 +4130,7 @@ snapshots:
       ts-gems: 4.0.6
       tslib: 2.9.1
       uid: 2.0.2
-      valgen: 7.0.14
+      valgen: 7.0.15
 
   '@oxc-resolver/binding-android-arm-eabi@11.24.2':
     optional: true
@@ -4445,12 +4431,12 @@ snapshots:
       '@sqb/builder': 6.8.2(supports-color@8.1.1)
       tslib: 2.9.1
 
-  '@sqb/mysql@6.8.2(@sqb/builder@6.8.2(supports-color@8.1.1))(@sqb/connect@6.8.2(@sqb/builder@6.8.2(supports-color@8.1.1))(reflect-metadata@0.2.2)(supports-color@8.1.1))(@sqb/mysql-dialect@6.8.2(@sqb/builder@6.8.2(supports-color@8.1.1)))(mysql2@3.26.1(@types/node@26.6.11))':
+  '@sqb/mysql@6.8.2(@sqb/builder@6.8.2(supports-color@8.1.1))(@sqb/connect@6.8.2(@sqb/builder@6.8.2(supports-color@8.1.1))(reflect-metadata@0.2.2)(supports-color@8.1.1))(@sqb/mysql-dialect@6.8.2(@sqb/builder@6.8.2(supports-color@8.1.1)))(mysql2@3.26.4(@types/node@26.6.11))':
     dependencies:
       '@sqb/builder': 6.8.2(supports-color@8.1.1)
       '@sqb/connect': 6.8.2(@sqb/builder@6.8.2(supports-color@8.1.1))(reflect-metadata@0.2.2)(supports-color@8.1.1)
       '@sqb/mysql-dialect': 6.8.2(@sqb/builder@6.8.2(supports-color@8.1.1))
-      mysql2: 3.26.1(@types/node@26.6.11)
+      mysql2: 3.26.4(@types/node@26.6.11)
       tslib: 2.9.1
 
   '@sqb/oracle-dialect@6.8.2(@sqb/builder@6.8.2(supports-color@8.1.1))':
@@ -6058,7 +6044,7 @@ snapshots:
     transitivePeerDependencies:
       - supports-color
 
-  mysql2@3.26.1(@types/node@26.6.11):
+  mysql2@3.26.4(@types/node@26.6.11):
     dependencies:
       '@types/node': 26.6.11
       aws-ssl-profiles: 1.1.2
@@ -6283,7 +6269,6 @@ snapshots:
   protobufjs@8.8.1:
     dependencies:
       long: 5.3.2
-    optional: true
 
   punycode@2.3.1: {}
 

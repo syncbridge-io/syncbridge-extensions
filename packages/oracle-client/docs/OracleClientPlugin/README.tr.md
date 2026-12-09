@@ -100,7 +100,7 @@ izler. Bu sırada indiremeyen bir sunucu dosyadan kurar.
 | `from-file` | Sunucuda zaten bulunan bir zip'i yoluyla kurar; bkz. [Oracle'a ulaşmadan kurmak](installing-without-oracle.md) |
 | `remove`    | İstemciyi siler ve worker'ların ortamından geri alır. Worker'lar yeniden başlayana kadar istemciyi tutar       |
 
-Bunları yalnızca ayar izni olan bir yönetici çalıştırır. SyncBridge'in log'u
+Bunları yalnızca ayar izni olan bir yönetici çalıştırır. SyncBridge'in günlüğü
 kimin neyi çalıştırdığını gösterir.
 
 ## libaio

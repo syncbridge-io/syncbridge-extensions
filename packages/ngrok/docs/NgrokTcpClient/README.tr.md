@@ -20,13 +20,13 @@ adresi yoksa kullanın.
 
 Bileşen en son bağlantıyı kullanır: yeni bir bağlantı gelince öncekinden
 artık okumaz, ona yazmaz. Adresi almak için `peerAddress` değerini okuyun ya
-da bileşenin log'unda bulun (`Ngrok tunnel connected: ...`).
+da bileşenin günlüğünde bulun (`Ngrok tunnel connected: ...`).
 
 ## Kimlik doğrulama token'ı
 
 Tünel için bir ngrok hesabı gerekir. ngrok paneline giriş yapın. `Your
 Authtoken` sayfasından token'ı kopyalayın ve `authToken` ayarına yazın.
-Token gizli bir bilgidir: kaynak kontrolüne koymayın, log'lara yazdırmayın. TCP
+Token gizli bir bilgidir: kaynak kontrolüne koymayın, günlüklere yazdırmayın. TCP
 endpoint'leri her ngrok planında yoktur; gereksinimler ngrok
 dokümantasyonunda yazar.
 
@@ -52,10 +52,10 @@ yeniden başlatır ve bileşen yeni bir tünel açar.
 | `connected`   | Özellik: tünel üzerinden bir karşı uç bağlıyken true                                                                                       |
 | `peerAddress` | Özellik: tünelin genel adresi. Tünel açık değilken `undefined`                                                                             |
 
-## İletişim kaydı
+## İletişim günlüğü
 
 `communication` (`Communication`) kanalı varsayılan olarak kapalıdır ve
-kayıtlarını 14 gün saklar. Profilin kayıt ayarlarından açılır. Kayıtlarda
+kayıtlarını 14 gün saklar. Profilin günlük ayarlarından açılır. Kayıtlarda
 `details`, tünelin genel adresidir.
 
 | Olay         | Yön    | Kayıt                                    |
@@ -73,7 +73,7 @@ kayıtlarını 14 gün saklar. Profilin kayıt ayarlarından açılır. Kayıtla
 - `started`: tünel açık. Bileşen bir kez `connect` yayar.
 - `Can't create Ngrok tunnel. <reason>` mesajıyla `unhealthy`: ngrok tüneli
   reddetti (örneğin token yanlış) ya da ngrok'a ulaşılamıyor. Bileşen hatayı
-  log'una yazar ve durdurulana kadar 5 saniyede bir yeniden dener. Bir
+  günlüğüne yazar ve durdurulana kadar 5 saniyede bir yeniden dener. Bir
   deneme başarılı olunca `started` olur.
 - `Ngrok tunnel disconnected` mesajıyla `unhealthy`: açık bir tünelin
   durumu `closed` oldu. Tünelin durumu yeniden `connected` olunca bileşen

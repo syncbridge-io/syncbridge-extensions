@@ -15,7 +15,7 @@
   "scripts": {
     "build": "rman build",
     "test": "mocha",
-    "typecheck": "tsc -b tsconfig-test.json --noEmit",
+    "typecheck": "tsc -b tsconfig-test.json --noEmit --force",
     "precitest": "rman clean",
     "citest": "c8 mocha",
     "lint": "rman lint",

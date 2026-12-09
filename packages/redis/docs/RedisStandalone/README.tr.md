@@ -9,7 +9,7 @@ Uygulama komutları bileşenin sunduğu
 Redis'e Sentinel üzerinden erişmek için
 [RedisSentinel](../RedisSentinel/README.md) kullanın.
 
-İki Redis bileşeninin ortak ayarları, olayları ve iletişim kaydı soyut bir
+İki Redis bileşeninin ortak ayarları, olayları ve iletişim günlüğü soyut bir
 temel bileşenden, [Redis](../guides/redis.md) bileşeninden gelir. O tek başına
 kullanılmaz.
 
@@ -30,9 +30,9 @@ kullanılmaz.
   `Not initialized yet.` hatası fırlatır. Durdurup yeniden başlattıktan sonra
   da aynı istemci kullanılır.
 
-## İletişim kaydı
+## İletişim günlüğü
 
-`communication` kanalı varsayılan olarak kapalıdır. Profilin kayıt
+`communication` kanalı varsayılan olarak kapalıdır. Profilin günlük
 ayarlarından açın. Komutları değil, bağlantıyı kaydeder. Her kaydın
 `direction` değeri `info` olur.
 

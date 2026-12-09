@@ -15,7 +15,7 @@ cluster.
 
 - The settings common to the Redis components: database, auto resubscribe,
   keep alive, no delay, connection name, retry and timeout limits, and TLS.
-  They are in the Settings tables of the two components.
+  SyncBridge shows each, with what it does, in the component's settings.
 - The `connect`, `disconnect` and `reconnecting` events.
 - The `communication` log channel, which records those three events. A
   component that extends it emits the events when its client does, and the

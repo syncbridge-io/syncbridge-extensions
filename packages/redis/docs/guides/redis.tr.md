@@ -15,9 +15,10 @@ kullanır. Bu sayfa, kendi Redis bileşenini yazan bir geliştirici içindir;
 
 - Redis bileşenlerinin ortak ayarları: Veritabanı, Otomatik yeniden abone ol,
   Keep-alive, Gecikmesiz gönderim, Bağlantı adı, yeniden deneme ve zaman aşımı
-  sınırları, TLS. Bunlar iki bileşenin Ayarlar tablolarındadır.
+  sınırları, TLS. SyncBridge her birini, ne işe yaradığıyla birlikte,
+  bileşenin ayarlarında gösterir.
 - `connect`, `disconnect` ve `reconnecting` olayları.
-- Bu üç olayı kaydeden `communication` kayıt kanalı. Bu temeli genişleten bir
+- Bu üç olayı kaydeden `communication` günlük kanalı. Bu temeli genişleten bir
   bileşen, istemcisi bu olayları yaydığında kendisi de yayar. Kayıtlar başka
   kod gerekmeden yazılır.
 - Aynı olaylarla dolan `connection` panosu.
@@ -25,7 +26,7 @@ kullanır. Bu sayfa, kendi Redis bileşenini yazan bir geliştirici içindir;
   döndürür. Temel sınıftaki getter
   `Not implemented` hatası fırlatır.
 
-## İletişim kaydı
+## İletişim günlüğü
 
 | Olay           | Mesaj                                             |
 | -------------- | ------------------------------------------------- |

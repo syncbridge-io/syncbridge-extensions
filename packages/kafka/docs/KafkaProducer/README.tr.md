@@ -28,9 +28,9 @@ sırada durumu `starting` olur. Durdurulmuş bir bileşen durmuş olarak kalır.
 - `producer`, alttaki `@platformatic/kafka` üreticisidir. Ayarlar değişince
   yenilenir. Gerektiği anda `component.producer` değerini okuyun.
 
-## İletişim kaydı
+## İletişim günlüğü
 
-`communication` kanalı varsayılan olarak kapalıdır. Profilin kayıt
+`communication` kanalı varsayılan olarak kapalıdır. Profilin günlük
 ayarlarından açın.
 
 | Yön    | Olay         | Veri                                                             | Ayrıntılar                | Ne zaman                                                           |
@@ -59,7 +59,7 @@ widget'ları gösterir; diğerleri hiç yazılmaz.
 
 Hız, grafiğin `count()` metoduyla sayılır. Worker'da toplanır ve topic'ler ne
 kadar yoğun olursa olsun saniyede bir nokta olarak yazılır. Mesajların
-içeriği gösterilmez. İçerikler, açıksa iletişim kaydındadır.
+içeriği gösterilmez. İçerikler, açıksa iletişim günlüğündedir.
 
 ```ts
 @App({ displayName: 'Invoices' })

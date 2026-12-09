@@ -21,7 +21,7 @@ sunucunun genel bir adresi yoksa kullanın.
 
 Bileşen en son bağlantıyı kullanır: yeni bir bağlantı gelince öncekinden
 artık okumaz, ona yazmaz. Önceki bağlantılar açık kalır. Adresi almak için
-`peerAddress` değerini okuyun ya da bileşenin log'unda bulun
+`peerAddress` değerini okuyun ya da bileşenin günlüğünde bulun
 (`Tunnel started: ...`).
 
 Bileşen SDK'dan kendi kendine yeniden bağlanmasını ister: 5 saniyede bir,
@@ -32,7 +32,7 @@ deneme sayısına sınır olmadan.
 Tünel için bir Pinggy token'ı gerekir. Pinggy panelinde
 [managetokens](https://dashboard.pinggy.io/managetokens) altında bir token
 oluşturun ve `authToken` ayarına yazın. Token gizli bir bilgidir: kaynak kontrolüne
-koymayın, log'lara yazdırmayın. TCP tünelleri her Pinggy planında yoktur;
+koymayın, günlüklere yazdırmayın. TCP tünelleri her Pinggy planında yoktur;
 gereksinimler Pinggy dokümantasyonunda yazar.
 
 ## Ayarları değiştirmek
@@ -64,10 +64,10 @@ açar.
 | `connected`   | Özellik: tünel üzerinden bir karşı uç bağlıyken true                                                                                       |
 | `peerAddress` | Özellik: `tcp://` ve tünelin adresleri. Tünel açık değilken `undefined`                                                                    |
 
-## İletişim kaydı
+## İletişim günlüğü
 
 `communication` (`Communication`) kanalı varsayılan olarak kapalıdır ve
-kayıtlarını 14 gün saklar. Profilin kayıt ayarlarından açılır. Kayıtlarda
+kayıtlarını 14 gün saklar. Profilin günlük ayarlarından açılır. Kayıtlarda
 `details`, `peerAddress` değeridir.
 
 | Olay         | Yön    | Kayıt                                    |
@@ -85,7 +85,7 @@ kayıtlarını 14 gün saklar. Profilin kayıt ayarlarından açılır. Kayıtla
 - `started`: tünel açık. Bileşen bir kez `connect` yayar.
 - `Can't create tunnel. <reason>` mesajıyla `unhealthy`: Pinggy tüneli
   reddetti (örneğin token yanlış) ya da Pinggy'ye ulaşılamıyor. Bileşen
-  hatayı log'una yazar ve durdurulana kadar 5 saniyede bir yeniden dener.
+  hatayı günlüğüne yazar ve durdurulana kadar 5 saniyede bir yeniden dener.
   Bir deneme başarılı olunca `started` olur.
 - `Tunnel disconnected` mesajıyla `unhealthy`: açık bir tünelin durumu
   `closed` oldu. Durum yeniden `live` olunca bileşen `started` olur.

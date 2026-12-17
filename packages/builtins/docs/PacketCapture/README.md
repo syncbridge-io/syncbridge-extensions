@@ -35,7 +35,7 @@ has every component above it.
 
 A capture that code asks for, with no Packet Capture in the configuration
 showing it, waits for an admin to approve its interface and filter on the
-worker's page. So does every capture on an older SyncBridge. Until then the
+worker's page. So does every capture on a SyncBridge older than 1.33.0. Until then the
 component is `unhealthy` with the message `Waiting for an admin to approve
 capturing <interface> (<filter>)`, and asks again every 10 seconds: it
 starts by itself once approved.

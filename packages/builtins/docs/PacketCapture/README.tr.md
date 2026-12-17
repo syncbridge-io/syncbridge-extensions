@@ -36,7 +36,7 @@ de yeni ayarlarla yeniden yakalar. Bileşenin ve üstündeki her bileşenin aç�
 
 Bazı yakalamaları kod ister ve yapılandırmada onları gösteren bir Paket
 Yakalama yoktur. Böyle bir yakalama, bir yöneticinin arayüzünü ve filtresini
-worker'ın sayfasında onaylamasını bekler. Eski bir SyncBridge'de her yakalama
+worker'ın sayfasında onaylamasını bekler. SyncBridge 1.33.0'dan eski sürümlerde her yakalama
 böyle bekler. Onay gelene kadar bileşen `unhealthy` durumundadır. Mesajı
 `Waiting for an admin to approve capturing <interface> (<filter>)` olur.
 Bileşen 10 saniyede bir yeniden sorar. Onay gelince kendiliğinden başlar.

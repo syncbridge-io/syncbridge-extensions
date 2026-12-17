@@ -1,7 +1,16 @@
 # Changelog
 
 
-<!-- rman:documented-up-to c8ded7b6f979d837eb745fd7457562f26be74d6e -->
+<!-- rman:documented-up-to 7be5a943d233ce54c35b2cf74dc5742f42822fdf -->
+
+## @syncbridge/kafka@2.4.1 (2026-12-17)
+
+### 📚 Documentation
+
+- **kafka:** Turkish translations of its docs pages, beside the English ones (7df4693)
+- **kafka:** the Turkish pages say günlük for a log, as SyncBridge's UI does (498e71c)
+
+---
 
 ## @syncbridge/kafka@2.4.0 (2026-11-29)
 

@@ -23,10 +23,10 @@
     "format": "rman format"
   },
   "devDependencies": {
-    "@panates/eslint-config": "^2.5.4",
-    "@panates/eslint-config-ts": "^2.5.4",
-    "@panates/rman-preset": "^2.3.4",
-    "@panates/tsconfig": "^2.1.10",
+    "@panates/eslint-config": "^3.0.0",
+    "@panates/eslint-config-ts": "^3.0.0",
+    "@panates/rman-preset": "^3.0.0",
+    "@panates/tsconfig": "^3.1.0",
     "@swc-node/register": "^1.12.1",
     "@swc/core": "^1.16.31",
     "@swc/helpers": "^0.5.24",

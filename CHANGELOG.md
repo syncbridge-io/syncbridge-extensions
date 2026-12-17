@@ -1,6 +1,15 @@
 # Changelog
 
-<!-- rman:documented-up-to 7be5a943d233ce54c35b2cf74dc5742f42822fdf -->
+<!-- rman:documented-up-to 692aadf9f7e2433b378dca4bf842f56658f576ff -->
+
+## v2026.12.17-1816 (2026-12-17)
+
+### 🧹 Chores
+
+- Panates tooling 3.x (eslint-config, rman-preset, tsconfig), which needs Node.js 22 (104112e)
+- **pinggy:** the Pinggy SDK 0.6 (native library 0.4.0), whose API only adds the connect and establish timeouts (8309446)
+
+---
 
 ## v2026.12.17-1756 (2026-12-17)
 

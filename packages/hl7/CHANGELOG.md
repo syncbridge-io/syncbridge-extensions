@@ -1,7 +1,20 @@
 # Changelog
 
 
-<!-- rman:documented-up-to c8ded7b6f979d837eb745fd7457562f26be74d6e -->
+<!-- rman:documented-up-to 7be5a943d233ce54c35b2cf74dc5742f42822fdf -->
+
+## @syncbridge/hl7@2.4.1 (2026-12-17)
+
+### 🔧 Refactoring
+
+- **hl7:** the error handlers take hl7v2-net 2.4's typed events (268f5d2)
+
+### 📚 Documentation
+
+- **hl7:** Turkish translations of its docs pages, beside the English ones (19c2156)
+- **hl7:** the Turkish pages say günlük for a log, as SyncBridge's UI does (c8caf5b)
+
+---
 
 ## @syncbridge/hl7@2.4.0 (2026-11-29)
 

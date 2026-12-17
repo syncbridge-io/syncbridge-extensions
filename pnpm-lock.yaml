@@ -394,8 +394,8 @@ importers:
         specifier: '>=2.3.4 <3'
         version: 2.3.4
       '@pinggy/pinggy':
-        specifier: '>=0.5.3 <0.6'
-        version: 0.5.4(supports-color@8.1.1)
+        specifier: '>=0.6.0 <0.7'
+        version: 0.6.0(supports-color@8.1.1)
       '@syncbridge/common':
         specifier: ^2.27.0
         version: 2.37.0(@opra/common@1.33.0)
@@ -1246,8 +1246,8 @@ packages:
     resolution: {integrity: sha512-qwnKBic6y6dP7VP1G+mreIpZzRFs+y30lLhJnZRqnAXmCktdlVAYaXg4MNpXDZCn4cqGiD+Jx/zKJOxdXMfgtA==}
     engines: {node: '>=22'}
 
-  '@pinggy/pinggy@0.5.4':
-    resolution: {integrity: sha512-XUonM2mrCq1KsG8oz2v9I0fKngeW5BSczzd3SyJ6MfRmG/UfhDi02de65mqLepNg2E0LeGkkv02Jn+bGJ3Xf6w==}
+  '@pinggy/pinggy@0.6.0':
+    resolution: {integrity: sha512-b1kDGToKQUz4iYT5CcdyFocZBprRuPXn2dJWupccvto2XQbku89wlNJs6ro+MIV4SeO4uwtXYe+p9wHYl9TfEA==}
     engines: {node: '>=18'}
 
   '@pkgr/core@0.3.6':
@@ -4237,7 +4237,7 @@ snapshots:
 
   '@panates/tsconfig@3.1.0': {}
 
-  '@pinggy/pinggy@0.5.4(supports-color@8.1.1)':
+  '@pinggy/pinggy@0.6.0(supports-color@8.1.1)':
     dependencies:
       '@mapbox/node-pre-gyp': 2.0.3(supports-color@8.1.1)
       node-gyp: 12.4.0

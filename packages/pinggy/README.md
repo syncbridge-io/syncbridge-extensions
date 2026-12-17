@@ -29,7 +29,7 @@ the Marketplace or Console. The module is published there, not on npm:
 the 1.0.x versions on npm are old and no longer updated.
 
 It needs `@syncbridge/common`, which the engine provides, and
-`@syncbridge/builtins`. `@pinggy/pinggy` (the Pinggy SDK, 0.5.x),
+`@syncbridge/builtins`. `@pinggy/pinggy` (the Pinggy SDK, 0.6.x),
 `@jsopen/objects` and `ansi-colors` are installed with it. You also need a
 Pinggy auth token, see the [component page](https://github.com/syncbridge-io/syncbridge-extensions/blob/main/packages/pinggy/docs/PinggyTcpClient/README.md).
 

@@ -1,7 +1,20 @@
 # Changelog
 
 
-<!-- rman:documented-up-to c8ded7b6f979d837eb745fd7457562f26be74d6e -->
+<!-- rman:documented-up-to 7be5a943d233ce54c35b2cf74dc5742f42822fdf -->
+
+## @syncbridge/ngrok@2.3.1 (2026-12-17)
+
+### 🐛 Bug Fixes
+
+- **ngrok:** the connection dashboard's texts in every language, taken from the builtins' IoClient (fceb916)
+
+### 📚 Documentation
+
+- **ngrok:** Turkish translations of its docs pages, beside the English ones (54beb61)
+- **ngrok:** the Turkish pages say günlük for a log, as SyncBridge's UI does (60fad67)
+
+---
 
 ## @syncbridge/ngrok@2.3.0 (2026-11-29)
 

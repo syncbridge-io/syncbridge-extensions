@@ -1,6 +1,18 @@
 # Changelog
 
-<!-- rman:documented-up-to 692aadf9f7e2433b378dca4bf842f56658f576ff -->
+<!-- rman:documented-up-to 9e7ca57a548e3bc9f00d9791a9bdd4b9beb087c2 -->
+
+## v2026.12.17-2245 (2026-12-17)
+
+### 🐛 Bug Fixes
+
+- **hl7:** require hl7v2-net 2.4.4, which closes a connection still being opened on stop (386ad36)
+
+### 🧹 Chores
+
+- install the in-range @sqb 6.11 releases (4a29522)
+
+---
 
 ## v2026.12.17-1816 (2026-12-17)
 

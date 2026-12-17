@@ -1,7 +1,15 @@
 # Changelog
 
 
-<!-- rman:documented-up-to 7be5a943d233ce54c35b2cf74dc5742f42822fdf -->
+<!-- rman:documented-up-to 9e7ca57a548e3bc9f00d9791a9bdd4b9beb087c2 -->
+
+## @syncbridge/hl7@2.4.2 (2026-12-17)
+
+### 🐛 Bug Fixes
+
+- **hl7:** require hl7v2-net 2.4.4, which closes a connection still being opened on stop (386ad36)
+
+---
 
 ## @syncbridge/hl7@2.4.1 (2026-12-17)
 

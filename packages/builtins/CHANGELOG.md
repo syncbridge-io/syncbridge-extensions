@@ -1,7 +1,26 @@
 # Changelog
 
 
-<!-- rman:documented-up-to c8ded7b6f979d837eb745fd7457562f26be74d6e -->
+<!-- rman:documented-up-to 7be5a943d233ce54c35b2cf74dc5742f42822fdf -->
+
+## @syncbridge/builtins@2.5.1 (2026-12-17)
+
+### 🔧 Refactoring
+
+- **builtins:** TcpClient typed by its own event map, which node-events-async 2.0 checks and 1.x accepts (96f80ef)
+
+### 📚 Documentation
+
+- **builtins:** a Packet Capture in the worker's configuration needs no approval - only a capture code asks for, or an older SyncBridge, waits for an admin (e9efa96)
+- **builtins:** Turkish translations of its docs pages, beside the English ones (146c73d)
+- **builtins:** IoServer's connect and disconnect tell one connection, not that it has none; the Turkish pages say günlük for a log, as SyncBridge's UI does (dae4cf8)
+- **builtins:** Packet Capture names SyncBridge 1.33.0 as the engine that approves a configured capture by itself (81e530f)
+
+### 🧹 Chores
+
+- **builtins:** node-events-async 2, as @syncbridge/common 2.34 takes (d582993)
+
+---
 
 ## @syncbridge/builtins@2.5.0 (2026-11-29)
 

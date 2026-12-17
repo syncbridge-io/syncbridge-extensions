@@ -1,6 +1,20 @@
 # Changelog
 
-<!-- rman:documented-up-to d8ba495eb1a5dda2f7e3343646c84c1bef432780 -->
+<!-- rman:documented-up-to 7be5a943d233ce54c35b2cf74dc5742f42822fdf -->
+
+## @syncbridge/oracle-client@1.1.6 (2026-12-17)
+
+### 🐛 Bug Fixes
+
+- **oracle-client:** a host with Ubuntu 24.04's libaio.so.1t64 alone gets it copied beside the client as libaio.so.1 (5c23a73)
+- **oracle-client:** the download's progress once per whole percent, or every quarter second without a size, not per chunk (82548dc)
+
+### 📚 Documentation
+
+- **oracle-client:** Turkish translations of its docs pages, beside the English ones (e49560c)
+- **oracle-client:** the Turkish pages say günlük for a log, as SyncBridge's UI does (4d2b028)
+
+---
 
 ## @syncbridge/oracle-client@1.1.4 (2026-11-20)
 

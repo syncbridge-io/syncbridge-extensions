@@ -1,7 +1,16 @@
 # Changelog
 
 
-<!-- rman:documented-up-to c8ded7b6f979d837eb745fd7457562f26be74d6e -->
+<!-- rman:documented-up-to 7be5a943d233ce54c35b2cf74dc5742f42822fdf -->
+
+## @syncbridge/redis@2.4.1 (2026-12-17)
+
+### 📚 Documentation
+
+- **redis:** Turkish translations of its docs pages, beside the English ones (b33dcd1)
+- **redis:** the shared settings are shown in the component's settings, not in tables the pages lack; the Turkish pages say günlük for a log (0d0b694)
+
+---
 
 ## @syncbridge/redis@2.4.0 (2026-11-29)
 

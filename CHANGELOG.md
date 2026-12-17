@@ -1,6 +1,34 @@
 # Changelog
 
-<!-- rman:documented-up-to c8ded7b6f979d837eb745fd7457562f26be74d6e -->
+<!-- rman:documented-up-to 7be5a943d233ce54c35b2cf74dc5742f42822fdf -->
+
+## v2026.12.17-1756 (2026-12-17)
+
+### 📚 Documentation
+
+- every docs page has its Turkish translation beside it, changed with it (6668439)
+
+### 🧹 Chores
+
+- in-range releases of sqb 6.5.1, mysql2 3.25.0 and postgrejs 3.16.1 (e402877)
+- root devDependencies and in-range releases of hl7v2, kafka, ioredis, sqb, mssql, mysql2, oracledb and postgrejs (f16f1c1)
+- in-range release of mysql2 3.26.4 (78afe4f)
+- in-range releases of sqb 6.9.1 (75ae511)
+- root @syncbridge/common 2.34.0 and @syncbridge/testing 2.8.0 (a158795)
+- **builtins:** node-events-async 2, as @syncbridge/common 2.34 takes (d582993)
+- root @syncbridge/syncbuild 2.22.0 (f77d001)
+- upgrade dev tooling and in-range dependencies (d384aad)
+
+### 🎨 Code Style
+
+- TSDoc that @panates/eslint-config 2.5 accepts - no empty @namespace blocks, escaped or reworded arrows (70e2118)
+
+### 💬 General Changes
+
+- typecheck with --force - an incremental tsc -b missed a dependency's changed types (0a94f3b)
+- Test runs when a module's docs, locales or manifest change - spm verify packs them (caa5dce)
+
+---
 
 ## v2026.11.29-1155 (2026-11-29)
 

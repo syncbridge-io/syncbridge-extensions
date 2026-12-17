@@ -1,7 +1,20 @@
 # Changelog
 
 
-<!-- rman:documented-up-to c8ded7b6f979d837eb745fd7457562f26be74d6e -->
+<!-- rman:documented-up-to 7be5a943d233ce54c35b2cf74dc5742f42822fdf -->
+
+## @syncbridge/pinggy@2.3.1 (2026-12-17)
+
+### 🐛 Bug Fixes
+
+- **pinggy:** the connection dashboard's texts in every language, taken from the builtins' IoClient (c3e6737)
+
+### 📚 Documentation
+
+- **pinggy:** Turkish translations of its docs pages, beside the English ones (7af2ae5)
+- **pinggy:** the Turkish pages say günlük for a log, as SyncBridge's UI does (a41d451)
+
+---
 
 ## @syncbridge/pinggy@2.3.0 (2026-11-29)
 

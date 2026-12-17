@@ -76,6 +76,41 @@ describe('HL7ClientComponent', () => {
   });
 });
 
+describe('HL7ClientComponent stopped while connecting', () => {
+  it('should close the connection it was opening, quietly', async () => {
+    const client = new HL7ClientComponent({
+      app: {} as any,
+      parent: {} as any,
+      name: 'hl7Client',
+      path: 'hl7Client',
+      values: {
+        /* TEST-NET-1 (RFC 5737): nothing answers, the connect stays pending */
+        host: '192.0.2.1',
+        port: 2575,
+        connectTimeout: 60000,
+      },
+    });
+    const errors: Error[] = [];
+    client.on('error', (e: Error) => errors.push(e));
+    const unhandled: unknown[] = [];
+    const onUnhandled = (reason: unknown) => unhandled.push(reason);
+    process.on('unhandledRejection', onUnhandled);
+    try {
+      await client.start();
+      expect(client.status).toBe('unhealthy');
+      await client.stop();
+      /* Let a rejection of the interrupted connect() surface */
+      await new Promise(resolve => setTimeout(resolve, 50));
+      expect(errors).toEqual([]);
+      expect(unhandled).toEqual([]);
+      /* hl7v2-net < 2.4.4 left the connecting socket open after close() */
+      expect(process.getActiveResourcesInfo()).not.toContain('ConnectWrap');
+    } finally {
+      process.off('unhandledRejection', onUnhandled);
+    }
+  });
+});
+
 describe('HL7ClientComponent handlers', () => {
   let server: HL7Server;
   let client: HL7ClientComponent;

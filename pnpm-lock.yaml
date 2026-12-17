@@ -297,11 +297,11 @@ importers:
         specifier: '>=4.1.0 <5'
         version: 4.1.3
       hl7v2:
-        specifier: '>=2.3.0 <3'
-        version: 2.4.3(hl7v2-dictionary@2.4.3)
+        specifier: '>=2.4.4 <3'
+        version: 2.4.4(hl7v2-dictionary@2.4.4)
       hl7v2-net:
-        specifier: '>=2.3.0 <3'
-        version: 2.4.3(hl7v2-dictionary@2.4.3)(hl7v2@2.4.3(hl7v2-dictionary@2.4.3))
+        specifier: '>=2.4.4 <3'
+        version: 2.4.4(hl7v2-dictionary@2.4.4)(hl7v2@2.4.4(hl7v2-dictionary@2.4.4))
       tslib:
         specifier: ^2.9.1
         version: 2.9.1
@@ -2481,22 +2481,22 @@ packages:
     resolution: {integrity: sha512-T2UbfbBEF32wiepXIsMlTW9+dDYC6wMh/t/vYA4tuOMKqWz/n3vr1NFSxQiyP+zk2mXsoMA/i/7qV6LKut1t1A==}
     engines: {node: '>= 0.4'}
 
-  hl7v2-dictionary@2.4.3:
-    resolution: {integrity: sha512-VLBlKbQomtaDUe3k3MI7j1+RLzkCcBGW+vXY7xswSBemGfTjdYs1TZ5MpUldQ52ZjFRF8d7ZnLhH3IIJIRtuTg==}
+  hl7v2-dictionary@2.4.4:
+    resolution: {integrity: sha512-lMVmnVAk9KyzTDLRa4Vq9iu283OQjgDklXqbmDerk74+CQpE2qyObkW7IkFxnZsC4Fr84jtbI9Yca0kWQu50xg==}
     engines: {node: '>=22.0'}
 
-  hl7v2-net@2.4.3:
-    resolution: {integrity: sha512-o0MqDmYN7O6eeUvOZ2USJCWZBEG4nPVjYp8SIMhkVF7C6BH6WmzjQoDC3pYYKRbwnucpUnCOVeWXDutsdWvarQ==}
+  hl7v2-net@2.4.4:
+    resolution: {integrity: sha512-4YsjohnfpQ3KJo1wp1piPchrpcV9b+7t8gu4l5F51ulq5U3DArpOPsCqi/LeNwkBo09zfXIjlA65TOsueZG5Wg==}
     engines: {node: '>=22.0'}
     peerDependencies:
-      hl7v2: ^2.4.3
-      hl7v2-dictionary: ^2.4.3
+      hl7v2: ^2.4.4
+      hl7v2-dictionary: ^2.4.4
 
-  hl7v2@2.4.3:
-    resolution: {integrity: sha512-oAZDYMcSPcLK5jQmnfir/QFtT/JEWOI64lQfCVIsqH0bJLVxyudYLWYatnwtSHuzod/2jWaoQH7zeIv2UFy0/w==}
+  hl7v2@2.4.4:
+    resolution: {integrity: sha512-i5kE8aN/w9XJaVWdLUxbnnfX9YyhMMP4dU1KknKY7eGttPeaUE9DcixTXcbzKHDd61nG6lhTVy0QyzHgp1lFnw==}
     engines: {node: '>=22.0'}
     peerDependencies:
-      hl7v2-dictionary: ^2.4.3
+      hl7v2-dictionary: ^2.4.4
 
   hookified@1.15.1:
     resolution: {integrity: sha512-MvG/clsADq1GPM2KGo2nyfaWVyn9naPiXrqIe4jYjXNZQt238kWyOGrsyc/DmRAQ+Re6yeo6yX/yoNCG5KAEVg==}
@@ -5397,17 +5397,17 @@ snapshots:
     dependencies:
       function-bind: 1.1.2
 
-  hl7v2-dictionary@2.4.3:
+  hl7v2-dictionary@2.4.4:
     dependencies:
       '@jsopen/objects': 2.3.4
       ts-gems: 4.0.6
       tslib: 2.9.1
 
-  hl7v2-net@2.4.3(hl7v2-dictionary@2.4.3)(hl7v2@2.4.3(hl7v2-dictionary@2.4.3)):
+  hl7v2-net@2.4.4(hl7v2-dictionary@2.4.4)(hl7v2@2.4.4(hl7v2-dictionary@2.4.4)):
     dependencies:
       backoff: 2.5.0
-      hl7v2: 2.4.3(hl7v2-dictionary@2.4.3)
-      hl7v2-dictionary: 2.4.3
+      hl7v2: 2.4.4(hl7v2-dictionary@2.4.4)
+      hl7v2-dictionary: 2.4.4
       node-events-async: 2.0.1
       reconnect-core: 1.3.0
       socks: 2.8.11
@@ -5415,10 +5415,10 @@ snapshots:
       tslib: 2.9.1
       uid: 2.0.2
 
-  hl7v2@2.4.3(hl7v2-dictionary@2.4.3):
+  hl7v2@2.4.4(hl7v2-dictionary@2.4.4):
     dependencies:
       any-ascii: 0.3.3
-      hl7v2-dictionary: 2.4.3
+      hl7v2-dictionary: 2.4.4
       iconv-lite: 0.7.3
       is-typedarray: 1.0.0
       tslib: 2.9.1

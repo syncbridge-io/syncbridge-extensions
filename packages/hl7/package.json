@@ -24,8 +24,8 @@
   "peerDependencies": {
     "@syncbridge/common": "^2.27.0",
     "ansi-colors": ">=4.1.0 <5",
-    "hl7v2": ">=2.3.0 <3",
-    "hl7v2-net": ">=2.3.0 <3"
+    "hl7v2": ">=2.4.4 <3",
+    "hl7v2-net": ">=2.4.4 <3"
   },
   "exports": {
     ".": {

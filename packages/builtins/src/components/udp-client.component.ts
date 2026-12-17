@@ -116,9 +116,6 @@ export class UdpClientComponent<
   }
 }
 
-/**
- * @namespace
- */
 export namespace UdpClientComponent {
   export interface Events extends IoClientBaseComponent.Events {
     data: [data: Buffer, info: dgram.RemoteInfo];

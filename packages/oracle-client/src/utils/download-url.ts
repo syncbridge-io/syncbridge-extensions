@@ -6,8 +6,8 @@
  *
  * Two things about the address are Oracle's own and were measured against
  * download.oracle.com rather than guessed: the directory is the first three
- * parts of the version padded with zeroes to seven digits (23.9.0.25.07 ->
- * 2390000, 23.26.4.0.0 -> 2326400, 21.13.0.0.0 -> 2113000), and the file carries the "dbru" suffix
+ * parts of the version padded with zeroes to seven digits (23.9.0.25.07 gives
+ * 2390000, 23.26.4.0.0 gives 2326400, 21.13.0.0.0 gives 2113000), and the file carries the "dbru" suffix
  * up to 21 but not from 23 on.
  */
 export function downloadUrlOf(version: string, arch: string): string {

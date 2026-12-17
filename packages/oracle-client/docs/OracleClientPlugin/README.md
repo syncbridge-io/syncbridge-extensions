@@ -64,7 +64,7 @@ engine gives it that once an admin approves it on the plugin's card:
 
 It starts no other program. Whether the server has libaio, it sees in the
 system's library directories (`/lib`, `/usr/lib`, `/usr/local/lib`), which the
-engine lets every plugin read.
+engine lets every plugin read; it writes only to its own data directory.
 
 It needs a SyncBridge built on `@syncbridge/plugin-api` 2.2 or newer, which
 is the first to grant permissions.
@@ -111,9 +111,17 @@ restart the server.
 ### Ubuntu 24.04 and later
 
 Ubuntu 24.04 replaced `libaio1` with `libaio1t64`, which installs the library
-as `libaio.so.1t64` alone. Instant Client does not find it under that name,
-so the plugin says so on its card and gives the workers nothing. Link it once
-under the name Instant Client asks for, as root:
+as `libaio.so.1t64` alone. Instant Client does not find it under that name, so
+the plugin copies it into the client's own directory as `libaio.so.1`, where
+the workers' library path points, and gives the client to the workers. Nothing
+of the system changes and no root is needed. On 64-bit servers, the only ones
+SyncBridge runs on, the two names hold the same library. The copy is made
+again when the client is installed again, and when the server's `libaio`
+changes.
+
+Should the copy fail, the plugin says so on its card and gives the workers
+nothing. Link the library once under the name Instant Client asks for, as
+root:
 
 ```bash
 # amd64
@@ -122,10 +130,8 @@ sudo ln -s libaio.so.1t64 /usr/lib/x86_64-linux-gnu/libaio.so.1
 sudo ln -s libaio.so.1t64 /usr/lib/aarch64-linux-gnu/libaio.so.1
 ```
 
-Then restart SyncBridge: the plugin finds the link and gives the client to
-the workers. The plugin does not make the
-link itself: it changes nothing outside its own data directory, and the
-engine gives a plugin no right to.
+Then restart SyncBridge: the plugin finds the link and uses it instead of a
+copy.
 
 ## What it does not do
 

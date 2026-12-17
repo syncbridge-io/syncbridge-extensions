@@ -228,9 +228,6 @@ export class PacketCaptureComponent<
   }
 }
 
-/**
- * @namespace
- */
 export namespace PacketCaptureComponent {
   export interface Events extends IoClientBaseComponent.Events {
     /** A captured frame: the whole link-layer frame, its tags kept */

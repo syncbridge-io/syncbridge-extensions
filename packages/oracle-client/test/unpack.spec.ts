@@ -97,7 +97,7 @@ describe('unpackClient', () => {
     expect(fs.existsSync(path.join(data, 'escaped.so'))).toBe(false);
   });
 
-  it('should unpack and find libaio under the permission model, with no other program to run', () => {
+  it('should unpack, find libaio and copy a t64 under the permission model, with no other program to run', () => {
     /* As the engine runs a plugin: it reads and writes its data directory
      * and reads the system's library directories, the repository's code
      * being read for the test to load it at all */
@@ -105,6 +105,11 @@ describe('unpackClient', () => {
     const target = path.join(data, 'instantclient');
     const tmp = path.join(base, 'tmp');
     fs.mkdirSync(tmp);
+    /* A system library directory: read, never written */
+    const system = path.join(base, 'system');
+    fs.mkdirSync(system);
+    const t64 = path.join(system, 'libaio.so.1t64');
+    fs.writeFileSync(t64, 'libaio');
     const out = execFileSync(
       process.execPath,
       [
@@ -112,7 +117,7 @@ describe('unpackClient', () => {
         `--allow-fs-read=${repository}`,
         `--allow-fs-read=${data}`,
         `--allow-fs-write=${data}`,
-        ...['/lib', '/usr/lib', '/usr/local/lib'].map(
+        ...['/lib', '/usr/lib', '/usr/local/lib', system].map(
           dir => `--allow-fs-read=${dir}`,
         ),
         /* swc compiles the test's TypeScript into a cache of its own */
@@ -126,6 +131,7 @@ describe('unpackClient', () => {
         path.join(here, '_support', 'under-permission.ts'),
         zip,
         target,
+        t64,
       ],
       {
         cwd: repository,
@@ -138,5 +144,9 @@ describe('unpackClient', () => {
     /* What it would find with every path readable: the directories are */
     expect(result.libaio).toBe(findLibaio());
     expect(fs.existsSync(path.join(target, 'libclntsh.so'))).toBe(true);
+    expect(result.provided).toBe(true);
+    expect(fs.readFileSync(path.join(target, 'libaio.so.1'), 'utf8')).toBe(
+      'libaio',
+    );
   });
 });

@@ -18,6 +18,12 @@ on:
       - '.c8rc.json'
       - 'pnpm-lock.yaml'
       - 'pnpm-workspace.yaml'
+      # What `spm verify` packs besides the code: a broken docs link, a
+      # misnamed translation or a locale text for no setting fails it, and
+      # would otherwise surface only when the module is released
+      - 'packages/*/docs/**'
+      - 'packages/*/locales/**'
+      - 'packages/*/syncbridge-manifest.json'
 
 # This workflow only reads the repository
 permissions:

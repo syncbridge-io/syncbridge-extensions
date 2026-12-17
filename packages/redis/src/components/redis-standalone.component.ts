@@ -95,9 +95,6 @@ export class RedisStandaloneComponent<
   }
 }
 
-/**
- * @namespace
- */
 export namespace RedisStandaloneComponent {
   export interface Events extends RedisComponent.Events {
     connect: [];

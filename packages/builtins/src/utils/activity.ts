@@ -9,7 +9,7 @@ export class PerMinute {
   protected _slots = new Array<number>(60).fill(0);
   protected _second = 0;
 
-  /** @param now The clock, in milliseconds; a test gives its own */
+  /** @param _now - The clock, in milliseconds; a test gives its own */
   constructor(protected readonly _now: () => number = Date.now) {}
 
   /** What happened in the last sixty seconds */

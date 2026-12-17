@@ -1,5 +1,6 @@
 {
   "PinggyTcpClient": {
+    "@extends": "@syncbridge/builtins:IoClient",
     "displayName": "Pinggy TCP Tünel İstemcisi",
     "description": "Pinggy (https://pinggy.io) ile tünel oluşturan bir TCP istemci bileşeni",
     "summary": "Bileşene bir Pinggy TCP tüneli açar; böylece uzaktaki bir cihaz ona bağlanabilir. Baytlarını okuyup yazar.",

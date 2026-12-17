@@ -269,7 +269,6 @@ export class SqbClientComponent<
 
   /**
    * Test db connection health every 5 secs
-   * @protected
    */
   protected _liveness() {
     this._testConnection()
@@ -288,9 +287,6 @@ export class SqbClientComponent<
   }
 }
 
-/**
- * @namespace
- */
 export namespace SqbClientComponent {
   export interface Events extends ComponentBase.Events {}
   export const Variables = SqbClientVariables;

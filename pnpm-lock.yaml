@@ -167,23 +167,23 @@ importers:
   .:
     devDependencies:
       '@panates/eslint-config':
-        specifier: ^2.4.0
-        version: 2.4.0(@eslint/js@10.0.1(eslint@10.16.0(supports-color@8.1.1)))(eslint-config-prettier@10.1.8(eslint@10.16.0(supports-color@8.1.1)))(eslint-plugin-import-x@4.17.1(@typescript-eslint/utils@8.72.1(eslint@10.16.0(supports-color@8.1.1))(supports-color@8.1.1)(typescript@6.0.3))(eslint@10.16.0(supports-color@8.1.1))(supports-color@8.1.1))(eslint-plugin-prettier@5.5.7(eslint-config-prettier@10.1.8(eslint@10.16.0(supports-color@8.1.1)))(eslint@10.16.0(supports-color@8.1.1))(prettier@3.10.1))(eslint-plugin-security@4.2.0)(eslint-plugin-simple-import-sort@14.0.0(eslint@10.16.0(supports-color@8.1.1)))(eslint@10.16.0(supports-color@8.1.1))(globals@17.14.0)
+        specifier: ^2.5.4
+        version: 2.5.4(@eslint/js@10.0.1(eslint@10.17.0(supports-color@8.1.1)))(eslint-config-prettier@10.1.8(eslint@10.17.0(supports-color@8.1.1)))(eslint-plugin-import-x@4.17.1(@typescript-eslint/utils@8.72.1(eslint@10.17.0(supports-color@8.1.1))(supports-color@8.1.1)(typescript@6.0.3))(eslint@10.17.0(supports-color@8.1.1))(supports-color@8.1.1))(eslint-plugin-prettier@5.5.7(eslint-config-prettier@10.1.8(eslint@10.17.0(supports-color@8.1.1)))(eslint@10.17.0(supports-color@8.1.1))(prettier@3.10.3))(eslint-plugin-security@4.2.0)(eslint-plugin-simple-import-sort@14.0.0(eslint@10.17.0(supports-color@8.1.1)))(eslint@10.17.0(supports-color@8.1.1))(globals@17.15.0)
       '@panates/eslint-config-ts':
-        specifier: ^2.4.0
-        version: 2.4.0(@eslint/js@10.0.1(eslint@10.16.0(supports-color@8.1.1)))(eslint-config-prettier@10.1.8(eslint@10.16.0(supports-color@8.1.1)))(eslint-plugin-import-x@4.17.1(@typescript-eslint/utils@8.72.1(eslint@10.16.0(supports-color@8.1.1))(supports-color@8.1.1)(typescript@6.0.3))(eslint@10.16.0(supports-color@8.1.1))(supports-color@8.1.1))(eslint-plugin-prettier@5.5.7(eslint-config-prettier@10.1.8(eslint@10.16.0(supports-color@8.1.1)))(eslint@10.16.0(supports-color@8.1.1))(prettier@3.10.1))(eslint-plugin-security@4.2.0)(eslint-plugin-simple-import-sort@14.0.0(eslint@10.16.0(supports-color@8.1.1)))(eslint@10.16.0(supports-color@8.1.1))(globals@17.14.0)(typescript-eslint@8.72.1(eslint@10.16.0(supports-color@8.1.1))(supports-color@8.1.1)(typescript@6.0.3))(typescript@6.0.3)
+        specifier: ^2.5.4
+        version: 2.5.4(@eslint/js@10.0.1(eslint@10.17.0(supports-color@8.1.1)))(eslint-config-prettier@10.1.8(eslint@10.17.0(supports-color@8.1.1)))(eslint-plugin-import-x@4.17.1(@typescript-eslint/utils@8.72.1(eslint@10.17.0(supports-color@8.1.1))(supports-color@8.1.1)(typescript@6.0.3))(eslint@10.17.0(supports-color@8.1.1))(supports-color@8.1.1))(eslint-plugin-prettier@5.5.7(eslint-config-prettier@10.1.8(eslint@10.17.0(supports-color@8.1.1)))(eslint@10.17.0(supports-color@8.1.1))(prettier@3.10.3))(eslint-plugin-security@4.2.0)(eslint-plugin-simple-import-sort@14.0.0(eslint@10.17.0(supports-color@8.1.1)))(eslint@10.17.0(supports-color@8.1.1))(globals@17.15.0)(typescript-eslint@8.72.1(eslint@10.17.0(supports-color@8.1.1))(supports-color@8.1.1)(typescript@6.0.3))(typescript@6.0.3)
       '@panates/rman-preset':
-        specifier: ^2.2.2
-        version: 2.2.2(dpdm@4.3.0)(eslint@10.16.0(supports-color@8.1.1))(prettier@3.10.1)(rman@2.42.1)
+        specifier: ^2.3.4
+        version: 2.3.4(dpdm@4.3.0)(eslint@10.17.0(supports-color@8.1.1))(prettier@3.10.3)(rman@2.42.1)
       '@panates/tsconfig':
-        specifier: ^2.1.8
-        version: 2.1.8
+        specifier: ^2.1.10
+        version: 2.1.10
       '@swc-node/register':
         specifier: ^1.12.1
-        version: 1.12.1(@swc/core@1.16.22(@swc/helpers@0.5.24))(@swc/types@0.1.28)(supports-color@8.1.1)(typescript@6.0.3)
+        version: 1.12.1(@swc/core@1.16.31(@swc/helpers@0.5.24))(@swc/types@0.1.28)(supports-color@8.1.1)(typescript@6.0.3)
       '@swc/core':
-        specifier: ^1.16.22
-        version: 1.16.22(@swc/helpers@0.5.24)
+        specifier: ^1.16.31
+        version: 1.16.31(@swc/helpers@0.5.24)
       '@swc/helpers':
         specifier: ^0.5.24
         version: 0.5.24
@@ -191,8 +191,8 @@ importers:
         specifier: workspace:*
         version: link:packages/builtins
       '@syncbridge/common':
-        specifier: ^2.32.0
-        version: 2.32.0(@opra/common@1.33.0)
+        specifier: ^2.37.0
+        version: 2.37.0(@opra/common@1.33.0)
       '@syncbridge/hl7':
         specifier: workspace:*
         version: link:packages/hl7
@@ -218,35 +218,35 @@ importers:
         specifier: workspace:*
         version: link:packages/sqb
       '@syncbridge/syncbuild':
-        specifier: ^2.21.0
-        version: 2.21.0(@syncbridge/common@2.32.0(@opra/common@1.33.0))(supports-color@8.1.1)
+        specifier: ^2.22.0
+        version: 2.22.0(@syncbridge/common@2.37.0(@opra/common@1.33.0))(supports-color@8.1.1)
       '@syncbridge/testing':
-        specifier: ^2.7.0
-        version: 2.7.0(@syncbridge/common@2.32.0(@opra/common@1.33.0))
+        specifier: ^2.8.0
+        version: 2.8.0(@syncbridge/common@2.37.0(@opra/common@1.33.0))
       '@types/mocha':
         specifier: ^10.0.10
         version: 10.0.10
       '@types/node':
-        specifier: ^26.6.11
-        version: 26.6.11
+        specifier: ^26.6.12
+        version: 26.6.12
       c8:
         specifier: ^12.0.0
         version: 12.0.0
       eslint:
-        specifier: ^10.16.0
-        version: 10.16.0(supports-color@8.1.1)
+        specifier: ^10.17.0
+        version: 10.17.0(supports-color@8.1.1)
       expect:
         specifier: ^30.5.2
         version: 30.5.2
       globals:
-        specifier: ^17.14.0
-        version: 17.14.0
+        specifier: ^17.15.0
+        version: 17.15.0
       mocha:
         specifier: ^12.0.3
         version: 12.0.3
       prettier:
-        specifier: ^3.10.1
-        version: 3.10.1
+        specifier: ^3.10.3
+        version: 3.10.3
       ts-gems:
         specifier: ^4.0.6
         version: 4.0.6
@@ -261,7 +261,7 @@ importers:
         version: 2.3.4
       '@syncbridge/common':
         specifier: ^2.29.0
-        version: 2.32.0(@opra/common@1.33.0)
+        version: 2.37.0(@opra/common@1.33.0)
       ansi-colors:
         specifier: ^4.1.3
         version: 4.1.3
@@ -269,8 +269,8 @@ importers:
         specifier: ^2.5.0
         version: 2.5.0
       node-events-async:
-        specifier: ^1.5.2
-        version: 1.5.2
+        specifier: ^2.0.1
+        version: 2.0.1
       socks:
         specifier: ^2.8.11
         version: 2.8.11
@@ -282,8 +282,8 @@ importers:
         version: 2.9.1
     devDependencies:
       '@syncbridge/testing':
-        specifier: ^2.7.0
-        version: 2.7.0(@syncbridge/common@2.32.0(@opra/common@1.33.0))
+        specifier: ^2.8.0
+        version: 2.8.0(@syncbridge/common@2.37.0(@opra/common@1.33.0))
       expect:
         specifier: ^30.5.2
         version: 30.5.2
@@ -292,16 +292,16 @@ importers:
     dependencies:
       '@syncbridge/common':
         specifier: ^2.27.0
-        version: 2.32.0(@opra/common@1.33.0)
+        version: 2.37.0(@opra/common@1.33.0)
       ansi-colors:
         specifier: '>=4.1.0 <5'
         version: 4.1.3
       hl7v2:
         specifier: '>=2.3.0 <3'
-        version: 2.3.5(hl7v2-dictionary@2.3.5)
+        version: 2.4.3(hl7v2-dictionary@2.4.3)
       hl7v2-net:
         specifier: '>=2.3.0 <3'
-        version: 2.3.5(hl7v2-dictionary@2.3.5)(hl7v2@2.3.5(hl7v2-dictionary@2.3.5))
+        version: 2.4.3(hl7v2-dictionary@2.4.3)(hl7v2@2.4.3(hl7v2-dictionary@2.4.3))
       tslib:
         specifier: ^2.9.1
         version: 2.9.1
@@ -310,8 +310,8 @@ importers:
         specifier: workspace:^
         version: link:../builtins
       '@syncbridge/testing':
-        specifier: ^2.7.0
-        version: 2.7.0(@syncbridge/common@2.32.0(@opra/common@1.33.0))
+        specifier: ^2.8.0
+        version: 2.8.0(@syncbridge/common@2.37.0(@opra/common@1.33.0))
       expect:
         specifier: ^30.5.2
         version: 30.5.2
@@ -320,10 +320,10 @@ importers:
     dependencies:
       '@platformatic/kafka':
         specifier: '>=1.34.0 <3'
-        version: 2.20.0(supports-color@8.1.1)
+        version: 2.22.0(supports-color@8.1.1)
       '@syncbridge/common':
         specifier: ^2.27.0
-        version: 2.32.0(@opra/common@1.33.0)
+        version: 2.37.0(@opra/common@1.33.0)
       tslib:
         specifier: ^2.9.1
         version: 2.9.1
@@ -332,8 +332,8 @@ importers:
         specifier: workspace:^
         version: link:../builtins
       '@syncbridge/testing':
-        specifier: ^2.7.0
-        version: 2.7.0(@syncbridge/common@2.32.0(@opra/common@1.33.0))
+        specifier: ^2.8.0
+        version: 2.8.0(@syncbridge/common@2.37.0(@opra/common@1.33.0))
       expect:
         specifier: ^30.5.2
         version: 30.5.2
@@ -348,13 +348,13 @@ importers:
         version: 1.8.1
       '@syncbridge/common':
         specifier: ^2.27.0
-        version: 2.32.0(@opra/common@1.33.0)
+        version: 2.37.0(@opra/common@1.33.0)
       ansi-colors:
         specifier: '>=4.1.3 <5'
         version: 4.1.3
       fast-tokenizer:
         specifier: '>=1.10.1 <2'
-        version: 1.10.3
+        version: 1.10.4
       tslib:
         specifier: ^2.9.1
         version: 2.9.1
@@ -370,10 +370,10 @@ importers:
     dependencies:
       '@syncbridge/common':
         specifier: ^2.27.0
-        version: 2.32.0(@opra/common@1.33.0)
+        version: 2.37.0(@opra/common@1.33.0)
       '@syncbridge/plugin-api':
         specifier: ^2.6.0
-        version: 2.6.0(@syncbridge/common@2.32.0(@opra/common@1.33.0))
+        version: 2.6.2(@syncbridge/common@2.37.0(@opra/common@1.33.0))
       adm-zip:
         specifier: ^0.6.1
         version: 0.6.1
@@ -398,7 +398,7 @@ importers:
         version: 0.5.4(supports-color@8.1.1)
       '@syncbridge/common':
         specifier: ^2.27.0
-        version: 2.32.0(@opra/common@1.33.0)
+        version: 2.37.0(@opra/common@1.33.0)
       ansi-colors:
         specifier: '>=4.1.3 <5'
         version: 4.1.3
@@ -420,10 +420,10 @@ importers:
         version: 2.3.4
       '@syncbridge/common':
         specifier: ^2.27.0
-        version: 2.32.0(@opra/common@1.33.0)
+        version: 2.37.0(@opra/common@1.33.0)
       ioredis:
         specifier: '>=6.0.0 <7'
-        version: 6.1.0(supports-color@8.1.1)
+        version: 6.2.0(supports-color@8.1.1)
       tslib:
         specifier: ^2.9.1
         version: 2.9.1
@@ -432,8 +432,8 @@ importers:
         specifier: workspace:^
         version: link:../builtins
       '@syncbridge/testing':
-        specifier: ^2.7.0
-        version: 2.7.0(@syncbridge/common@2.32.0(@opra/common@1.33.0))
+        specifier: ^2.8.0
+        version: 2.8.0(@syncbridge/common@2.37.0(@opra/common@1.33.0))
       expect:
         specifier: ^30.5.2
         version: 30.5.2
@@ -445,7 +445,7 @@ importers:
         version: 1.2.2
       '@syncbridge/common':
         specifier: ^2.27.0
-        version: 2.32.0(@opra/common@1.33.0)
+        version: 2.37.0(@opra/common@1.33.0)
       ansi-colors:
         specifier: '>=4.1.3 <5'
         version: 4.1.3
@@ -466,8 +466,8 @@ importers:
         specifier: workspace:^
         version: link:../builtins
       '@syncbridge/testing':
-        specifier: ^2.7.0
-        version: 2.7.0(@syncbridge/common@2.32.0(@opra/common@1.33.0))
+        specifier: ^2.8.0
+        version: 2.8.0(@syncbridge/common@2.37.0(@opra/common@1.33.0))
       expect:
         specifier: ^30.5.2
         version: 30.5.2
@@ -476,49 +476,49 @@ importers:
     dependencies:
       '@sqb/builder':
         specifier: '>=6.3.1 <7'
-        version: 6.5.0(supports-color@8.1.1)
+        version: 6.10.0(supports-color@8.1.1)
       '@sqb/connect':
         specifier: '>=6.3.1 <7'
-        version: 6.5.0(@sqb/builder@6.5.0(supports-color@8.1.1))(reflect-metadata@0.2.2)(supports-color@8.1.1)
+        version: 6.10.0(@sqb/builder@6.10.0(supports-color@8.1.1))(reflect-metadata@0.2.2)(supports-color@8.1.1)
       '@sqb/mariadb':
         specifier: '>=6.3.1 <7'
-        version: 6.5.0(@sqb/builder@6.5.0(supports-color@8.1.1))(@sqb/connect@6.5.0(@sqb/builder@6.5.0(supports-color@8.1.1))(reflect-metadata@0.2.2)(supports-color@8.1.1))(@sqb/mariadb-dialect@6.5.0(@sqb/builder@6.5.0(supports-color@8.1.1)))(mariadb@3.5.5)
+        version: 6.10.0(@sqb/builder@6.10.0(supports-color@8.1.1))(@sqb/connect@6.10.0(@sqb/builder@6.10.0(supports-color@8.1.1))(reflect-metadata@0.2.2)(supports-color@8.1.1))(@sqb/mariadb-dialect@6.10.0(@sqb/builder@6.10.0(supports-color@8.1.1)))(mariadb@3.5.6)
       '@sqb/mssql':
         specifier: '>=6.3.1 <7'
-        version: 6.5.0(@sqb/builder@6.5.0(supports-color@8.1.1))(@sqb/connect@6.5.0(@sqb/builder@6.5.0(supports-color@8.1.1))(reflect-metadata@0.2.2)(supports-color@8.1.1))(@sqb/mssql-dialect@6.5.0(@sqb/builder@6.5.0(supports-color@8.1.1)))(mssql@12.8.3(supports-color@8.1.1))
+        version: 6.10.0(@sqb/builder@6.10.0(supports-color@8.1.1))(@sqb/connect@6.10.0(@sqb/builder@6.10.0(supports-color@8.1.1))(reflect-metadata@0.2.2)(supports-color@8.1.1))(@sqb/mssql-dialect@6.10.0(@sqb/builder@6.10.0(supports-color@8.1.1)))(mssql@12.8.9(supports-color@8.1.1))
       '@sqb/mysql':
         specifier: '>=6.3.1 <7'
-        version: 6.5.0(@sqb/builder@6.5.0(supports-color@8.1.1))(@sqb/connect@6.5.0(@sqb/builder@6.5.0(supports-color@8.1.1))(reflect-metadata@0.2.2)(supports-color@8.1.1))(@sqb/mysql-dialect@6.5.0(@sqb/builder@6.5.0(supports-color@8.1.1)))(mysql2@3.24.6(@types/node@26.6.11))
+        version: 6.10.0(@sqb/builder@6.10.0(supports-color@8.1.1))(@sqb/connect@6.10.0(@sqb/builder@6.10.0(supports-color@8.1.1))(reflect-metadata@0.2.2)(supports-color@8.1.1))(@sqb/mysql-dialect@6.10.0(@sqb/builder@6.10.0(supports-color@8.1.1)))(mysql2@3.27.0(@types/node@26.6.12))
       '@sqb/oracle':
         specifier: '>=6.3.1 <7'
-        version: 6.5.0(@sqb/builder@6.5.0(supports-color@8.1.1))(@sqb/connect@6.5.0(@sqb/builder@6.5.0(supports-color@8.1.1))(reflect-metadata@0.2.2)(supports-color@8.1.1))(@sqb/oracle-dialect@6.5.0(@sqb/builder@6.5.0(supports-color@8.1.1)))(oracledb@26.0.0)
+        version: 6.10.0(@sqb/builder@6.10.0(supports-color@8.1.1))(@sqb/connect@6.10.0(@sqb/builder@6.10.0(supports-color@8.1.1))(reflect-metadata@0.2.2)(supports-color@8.1.1))(@sqb/oracle-dialect@6.10.0(@sqb/builder@6.10.0(supports-color@8.1.1)))(oracledb@26.1.0)
       '@sqb/postgres':
         specifier: '>=6.3.1 <7'
-        version: 6.5.0(@sqb/builder@6.5.0(supports-color@8.1.1))(@sqb/connect@6.5.0(@sqb/builder@6.5.0(supports-color@8.1.1))(reflect-metadata@0.2.2)(supports-color@8.1.1))(@sqb/postgres-dialect@6.5.0(@sqb/builder@6.5.0(supports-color@8.1.1)))(postgrejs@3.16.0)
+        version: 6.10.0(@sqb/builder@6.10.0(supports-color@8.1.1))(@sqb/connect@6.10.0(@sqb/builder@6.10.0(supports-color@8.1.1))(reflect-metadata@0.2.2)(supports-color@8.1.1))(@sqb/postgres-dialect@6.10.0(@sqb/builder@6.10.0(supports-color@8.1.1)))(postgrejs@3.18.1)
       '@sqb/sqlite':
         specifier: '>=6.3.1 <7'
-        version: 6.5.0(@sqb/builder@6.5.0(supports-color@8.1.1))(@sqb/connect@6.5.0(@sqb/builder@6.5.0(supports-color@8.1.1))(reflect-metadata@0.2.2)(supports-color@8.1.1))(@sqb/sqlite-dialect@6.5.0(@sqb/builder@6.5.0(supports-color@8.1.1)))
+        version: 6.10.0(@sqb/builder@6.10.0(supports-color@8.1.1))(@sqb/connect@6.10.0(@sqb/builder@6.10.0(supports-color@8.1.1))(reflect-metadata@0.2.2)(supports-color@8.1.1))(@sqb/sqlite-dialect@6.10.0(@sqb/builder@6.10.0(supports-color@8.1.1)))
       '@syncbridge/common':
         specifier: ^2.27.0
-        version: 2.32.0(@opra/common@1.33.0)
+        version: 2.37.0(@opra/common@1.33.0)
       ansi-colors:
         specifier: '>=4.1.3 <5'
         version: 4.1.3
       mariadb:
         specifier: '>=3.5.4 <4'
-        version: 3.5.5
+        version: 3.5.6
       mssql:
         specifier: '>=11.0.0 <13'
-        version: 12.8.3(supports-color@8.1.1)
+        version: 12.8.9(supports-color@8.1.1)
       mysql2:
         specifier: '>=3.24.6 <4'
-        version: 3.24.6(@types/node@26.6.11)
+        version: 3.27.0(@types/node@26.6.12)
       oracledb:
         specifier: '>=7.0.1'
-        version: 26.0.0
+        version: 26.1.0
       postgrejs:
         specifier: '>=3.8.0 <4'
-        version: 3.16.0
+        version: 3.18.1
       tslib:
         specifier: ^2.9.1
         version: 2.9.1
@@ -527,8 +527,8 @@ importers:
         specifier: workspace:^
         version: link:../builtins
       '@syncbridge/testing':
-        specifier: ^2.7.0
-        version: 2.7.0(@syncbridge/common@2.32.0(@opra/common@1.33.0))
+        specifier: ^2.8.0
+        version: 2.8.0(@syncbridge/common@2.37.0(@opra/common@1.33.0))
       expect:
         specifier: ^30.5.2
         version: 30.5.2
@@ -630,6 +630,7 @@ packages:
 
   '@browsery/i18next@26.4.2':
     resolution: {integrity: sha512-vy6GTiTuDipkAOfqO43/o4eB8USlWpq7jooIS4W1Y+WSGFG/xpcsfm4aqzG1YnEtMzwM+eFMwiCOhouxYUbQIQ==}
+    deprecated: Legacy build from before the -rev.N versions; it can lack exports the -rev builds have. Use the latest version.
 
   '@browsery/stream@4.7.0-rev.1':
     resolution: {integrity: sha512-wMs7hEYpOwQHOni5zVqZxI7vVIQVXf1d91TrMlX+dwsL1XJWaAQIAI+DGPZn/RS2Cw1/x/MyFr3BMzZJVLQdCg==}
@@ -642,6 +643,7 @@ packages:
 
   '@browsery/validator@13.15.35':
     resolution: {integrity: sha512-G8MJCQ61UcIQoRqHG0JGgpXOoOtLUdW7M2PH3axNc8QUk+VGAFzprckMJ0qnAyQHxNjYt0oz1bpAT57nBhFbQg==}
+    deprecated: Legacy build from before the -rev.N versions; it can lack exports the -rev builds have. Use the latest version.
 
   '@cacheable/memory@2.2.0':
     resolution: {integrity: sha512-CTLKqLItRCEixEAewD3/j9DB3/o96gpTPD4eJ1v+DGOlxZRZncRQkGYqqnAGCscYd6RNeXfGeiuCphsPtqyIfQ==}
@@ -805,6 +807,12 @@ packages:
     resolution: {integrity: sha512-uwPAhccfFJlsfCxMYTwOdVfOz3xqyj8xYL3zJj8f0pb30tLohnnFPhLuqp4/qoEz8sNxe4SESZedcBojRefIzg==}
     engines: {node: '>=18'}
     hasBin: true
+
+  '@microsoft/tsdoc-config@0.18.3':
+    resolution: {integrity: sha512-0I0rGXo1eJziw3EEErkDS9p/0RzBcyOiV+zbSDqOZTeURmhtut+WIvpih0LM5g+ZpZ9SyFxDfkhAcl/r8e2zGw==}
+
+  '@microsoft/tsdoc@0.17.1':
+    resolution: {integrity: sha512-VHyYyyoH63jFoO3shpw9Zfijk5v/9p/VrClW35z0/q6ooK7sSmxpzOkS4iZPxs3vO4XtBW4H38HRAKkAMIK7DA==}
 
   '@napi-rs/wasm-runtime@1.2.6':
     resolution: {integrity: sha512-mRyDmEw9/fCDXCGfL1sbgIw/GUK0PVxRW4YwgPN61F3LQ+fSyoBFarJVzgGyhF6kRzEQZ0FejDqm4WLXSeqQmw==}
@@ -1089,8 +1097,8 @@ packages:
     resolution: {integrity: sha512-5P1oo+TbxZNAiiMBtpzHA8QyEGh5D69LYLexNWJEDXLdxnAZvT/SLitGJBXxjtCE4ftAcFOS/Tu2185MeIjooQ==}
     engines: {node: ^22.22.2 || ^24.15.0 || >=26.0.0}
 
-  '@npmcli/package-json@8.0.0':
-    resolution: {integrity: sha512-agNZzYQ18MR0wKp3Emg1q5QbcC8CXigYp3Z3CvB0Sax9Ge9aF4cVyyuSG+5SbACSrZUKTvMjVULWiE1RJA38wg==}
+  '@npmcli/package-json@8.0.1':
+    resolution: {integrity: sha512-pm/9c8qwjdV+FnApJDa7ZF6BLtXg+fJ3MrB2eUePCKg2gOqpzLQt4XyDuBL+fZ01zgdJJ8q2il+9+h5YW8svFg==}
     engines: {node: ^22.22.2 || ^24.15.0 || >=26.0.0}
 
   '@npmcli/promise-spawn@10.0.1':
@@ -1204,15 +1212,16 @@ packages:
     cpu: [x64]
     os: [win32]
 
-  '@panates/eslint-config-ts@2.4.0':
-    resolution: {integrity: sha512-dmm3UAc4Hr8D0Oog2CVDO68UkPxtMUdOFmSxcZa7eZhM4b0QQQ2qBlL2pAQDPMqeN+IThPOoz4hTwsEPZyxHtA==}
+  '@panates/eslint-config-ts@2.5.4':
+    resolution: {integrity: sha512-QBkZpaVsfSOpETt1yR3DyS73RtfV2Q0K+llyMXSFlUidhPl1IdnKJW6bPgI50Bt+/3VxwrsbDuX61nPasuwEfg==}
     engines: {node: '>=18.0.0'}
     peerDependencies:
+      eslint: '>=10'
       typescript: '>=6 <7'
       typescript-eslint: '>=8'
 
-  '@panates/eslint-config@2.4.0':
-    resolution: {integrity: sha512-SGPvllTs6RvEzY6sr6k5FWLRHIMpO3brCG1OhcvqvjP4HXvRUmZuxFZZ7kp3aaSGRTfHdXSe6fBh0PLgF0PT/g==}
+  '@panates/eslint-config@2.5.4':
+    resolution: {integrity: sha512-0WdgbYubrl7cam75Qah17Y5ICVlaazXQxHrieumZjpQ2xvTpSJptBqJCTkIRIYzx4xUwkfBuIbhzf0NWEN549Q==}
     engines: {node: '>=18.0.0'}
     peerDependencies:
       '@eslint/js': '>=10'
@@ -1224,8 +1233,8 @@ packages:
       eslint-plugin-simple-import-sort: ^14
       globals: '>=15'
 
-  '@panates/rman-preset@2.2.2':
-    resolution: {integrity: sha512-i7u+LubHUErfj0lUpRjdDRkw7bzNbnl3uv2Wq6VvidsWnrKUIHfWlUb58FoQNO5J5U1JMAmCALUNQwDH1slG5w==}
+  '@panates/rman-preset@2.3.4':
+    resolution: {integrity: sha512-T2i63fPkZDiTKqSdmCsITgAMK8l2KcKZoYPrTnZ2iLsPlvUZCdEw8VVhAYcOaNuJtRAgSGzkWQGPSm1geUkumw==}
     engines: {node: '>=20.0.0'}
     peerDependencies:
       dpdm: '>=4'
@@ -1233,8 +1242,8 @@ packages:
       prettier: '>=3'
       rman: '>=2.39.0'
 
-  '@panates/tsconfig@2.1.8':
-    resolution: {integrity: sha512-XETzSW6BXQbwA2bQAVn6Wf/xjmyo/B7lViWUuYa41ybzmxkj1NLXhPBTHqYWiyCaxhv4u8VqJmCHf7uF0nGAwA==}
+  '@panates/tsconfig@2.1.10':
+    resolution: {integrity: sha512-gaPhdXTpSJ9Nr1c/49o3poKUVS2msXIS7fp0exVncVWIefXNtKrEdr7yHtOiMWuCGAEeocxSzO4udQ345UzEpA==}
     engines: {node: '>=18.0.0'}
 
   '@pinggy/pinggy@0.5.4':
@@ -1249,88 +1258,99 @@ packages:
     resolution: {integrity: sha512-EhSFuWB7UJ5rRu0BWHo7p/fkiNbPAR4WMTtxoLLy24LsjT4Zae3Z6q/rY+TT0sqhr8OKaveTbEwsceJobD2FOQ==}
     engines: {node: '>= 22.19.0'}
 
-  '@platformatic/kafka@2.20.0':
-    resolution: {integrity: sha512-4xDLiPu6Jjz1nivf8YhIGWKwPNSkSTX3GQRFfbc1QXy73VX+xzcP026Pfqjgj+iuL9FEMm7zP0qEsIHl6BAs+Q==}
+  '@platformatic/kafka@2.22.0':
+    resolution: {integrity: sha512-Ixaepp4qDiYmNt+daAnGdvdsnBvnCnHSl8eIGQnTxj4t/XK9XyD9t5LwQOthNMcx7ROOTlyztsFt9Mc5av3nkw==}
     engines: {node: '>= 22.22.0 || >= 24.6.0'}
 
   '@platformatic/wasm-utils@0.5.0':
     resolution: {integrity: sha512-u3AYabIiZDvkxeP0IJw/bDqwH32+mFzDc7rwWYmywGakKM2Pez0MLTd+Eq1RHAQKc4sixZxmlSh0TDj80nnCsA==}
     engines: {node: '>= 22.19.0'}
 
-  '@pnpm/exe.android-arm64@12.18.0':
-    resolution: {integrity: sha512-fOF6IwgvnUKEmVedGqiAsNPfN2Ry8GvaqzSQOiF3RJFbpBfPKO/6YT54s1GjToyYinRxw9preHHPe4y2N3SzhA==}
+  '@pnpm/exe.android-arm64@12.28.0':
+    resolution: {integrity: sha512-YGg2VpU/OGotgDmCPBJwIATmwiFJ8WEY1NHgX7dLampNvCbgTTOYV3FY7n39QP+bzcVB9N9yZomtWteKDapacA==}
     cpu: [arm64]
     os: [android]
 
-  '@pnpm/exe.android-x64@12.18.0':
-    resolution: {integrity: sha512-6OiolnaCsB3/GcJ9XNrenbUH3zFHRJ+5QynrMUUEyThbgnnCzWxa199hpQlOmxN4rAXuYQ0IYgWFNUZxyzg31Q==}
+  '@pnpm/exe.android-x64@12.28.0':
+    resolution: {integrity: sha512-dg8ljKwZEVs9/y+tuoJY8C5EgzU72x6eRuHVy51H0YUB4txDlsodbUqS6u2Opho+lGhTjMPqGFWYTHQs8SikHg==}
     cpu: [x64]
     os: [android]
 
-  '@pnpm/exe.darwin-arm64@12.18.0':
-    resolution: {integrity: sha512-zkq+4YzVIX39ETYLyC3W7LY7MpHEU/J3nRhHl4i2yPld2Cf2+rEKRh3ejJ4AmaQ77HHJLCktY4Z3jq0fpcxFXg==}
+  '@pnpm/exe.darwin-arm64@12.28.0':
+    resolution: {integrity: sha512-RjEfVMpuwwKiEImhtoRxooIlRxXtyklzyiIL7Dij/P2bAoj9bV6iyJCP4LjwFpUBFSwLxEKfxkDvONKZENDbxQ==}
     cpu: [arm64]
     os: [darwin]
 
-  '@pnpm/exe.darwin-x64@12.18.0':
-    resolution: {integrity: sha512-qMsL9qx92unOTa6hgkfiTJv8ceZaTx0IQg7InhYDVX2ZrTECujaVEEVypnJK5m3eGUsP1KD7Y4qIgleCwfRsYw==}
+  '@pnpm/exe.darwin-x64@12.28.0':
+    resolution: {integrity: sha512-bqhVrmTkkD6SBFQVwmyBpavjotb2xHFY3cMJkOXt2E2Q+yluahfIxVlescBBSpUgknl6X/QHeTFskukMDjBUPw==}
     cpu: [x64]
     os: [darwin]
 
-  '@pnpm/exe.freebsd-x64@12.18.0':
-    resolution: {integrity: sha512-/9vy/4ms52cU4MjZ5NhHd6N2d9L9W0kARf5/ff2tweAHu0VeUzs/0qp/7ZHFuddm2Wa/m0AKQoPum9AVUCqKsw==}
+  '@pnpm/exe.freebsd-x64@12.28.0':
+    resolution: {integrity: sha512-8vWbm8bqfVUOfRPAXXBPg2dgOSWpv9F4DUhY9USbEMmy2N2NOmM87IuGzdDl4pNtXGg7Icwm6oBtLWE9cC0+0g==}
     cpu: [x64]
     os: [freebsd]
 
-  '@pnpm/exe.linux-arm64-musl@12.18.0':
-    resolution: {integrity: sha512-Vp+TIMPPyackVCXkOdEKH/RmAn/r07EcIyrgZYQK7VrkksqZOie0GnWIx+85mPqeFEYCRtXIZAFJ9L4ceTndDg==}
+  '@pnpm/exe.linux-arm64-musl@12.28.0':
+    resolution: {integrity: sha512-uMQ0jc3pUo69gqV5Tl1k8MyImxxPdV+sinicJHRcNDkRG/DDdB1CyN8uV7C2B1zXG+k/qGviWD/d05XRljzzAg==}
     cpu: [arm64]
     os: [linux]
     libc: [musl]
 
-  '@pnpm/exe.linux-arm64@12.18.0':
-    resolution: {integrity: sha512-2dpyVBCHT+FfpuQh9i+7MXAqNWYLCvD5vYr5p6Eimxoga8USLnjbUgyj72AOrO0hjc5ri3TEFP3jiyBHjkSZpQ==}
+  '@pnpm/exe.linux-arm64@12.28.0':
+    resolution: {integrity: sha512-YFAAb/yB0g2xKskSnBZzL2Vp9FO8vH/VjPCEU+X0tGdcSIeSYC6E69/gtMUO6P0iC3tP1g5zgKw+IKR9VAO1bg==}
     cpu: [arm64]
     os: [linux]
     libc: [glibc]
 
-  '@pnpm/exe.linux-ppc64@12.18.0':
-    resolution: {integrity: sha512-BBOOOfNJ2QwIIya3eKqOjiN4WNTszfRz7HCvw9XggcT7+ftMjNP8XJ/GfW+ltCBeUFR9d8WBVsr2m/NLjX2CZQ==}
+  '@pnpm/exe.linux-loong64@12.28.0':
+    resolution: {integrity: sha512-Fw8RYQhs4ngPIoA5rWpSx0HL3vhLDHa4YOyMLRkA4YMKm0+EAcQ+7J0aywB8kSMCPs5FyBlmZF/DXRPdmgWVRw==}
+    cpu: [loong64]
+    os: [linux]
+    libc: [glibc]
+
+  '@pnpm/exe.linux-ppc64@12.28.0':
+    resolution: {integrity: sha512-P865Vd0X4WRkjlwoUCGeCNRSwV/yknzCV8jRupNzBPkEn22ipWT1Q0fdTzw+wDtHTVWPtLNIW6tPUNMbEWylVQ==}
     cpu: [ppc64]
     os: [linux]
     libc: [glibc]
 
-  '@pnpm/exe.linux-riscv64@12.18.0':
-    resolution: {integrity: sha512-7kMN77xSOYJX8GPSH5RbNAc5oM61LMmcSUukDDUwllnZPXm8GRPskCNsTWy8SCw01Kr1FB+5SwGNMiTdiziLNQ==}
+  '@pnpm/exe.linux-riscv64@12.28.0':
+    resolution: {integrity: sha512-Vyk9kfvKBMcx8Iik4YlcWBUwous4GkkfuiQWCqQZowCdenshB0Ih/ldd4By30SnO1aXUYbIC+4tpXj7kpAdHog==}
     cpu: [riscv64]
     os: [linux]
     libc: [glibc]
 
-  '@pnpm/exe.linux-s390x@12.18.0':
-    resolution: {integrity: sha512-htuSCpEcmDzhKoJqXbPkvfr176dBHU0QIF5mWcRiqxRXAB/1JoYiMYotfjWpk+ztgpB9qlx4XnWlLFAf7gzc6g==}
+  '@pnpm/exe.linux-s390x@12.28.0':
+    resolution: {integrity: sha512-AedJmqZwM0ZJgz2X9AM00Gz/9wVSyCpClEGVKiO/w0FOrpT67SEQjViDOVA9Q/WGsKAnecVfVgyfgvTbmRBisw==}
     cpu: [s390x]
     os: [linux]
     libc: [glibc]
 
-  '@pnpm/exe.linux-x64-musl@12.18.0':
-    resolution: {integrity: sha512-Uj+vzfIQ62kDP10x36yHZIXVs5ohdNtiPYwn5FhCLlNScHPo0OAI+ShGDtLofiBXKE7umu71Jmjm7N8a8zVcDw==}
+  '@pnpm/exe.linux-x64-musl@12.28.0':
+    resolution: {integrity: sha512-jo5Gg5DvgMuV8oZ+aViLZ0CSJjeYx+jqZPVste3+Tf82YD72QTYHQHIDNQpdHwEws6d9Y2GZRVO15+233JI0JQ==}
     cpu: [x64]
     os: [linux]
     libc: [musl]
 
-  '@pnpm/exe.linux-x64@12.18.0':
-    resolution: {integrity: sha512-OJ+X2wcraldCwj75pCIerWARQSRpdfj0eBTs/2ODyhfeW46ylOnjTIE/GKra6Mn6E72/gBmXS8igrUioa+F9fQ==}
+  '@pnpm/exe.linux-x64@12.28.0':
+    resolution: {integrity: sha512-hzT0UVCGIcvN+1/kCLLmBXV0OU8xAtW7wCGEZYr+KHiotWBUIvxtLLxeuZ+lQ1RBdBxkeFn1DYSxRIR3B/PrJg==}
     cpu: [x64]
     os: [linux]
     libc: [glibc]
 
-  '@pnpm/exe.win32-arm64@12.18.0':
-    resolution: {integrity: sha512-wEY6jiACGcbhhi5yD59doHqNTndS7AaujaPmtWAu1DKkHru2hy5fJ9yUGecW72Ypaw2/I3BEprfMOopap2NQtw==}
+  '@pnpm/exe.netbsd-x64@12.28.0':
+    resolution: {integrity: sha512-W9UBoKVIA+2FlepxNkrk4ycQSo24N91VgLgp0fbblYPASXr0BBRp0gMKhEt3VW37yfAHMfq0KvS0dcrxpXj7kw==}
+    cpu: [x64]
+    os: [netbsd]
+
+  '@pnpm/exe.win32-arm64@12.28.0':
+    resolution: {integrity: sha512-HwQvaCN0fo3rr48CVIVKgVf43AOUzvh2xh+FrpBBMBziphLxbhilGBrUvUPQgONCf5kkjxONe3cl5rMY1dz20g==}
     cpu: [arm64]
     os: [win32]
 
-  '@pnpm/exe.win32-x64@12.18.0':
-    resolution: {integrity: sha512-5FJkghO7RLRkQpWxeVEygW9XsmnNuxzPfXbgwFWCHsFyFhpDn/vOdL88ToQEM0Kt5igdW5s6U0/IDH8Dvkt3pg==}
+  '@pnpm/exe.win32-x64@12.28.0':
+    resolution: {integrity: sha512-JT4sRqf2wGGDoV7Fsnl3a7Oj4h76GIYTKFaRr0x/seikXAkc8S+wUI1OoXQLs+pps0kGiaU9/FUMRO3QrWFP3w==}
     cpu: [x64]
     os: [win32]
 
@@ -1401,105 +1421,105 @@ packages:
   '@sinclair/typebox@0.34.52':
     resolution: {integrity: sha512-XiMQh7qqVlxZzcVD+kkGMNGMzcTrDMLWI7S4x7z1MkCkbDPrekpZXEUK0eZqZFMuHQg2a2DZOcDIh9o5v3Gonw==}
 
-  '@sqb/builder@6.5.0':
-    resolution: {integrity: sha512-G+8SvglqZikdo/cpvIH8GNyzlRId9oRQpncyxJWO4SvjNehx1L9wIuXN5p0xCaD/y9DpkZilEr/aLb9lSeecmQ==}
+  '@sqb/builder@6.10.0':
+    resolution: {integrity: sha512-erU7tf/Oh0LZD5uDAycBB8fPJ1TI3HTjOUtom2kKrJIMzaazM0fUdUNDgDkRUt+GGfLsUOi0NYVRirpgrN8N5w==}
     engines: {node: '>=22'}
 
-  '@sqb/connect@6.5.0':
-    resolution: {integrity: sha512-oG387c8lKLFKmuME+wkbH3kL9Upp1Ane0kJbDdoPg4czpDOetxUIIKMoQqTmEkx1v/kq8n1Ph+fEbpgTLPwEjw==}
+  '@sqb/connect@6.10.0':
+    resolution: {integrity: sha512-O+uLFB2H7tFpvzBzB8Cmkjw+9baTmcYOXi2ISEb1eeVCDOuhJa4h2yrKEN4bPZKUrdSEYjdIbLL6T0zgwxSpRw==}
     engines: {node: '>=22'}
     peerDependencies:
-      '@sqb/builder': ^6.5.0
+      '@sqb/builder': ^6.10.0
       reflect-metadata: ^0.2.2
 
-  '@sqb/mariadb-dialect@6.5.0':
-    resolution: {integrity: sha512-G61vs4tfiJ1rljQLsOE2NSK/V1RAx2nShWLe1Fj7vHuz4pKNkl1rfVu43cUDWaAaJPefnYQMqMBh4bKzwUSPuA==}
+  '@sqb/mariadb-dialect@6.10.0':
+    resolution: {integrity: sha512-D9AW/U3VhMMYAD/hpDqfRybftgUea9T/A1vMqdwyvGdy2j+m/cUY6rSjvhbYkqncnSC4ybarhoE3p7ndRfP4aQ==}
     engines: {node: '>=22'}
     peerDependencies:
-      '@sqb/builder': ^6.5.0
+      '@sqb/builder': ^6.10.0
 
-  '@sqb/mariadb@6.5.0':
-    resolution: {integrity: sha512-n2Qge4vIr/hp8De3ag499nIZTLs19ri70JogeoaNbRj+pb9RGr5KHkcsexhZBUvP4/Xa11cN4Ul7LxO/IChoHw==}
+  '@sqb/mariadb@6.10.0':
+    resolution: {integrity: sha512-thFcXlbb2is+vE9Es/Q9Ip+cTCwR3HAfRQm2wXTTkJdOdjeYwehm7EJJ9+byO1KE82UI9v9GuClIWyhHuUWcSw==}
     engines: {node: '>=22'}
     peerDependencies:
-      '@sqb/builder': ^6.5.0
-      '@sqb/connect': ^6.5.0
-      '@sqb/mariadb-dialect': ^6.5.0
+      '@sqb/builder': ^6.10.0
+      '@sqb/connect': ^6.10.0
+      '@sqb/mariadb-dialect': ^6.10.0
       mariadb: ^3.5.5
 
-  '@sqb/mssql-dialect@6.5.0':
-    resolution: {integrity: sha512-y/R8UQF3/jHIzhzAgZHnYsZ79fXyXLtey0h2I0zOtxCT7fhlzY+ByeS8KTskj9eCf/4W3gZdp0zYPVKBRXZdvw==}
+  '@sqb/mssql-dialect@6.10.0':
+    resolution: {integrity: sha512-C4zqsIxrXscbYysx8QjqIxL4f2Dl+uWGVSk9PwTE3b91HKHOeoSNrbQ8955ThY9hptX1AWjvHg9HJebgOfgCdQ==}
     engines: {node: '>=22'}
     peerDependencies:
-      '@sqb/builder': ^6.5.0
+      '@sqb/builder': ^6.10.0
 
-  '@sqb/mssql@6.5.0':
-    resolution: {integrity: sha512-LB5GUIln96n1dI002gWGNEY7V99h+Z46788Tp1gWrtW1M9oq06AeNx0zMhgiHGelRmyZkxCJloYpOaeNx7nDuw==}
+  '@sqb/mssql@6.10.0':
+    resolution: {integrity: sha512-5IW21t0wIW1dxDvOxQzlE9yjY+LbhSp4RsBWl8seLu4y9N3rKmcMIlbf55TbwxJt70EsNV9lx6a6WyTJtPdZCg==}
     engines: {node: '>=22'}
     peerDependencies:
-      '@sqb/builder': ^6.5.0
-      '@sqb/connect': ^6.5.0
-      '@sqb/mssql-dialect': ^6.5.0
+      '@sqb/builder': ^6.10.0
+      '@sqb/connect': ^6.10.0
+      '@sqb/mssql-dialect': ^6.10.0
       mssql: ^11.0.0 || ^12.0.0
 
-  '@sqb/mysql-dialect@6.5.0':
-    resolution: {integrity: sha512-X48WONMI1mH5e5AewQnfZFErM13kgDRz1mcIMwm01lzv0iLGoJVaFk6Q5L/ZT2+yHtooLszD+WhGwmuZhsyg0Q==}
+  '@sqb/mysql-dialect@6.10.0':
+    resolution: {integrity: sha512-Yb36Ui7Ja2bXQgJcR7O4At3vdyBpdQee5xXXJv4LD/8c3xZFdYUpg4kBUF6Xp3hjTXJ4oumn1gbon4YUIDueLQ==}
     engines: {node: '>=22'}
     peerDependencies:
-      '@sqb/builder': ^6.5.0
+      '@sqb/builder': ^6.10.0
 
-  '@sqb/mysql@6.5.0':
-    resolution: {integrity: sha512-FoZch00sNbg2XW+mb8FEktqCWSqZOBQoBz/zP3DL1a25V45ABmfo1RklXng7vJLwcCCWe2VpZSqj11vAxMzf1w==}
+  '@sqb/mysql@6.10.0':
+    resolution: {integrity: sha512-wwYxAPeiGikXlsNIUoZBxoSsv8jZTki4DDy7dPdw+78AXvL3gSSgdv28B9Z/Fig3716TMdJTCLikGXCX5Ey9cA==}
     engines: {node: '>=22'}
     peerDependencies:
-      '@sqb/builder': ^6.5.0
-      '@sqb/connect': ^6.5.0
-      '@sqb/mysql-dialect': ^6.5.0
-      mysql2: ^3.24.6
+      '@sqb/builder': ^6.10.0
+      '@sqb/connect': ^6.10.0
+      '@sqb/mysql-dialect': ^6.10.0
+      mysql2: ^3.27.0
 
-  '@sqb/oracle-dialect@6.5.0':
-    resolution: {integrity: sha512-r0J7x3cTvKwhHwZkeZOkcXezhFHppN+sz35690EXFGU3W7U9u3qeUSblkUhxcm04/tpMHM3omW8OzqMZjRkSHQ==}
+  '@sqb/oracle-dialect@6.10.0':
+    resolution: {integrity: sha512-vw836T9BlYmPm5jUWjIuWO24EDF4pF1wQsSEE5i2VP+QlqQ3kp/aFJiJ5Y3s2sMMrsoepHMUyikFqNAE2mYZoQ==}
     engines: {node: '>=22'}
     peerDependencies:
-      '@sqb/builder': ^6.5.0
+      '@sqb/builder': ^6.10.0
 
-  '@sqb/oracle@6.5.0':
-    resolution: {integrity: sha512-fbLN6nFQcAVru+ZVF9+nQ+e9Q5EIrIqXkun6Kpc0/fjvn6lYZ1HUCHEqLW9vCqMcMFgL4NKk6seCDW9qwntQKg==}
+  '@sqb/oracle@6.10.0':
+    resolution: {integrity: sha512-CzDy4OCy/aPFod1g0k2fyulVQbvQ5fevptCpjOW0+pm4MWEKJnCq/VmF9fdVp507NH+7jSHnqlwvJ9Na3TQUhA==}
     engines: {node: '>=22'}
     peerDependencies:
-      '@sqb/builder': ^6.5.0
-      '@sqb/connect': ^6.5.0
-      '@sqb/oracle-dialect': ^6.5.0
+      '@sqb/builder': ^6.10.0
+      '@sqb/connect': ^6.10.0
+      '@sqb/oracle-dialect': ^6.10.0
       oracledb: '>=6.4.0'
 
-  '@sqb/postgres-dialect@6.5.0':
-    resolution: {integrity: sha512-gPbDTYJFPGhvqCpn3LOwMpUkSvispvlRGmbv9I635mtPR3yHj6nkQQFHRuYsYQdQgjsqtrATWw3bK4bBfmc72A==}
+  '@sqb/postgres-dialect@6.10.0':
+    resolution: {integrity: sha512-KnMiokoiFF5q+T/LGVzB0DRoUsgds7Dc6kLQVMFwmapQFRPnTygE1nMFf+DL4O9CFaKxQ/q108dNGOiGGvLG+Q==}
     engines: {node: '>=22'}
     peerDependencies:
-      '@sqb/builder': ^6.5.0
+      '@sqb/builder': ^6.10.0
 
-  '@sqb/postgres@6.5.0':
-    resolution: {integrity: sha512-gA8XWQYV8H3FjEHGrvH6MLyVLypUiJ0xV4RSclQZVAcLkzX8ihVjv/b05p7aReNNbH2NE/GayZPSIMQlslTooQ==}
+  '@sqb/postgres@6.10.0':
+    resolution: {integrity: sha512-KdxAgHmPH/wN6bTR04TkB7kk236Ly1tGlFcYZoegt89wi/alThR+3ObRTWKX/cafIFjwwDnmtmvbmKkCuXsvDw==}
     engines: {node: '>=22'}
     peerDependencies:
-      '@sqb/builder': ^6.5.0
-      '@sqb/connect': ^6.5.0
-      '@sqb/postgres-dialect': ^6.5.0
+      '@sqb/builder': ^6.10.0
+      '@sqb/connect': ^6.10.0
+      '@sqb/postgres-dialect': ^6.10.0
       postgrejs: '>=3.8.0 <4'
 
-  '@sqb/sqlite-dialect@6.5.0':
-    resolution: {integrity: sha512-LuAXENfDM8blsJWXm5ZNIc+dU6NHoa9Frz2lPVkafB5jeoNKJO/7dwR/zHesRQWFDHuJfl0DTeaNpcmrUqKRTw==}
+  '@sqb/sqlite-dialect@6.10.0':
+    resolution: {integrity: sha512-NxJyUhYpguDnrvXCZCu6hJxy0fjoqty7a9mAll+fHuxcybgfPU6Q2LXrx0zRyMYYl1PVFnSHJBNvGwT1kSW1gA==}
     engines: {node: '>=22'}
     peerDependencies:
-      '@sqb/builder': ^6.5.0
+      '@sqb/builder': ^6.10.0
 
-  '@sqb/sqlite@6.5.0':
-    resolution: {integrity: sha512-TN58K8jH520193EZS8UZfSPp/tLF9YzTM3/7ZQAkbgmLzZcGo/AXHawLhZfO2icsK0PEZCdOKDzTPIE96Mod4Q==}
+  '@sqb/sqlite@6.10.0':
+    resolution: {integrity: sha512-FMR/kCXbONSNL2/sXi697DGyBOtxhsgwoyXisdLkrDfpYR/mHx1sDBSwJ43xIKS/neXOVmyn7GCFj6lWEqgdzQ==}
     engines: {node: '>=22.5.0'}
     peerDependencies:
-      '@sqb/builder': ^6.5.0
-      '@sqb/connect': ^6.5.0
-      '@sqb/sqlite-dialect': ^6.5.0
+      '@sqb/builder': ^6.10.0
+      '@sqb/connect': ^6.10.0
+      '@sqb/sqlite-dialect': ^6.10.0
 
   '@swc-node/core@1.15.0':
     resolution: {integrity: sha512-WAerrrl087WgenB92XG4Th2t0NQFfMNLYSe0sW2cEMMqM/LQmP4rozsDJl0vuzTrbewjpKQryxFXI+aYig/dBg==}
@@ -1517,86 +1537,86 @@ packages:
   '@swc-node/sourcemap-support@0.6.1':
     resolution: {integrity: sha512-ovltDVH5QpdHXZkW138vG4+dgcNsxfwxHVoV6BtmTbz2KKl1A8ZSlbdtxzzfNjCjbpayda8Us9eMtcHobm38dA==}
 
-  '@swc/core-darwin-arm64@1.16.22':
-    resolution: {integrity: sha512-PddkOjOK3MK01AVOvqG309iAJ0hn5vK37ug9g5Zt5e2aWF3IhVLdDLjMePXts1zi8yc4ild2h9FYCkVYb5+Qcw==}
+  '@swc/core-darwin-arm64@1.16.31':
+    resolution: {integrity: sha512-F9jcVCyk1qUmmDI0WRGvof4AE29XmDQo+fL+u6EceMWNMJZV68g1FZfnnSWBFLBTmPfiJD+iJI+nS2S1z97oHA==}
     engines: {node: '>=10'}
     cpu: [arm64]
     os: [darwin]
 
-  '@swc/core-darwin-x64@1.16.22':
-    resolution: {integrity: sha512-Zzia5cuIQFLTfZyf5mC1JvRMPW1VlxbvkZ0qNESoD4okE6T6Us2ZNVZ5XMVELqkYNw9eL2GeuMJgDIHBdYo7Gg==}
+  '@swc/core-darwin-x64@1.16.31':
+    resolution: {integrity: sha512-mBTOiapeW0E1OekY+xogzzf8FY5yvSrRERxoFzig5Ojw1PjBZhdghFmW8JwxszBXUvlDTKtUp6s6CrmDwc8CQg==}
     engines: {node: '>=10'}
     cpu: [x64]
     os: [darwin]
 
-  '@swc/core-linux-arm-gnueabihf@1.16.22':
-    resolution: {integrity: sha512-GI6VICiuYc7mb61XenLtiEGoOXTXDdUda8w0bu29Mh3Z6rhuTkAiBAdDFpdww2QNV0iACY5ylUSL127I6Nx8yQ==}
+  '@swc/core-linux-arm-gnueabihf@1.16.31':
+    resolution: {integrity: sha512-sGH6ncuD/i+DT5o+oNMZOQivczFl37Cv/eKsyK3W26Y/zXNQ8bIyUNnPqCewGhXsaVfuyEwHja4Kly7tct11xg==}
     engines: {node: '>=10'}
     cpu: [arm]
     os: [linux]
 
-  '@swc/core-linux-arm64-gnu@1.16.22':
-    resolution: {integrity: sha512-Ic+qrMmV78QdlG9irJuc/37xSqY7+5ZFhg4kaYbF82UQkaEfWgqGSUbU75Y4To21eaBB07c05kbXmTWTrvPURA==}
+  '@swc/core-linux-arm64-gnu@1.16.31':
+    resolution: {integrity: sha512-TpHFuaV2VH1YNtucHE3X+BMr9CW0ZY4DgH3EKhqxGwu0nOD6IC/g3U14toqnaYJMF8oE1ShaGigeJNZ8YgdPIQ==}
     engines: {node: '>=10'}
     cpu: [arm64]
     os: [linux]
     libc: [glibc]
 
-  '@swc/core-linux-arm64-musl@1.16.22':
-    resolution: {integrity: sha512-ophleEwlj0SqkzYPDJ7xMPK0+MnWfc4+u9GzDYLLFG1TkIJuwj0rHNWto4MmKo00TylHFwGx9+5bLs/+YZ00IQ==}
+  '@swc/core-linux-arm64-musl@1.16.31':
+    resolution: {integrity: sha512-OmL1/npbQLg6T0SLMArdGoTsc+5sSj8nWA6xTO+qqYGnTVclkKVjt66eQWgbgECGRZOfugxMOq3ODQ0pHFWsWw==}
     engines: {node: '>=10'}
     cpu: [arm64]
     os: [linux]
     libc: [musl]
 
-  '@swc/core-linux-ppc64-gnu@1.16.22':
-    resolution: {integrity: sha512-/4kR7SafFsVqY8N4HSepTs4Ni9YA0OY6n/SVBk/V15PhDiw97stG9SVqvgc8EzC+3XOe4pTmwlvFLWzNYfuNWg==}
+  '@swc/core-linux-ppc64-gnu@1.16.31':
+    resolution: {integrity: sha512-CGM2g6sFGvKG9cOYbW9zb/p2qU9BLcBiLMoTiNzn5HHObvgZ2XB/3ooYvH+dE2wc790Kf9aH2XGbOHFYSOhZ7g==}
     engines: {node: '>=10'}
     cpu: [ppc64]
     os: [linux]
     libc: [glibc]
 
-  '@swc/core-linux-s390x-gnu@1.16.22':
-    resolution: {integrity: sha512-b3GQqKmHBHUFQby1sh/QLtNQMMXTSBUhnmXcJ5qSrWbkYnhljIW3Y+30eMrrxCfy7HXLLDug1sjlhJDhf3tPhA==}
+  '@swc/core-linux-s390x-gnu@1.16.31':
+    resolution: {integrity: sha512-8N33/3IPZP9mkIwbqW7fET2zsw7dRS7kYpchO98XUFvRrmXIFO1puCfM2hzw8/qVGcPNbz9w1XkuiL7+/op/cw==}
     engines: {node: '>=10'}
     cpu: [s390x]
     os: [linux]
     libc: [glibc]
 
-  '@swc/core-linux-x64-gnu@1.16.22':
-    resolution: {integrity: sha512-u9hdfNEI3oI/dTRJ+In8G32EgfFpZDvMoI5elIERl6/XfaIzE9gpv4WomhKblAXA1+EYyLfDCS1EFFKQlBXTQQ==}
+  '@swc/core-linux-x64-gnu@1.16.31':
+    resolution: {integrity: sha512-+q5W0T0jUIS0GX6h73PVfN2Nj1BpUoMuCouend7K48+BEIxj2fM4IxKD49ymHRmUeYWbSNVk2SovCPOC0iAF/w==}
     engines: {node: '>=10'}
     cpu: [x64]
     os: [linux]
     libc: [glibc]
 
-  '@swc/core-linux-x64-musl@1.16.22':
-    resolution: {integrity: sha512-C3YVRL717kKSSU8n6HaC7sesFSGnHjRuHN3609Wl4epPYVDDutzD6aj7CMcx9cg3WWJ/oE8woDZ8qrCfzmxvnw==}
+  '@swc/core-linux-x64-musl@1.16.31':
+    resolution: {integrity: sha512-yoKdJeDV4h8XtSA4rqFembhjYA3LS0aG17yjgkhl8xYV8PFMvV+BZNqC8SlbHfXgz20ooWppT/BqVXkQhLvMZQ==}
     engines: {node: '>=10'}
     cpu: [x64]
     os: [linux]
     libc: [musl]
 
-  '@swc/core-win32-arm64-msvc@1.16.22':
-    resolution: {integrity: sha512-+MpNuE45LMFo+6RF8vMUqZPmaOfRQIuzCUHJ+jSXwEhiR5KHeZiQ9MaJglZRDeMuML67voCiFLrxqYTqGCbcCQ==}
+  '@swc/core-win32-arm64-msvc@1.16.31':
+    resolution: {integrity: sha512-jKNRSl4km/vY04DyZMWpt57Pyn8i8DPR0Y5+3j0lMs6qv6cxpYWVAKOuAhH/NUQUJEx85QmfFCpf2Bkp9k7LSQ==}
     engines: {node: '>=10'}
     cpu: [arm64]
     os: [win32]
 
-  '@swc/core-win32-ia32-msvc@1.16.22':
-    resolution: {integrity: sha512-z1p/CMDSRqvsE5Gs7axHVl6p+2zjoQTYuGcZ/q+3PMjAxx2bo/+lkpG9ot+725e6lj9os3WwYQrncmOWKVDrEQ==}
+  '@swc/core-win32-ia32-msvc@1.16.31':
+    resolution: {integrity: sha512-lLJmewmSpeehj7jz5E6KHEcFohb/9Uf3l1F5ryg9RPMy0laPCP5HqhhSQujrjwiCURQba2SWapaiUaKC8ISEUw==}
     engines: {node: '>=10'}
     cpu: [ia32]
     os: [win32]
 
-  '@swc/core-win32-x64-msvc@1.16.22':
-    resolution: {integrity: sha512-IyBPJn/SpXsh7i5ZLfQUPJ+R+fuELPI7Sz51igmYMTv2wdnDn/tqnIlAUwQe6AgnclbuJdbOb6crUbyN/zwMzw==}
+  '@swc/core-win32-x64-msvc@1.16.31':
+    resolution: {integrity: sha512-txCwGIhtQtYk9RbP+2Cs1yLCgsgavyhg2mLiqbE7yD0vCq12jN+WqaWg/J+AJtK//PG+Exd6wElgLxZiaHJeSw==}
     engines: {node: '>=10'}
     cpu: [x64]
     os: [win32]
 
-  '@swc/core@1.16.22':
-    resolution: {integrity: sha512-kFqhtSmmNSZqJXIK0l9rF+oNg2efaZoeNbN/4qwbNTWfMRKApc6n7rKx827bw8K+4kmu7iH0LZ144QJTQzulHw==}
+  '@swc/core@1.16.31':
+    resolution: {integrity: sha512-TKiYGmFJSgG6/iqXLk0GQz60TobfZ0afWzibSdmYlS9Djl6d/v/r26QssWtM0iZj+dzj8IJriAGvsqtMc/xiyA==}
     engines: {node: '>=10'}
     peerDependencies:
       '@swc/helpers': '>=0.5.17'
@@ -1613,40 +1633,40 @@ packages:
   '@swc/types@0.1.28':
     resolution: {integrity: sha512-V6Mnml8v09QALx6K0elJ7o9K/MkVDtW3t6L+7Ou/JcWtb3xwId2AH4FeOceySd2JaO87IMw4+6vSZxLm34LPbw==}
 
-  '@syncbridge/common@2.32.0':
-    resolution: {integrity: sha512-PhVlqKqK2t2O3j79ictQwJcc0u2A2ZQn/2U29g8jTl25TutpyInIMMrub/++YFYxvGilob+I1dv/Fu7LcRUH6g==}
+  '@syncbridge/common@2.37.0':
+    resolution: {integrity: sha512-oXoH4Jmvqur/7aihJ9950wchxh3P6jdS2NmYZUjk1HVqxGHyauXRv88gXKoN9mefoGc7HonUi2GG+oYkMCRbzg==}
     engines: {node: '>=22.12.0'}
     peerDependencies:
       '@opra/common': '>=1.17.1 <2'
 
-  '@syncbridge/plugin-api@2.6.0':
-    resolution: {integrity: sha512-pKp1QIMsyRNSmcZW4cEI1qKv14wtoxgCmQzSgNZs6oUtrPzc+sT4cjwnklSE37rVJupPnLTl124sB1uXMe4wvw==}
+  '@syncbridge/plugin-api@2.6.2':
+    resolution: {integrity: sha512-5hlLZ6OuJH6sqDu2mo7+91f6xKlZvoRTXbJVA815supn08V8gcHp6fuNWk1+FVhFKBRSRFeldZvMRMkvkg9jcA==}
     engines: {node: '>=22.12.0'}
     peerDependencies:
-      '@syncbridge/common': ^2.26.0
+      '@syncbridge/common': ^2.34.0
 
-  '@syncbridge/pnpm-config@1.0.0':
-    resolution: {integrity: sha512-UTojxoNnzo36FuS0l/PRg/U/x/ESkIW0FoEtx/ViNl3oFjf4VLWtcmXbbooercfvd1oQ/ISb28eLkfeD+1sBdA==}
+  '@syncbridge/pnpm-config@1.0.1':
+    resolution: {integrity: sha512-EaslFc/DB076COdmi0DtfGaJb3tuBKtBcAWBktxqzcwYIjoNvaMuuBZy0fPuziDsfvJfLuS80/y/H4Rq74LRzg==}
     engines: {node: '>=22.12.0'}
 
-  '@syncbridge/runtime@2.12.2':
-    resolution: {integrity: sha512-kuWC4tBs3JnWn2/EDw7u63tIShhNoGQxaWyEj8MnOUny2zw3boh3K+rdZrOB0i/VbToTZtmIy+xxIy8lx027+g==}
+  '@syncbridge/runtime@2.13.0':
+    resolution: {integrity: sha512-4XWn0T4c0mtwVbwdg1tXICFgNggqTzFcC7dPERPIwQpHLIO/GJpZHmQpoi8/IpS2JINObziomP2ShYmaKTUIHw==}
     engines: {node: '>=22.15'}
     peerDependencies:
-      '@syncbridge/common': ^2.29.1
+      '@syncbridge/common': ^2.34.0
 
-  '@syncbridge/syncbuild@2.21.0':
-    resolution: {integrity: sha512-9xxofc5sPw2wwd2+zrNVHQMPcHbAqrFHZs1/3Sxv0sRqZENIFlUs0RwC+S/oSlPOF1kNZ8GXYx/JVsMT53heSQ==}
+  '@syncbridge/syncbuild@2.22.0':
+    resolution: {integrity: sha512-GZFfAxrXDcj9Kpp0Gtpu3rfqjk6DZCYubiYNP2gwG7E6DvxZYgH7DSdDIA5bQ8dRdqNmTePT2v14oDHaYEzWiA==}
     engines: {node: '>=22.15'}
     hasBin: true
     peerDependencies:
-      '@syncbridge/common': ^2.32.0
+      '@syncbridge/common': ^2.34.0
 
-  '@syncbridge/testing@2.7.0':
-    resolution: {integrity: sha512-YVqjt9rNbfOoicZE83Rn+7obRElr/9V+xqDGWHIumahBKRidpMxULl5dLa80P2c5qcKXwR9OeYMCsYsKDhOIBQ==}
+  '@syncbridge/testing@2.8.0':
+    resolution: {integrity: sha512-4k+JouxH1yNER52yJq8D00GDXNRg3/fE4uJQPc8Jyemxr9wLrpH6UjmXrVx+2xw7YSZ4kfZHqDkiIEdcGlraiQ==}
     engines: {node: '>=22.12.0'}
     peerDependencies:
-      '@syncbridge/common': ^2.30.0
+      '@syncbridge/common': ^2.34.0
 
   '@tediousjs/connection-string@1.1.3':
     resolution: {integrity: sha512-9ZCb//U/Ua1XCDRPyeGPUXG5HGHpoq/6QxPv79q17ntBD5YeEGBQ0q2WlAfr9YvYOkcMRAXFUNY/qfJ6dheWDg==}
@@ -1659,9 +1679,6 @@ packages:
 
   '@types/debug@4.1.13':
     resolution: {integrity: sha512-KSVgmQmzMwPlmtljOomayoR89W4FynCAi3E8PPs7vmDVPe84hT+vGPKkJfThkmXs0x0jAaa9U8uW8bbfyS2fWw==}
-
-  '@types/esrecurse@4.3.1':
-    resolution: {integrity: sha512-xJBAbDifo5hpffDBuHl0Y8ywswbiAp/Wi7Y/GtAgSlZyIABppyurxVueOPE8LUQOxdlgi6Zqce7uoEpqNTeiUw==}
 
   '@types/estree@1.0.10':
     resolution: {integrity: sha512-lTyOMnOcmRBzdCv6/4zUZCrEhV0xrqQiUZBZtVcbmLHBXKLnN8q89v/wKRF/Q0HbwVsqbIG3o5HDoFl9sduM+g==}
@@ -1695,6 +1712,9 @@ packages:
 
   '@types/node@26.6.11':
     resolution: {integrity: sha512-uUyQ2XLEz+EXh34lmS3GhKrkqn/8FU7KUiKRpk347At2bmnMVWss45yz8b4FG/tUtmV1tV/+TVkITItPROyeeQ==}
+
+  '@types/node@26.6.12':
+    resolution: {integrity: sha512-h66s0eBOU3ft10iH445vz5xkINr7pxStqYUwrKDsTPlSFX8cpr95NvPL7//EXRZSWHAS5lhQMp+sRWO5a3teXg==}
 
   '@types/node@26.6.6':
     resolution: {integrity: sha512-MzQj+8Kx3XI40OmUAE6Qoh58ZMNstNNMwn2nfd3qWsfe7nDNSqJNzes4njhz6AHwrSHOffSLwXU6yb474Q4aog==}
@@ -1941,6 +1961,9 @@ packages:
 
   ajv@6.15.0:
     resolution: {integrity: sha512-fgFx7Hfoq60ytK2c7DhnF8jIvzYgOMxfugjLOSMHjLIPgenqa7S7oaagATUq99mV6IYvN2tRmC0wnTYX6iPbMw==}
+
+  ajv@8.18.0:
+    resolution: {integrity: sha512-PlXPeEWMXMZ7sPYOHqmDyCJzcfNrUr3fGNKtezX14ykXOEIvyK81d+qydx89KY5O71FKMPaQ2vBfBFI5NHR63A==}
 
   ajv@8.20.0:
     resolution: {integrity: sha512-Thbli+OlOj+iMPYFBVBfJ3OmCAnaSyNn4M1vz9T6Gka5Jt9ba/HIR56joy65tY6kx/FCF5VXNB819Y7/GUrBGA==}
@@ -2214,6 +2237,10 @@ packages:
     engines: {node: '>=4'}
     hasBin: true
 
+  es-errors@1.3.0:
+    resolution: {integrity: sha512-Zf5H2Kxt2xjTvbJvP2ZWLEICxA6j+hAmMzIlypy4xcBg1vKVnx89Wy0GbS+kf5cwCVFFzdCFh2XSCFNULS6csw==}
+    engines: {node: '>= 0.4'}
+
   escalade@3.2.0:
     resolution: {integrity: sha512-WUj2qlxaQtO4g6Pq5c29GTcWGDyd8itL8zTlipgECz3JesAiiOKotd8JU6otB3PACgG6xkJUyVhboMS+bje/jA==}
     engines: {node: '>=6'}
@@ -2281,8 +2308,8 @@ packages:
     peerDependencies:
       eslint: '>=5.0.0'
 
-  eslint-scope@9.1.2:
-    resolution: {integrity: sha512-xS90H51cKw0jltxmvmHy2Iai1LIqrfbw57b79w/J7MfvDfkIkFZ+kj6zC3BjtUwh150HsSSdxXZcsuv72miDFQ==}
+  eslint-scope@9.1.3:
+    resolution: {integrity: sha512-2xcpwhZm063GTeitwFjQM9AXfCFCNVJVMbvCmNbFs1H+Q8RTx/VkH3HvfvDmDAvg3xiThSTqZ7XcTMsLsHfitQ==}
     engines: {node: ^20.19.0 || ^22.13.0 || >=24}
 
   eslint-visitor-keys@3.4.3:
@@ -2293,8 +2320,8 @@ packages:
     resolution: {integrity: sha512-tD40eHxA35h0PEIZNeIjkHoDR4YjjJp34biM0mDvplBe//mB+IHCqHDGV7pxF+7MklTvighcCPPZC7ynWyjdTA==}
     engines: {node: ^20.19.0 || ^22.13.0 || >=24}
 
-  eslint@10.16.0:
-    resolution: {integrity: sha512-Xu3PRLG/wCaZWZ20gkExUcNqL2mWWsXTR+Lln3Sof4Y9WuA678fH9hrlQ8B6UNwbTnsKdDdBYOd2jxtycXVTGQ==}
+  eslint@10.17.0:
+    resolution: {integrity: sha512-R1P81bAAOJ6qFbOHejCVcrTNSYJkXGLeCbl5Uv6nCUmJwZ5VhCMp/69aFerVxFLe2hfD14vudMFsI9JeLmoMgQ==}
     engines: {node: ^20.19.0 || ^22.13.0 || >=24}
     hasBin: true
     peerDependencies:
@@ -2310,10 +2337,6 @@ packages:
   esquery@1.7.0:
     resolution: {integrity: sha512-Ap6G0WQwcU/LHsvLwON1fAQX9Zp0A2Y6Y/cJBl9r/JbW90Zyg4/zbG6zzKa2OTALELarYHmKu0GhpM5EO+7T0g==}
     engines: {node: '>=0.10'}
-
-  esrecurse@4.3.0:
-    resolution: {integrity: sha512-KmfKL3b6G+RXvP8N1vr3Tq1kL/oCFgn2NYXEtqP8/L3pKapUA4G8cFVaoF3SU323CD4XypR/ffioHmkti6/Tag==}
-    engines: {node: '>=4.0'}
 
   estraverse@5.3.0:
     resolution: {integrity: sha512-MMdARuVEQziNTeJD8DgMqmhwR11BRQ/cBP+pLtYdSTnf3MIO8fFeiINEbX36ZdNlfU/7A9f3gUw49B3oQsvwBA==}
@@ -2354,8 +2377,8 @@ packages:
   fast-levenshtein@2.0.6:
     resolution: {integrity: sha512-DCXu6Ifhqcks7TZKY3Hxp3y6qphY5SJZmrWMDrKcERSOXWQdMhU9Ig/PYrzyw/ul9jOIyh0N4M0tbC5hodg8dw==}
 
-  fast-tokenizer@1.10.3:
-    resolution: {integrity: sha512-Gx+cXmwmKANERAie0vBXMZ1T9YLFKAZoAy+eveA2whBqDXkMzRiirjScoLKsJTF6YbUwVW9ZetIONgrdsKBpxA==}
+  fast-tokenizer@1.10.4:
+    resolution: {integrity: sha512-y2kr/SrctCpShYV2ktLwKorr18a1d8q4+UGCfEnaqkWG72nyHqlDLXxDlWf8hpw8g2JR4P9tKcRh00D+KWtHRw==}
     engines: {node: '>=22'}
 
   fast-uri@3.1.9:
@@ -2406,6 +2429,9 @@ packages:
     resolution: {integrity: sha512-KYAb4c9BJQI6QqGKthV68OHe0badztdXJWKo0WtBA9IuCFPTKvE5ZdUBglP833aMjhaSPNO4A5j/EkzZtGlKjA==}
     engines: {node: '>=14.14'}
 
+  function-bind@1.1.2:
+    resolution: {integrity: sha512-7XHNxH7qX9xG5mIwxkhumTox/MIRNcOgDrxWsMt2pAr23WHp6MrRlN7FBSFpCpr+oVO0F744iUgR82nJMfG2SA==}
+
   generate-function@2.3.1:
     resolution: {integrity: sha512-eeB5GfMNeevm/GRYq20ShmsaGcmI81kIX2K9XQx5miC8KdHaC6Jm0qQ8ZNeGOi7wYB8OsdxKs+Y2oVuTFuVwKQ==}
 
@@ -2432,8 +2458,12 @@ packages:
     resolution: {integrity: sha512-Wjlyrolmm8uDpm/ogGyXZXb1Z+Ca2B8NbJwqBVg0axK9GbBeoS7yGV6vjXnYdGm6X53iehEuxxbyiKp8QmN4Vw==}
     engines: {node: 18 || 20 || >=22}
 
-  globals@17.14.0:
-    resolution: {integrity: sha512-UtdkTVyAJePQv0J2M9Xe4L0ruNSDV314XiIJsADI2Zf40bcdAonE/D/OhAU8AT99oij9mhLByb+NvA3QWZYgCg==}
+  glob@14.0.8:
+    resolution: {integrity: sha512-w68coPgTFGTQL94gtdcEn5pStLRCySYfa4ixIAjvGPBt5mAsLGc4idY61sWUiy8SO3EfZ10UPzAgcnSikzYh7g==}
+    engines: {node: 18 || 20 || >=22}
+
+  globals@17.15.0:
+    resolution: {integrity: sha512-OyBOdPnzu9B2lFpums9/4wcyNHx4haAxY2X5PgO9LqCvXJgKYMMr/1y4TU7om/vTy4eYqRsVes1ZTJEJYKap8Q==}
     engines: {node: '>=18'}
 
   graceful-fs@4.2.11:
@@ -2447,22 +2477,26 @@ packages:
     resolution: {integrity: sha512-iZyKG96/JwPz1N55vj2Ie2vXbhu440zfUfJvSwEqEbeLluk7NnapfGqa7LH0mOsnDxTF85Mx8/dyR6HfqcbmbQ==}
     engines: {node: '>=20'}
 
-  hl7v2-dictionary@2.3.5:
-    resolution: {integrity: sha512-S8feosVqrz1Hqg0vTxYLbevmHmr/luMtu3iyyr6HBSc4iRuGRoYguz4Nhr+9xeT8+mIUeXixDtdJFP0gmaNQyA==}
+  hasown@2.0.4:
+    resolution: {integrity: sha512-T2UbfbBEF32wiepXIsMlTW9+dDYC6wMh/t/vYA4tuOMKqWz/n3vr1NFSxQiyP+zk2mXsoMA/i/7qV6LKut1t1A==}
+    engines: {node: '>= 0.4'}
+
+  hl7v2-dictionary@2.4.3:
+    resolution: {integrity: sha512-VLBlKbQomtaDUe3k3MI7j1+RLzkCcBGW+vXY7xswSBemGfTjdYs1TZ5MpUldQ52ZjFRF8d7ZnLhH3IIJIRtuTg==}
     engines: {node: '>=22.0'}
 
-  hl7v2-net@2.3.5:
-    resolution: {integrity: sha512-OIGMpWiY4fLCuTlUN1CVNsBrJLL2pZqz9eZtmUtwnncqtW+++Au01x181sRosqzfVsRpxYMHgdk8/fcpyYH6qw==}
+  hl7v2-net@2.4.3:
+    resolution: {integrity: sha512-o0MqDmYN7O6eeUvOZ2USJCWZBEG4nPVjYp8SIMhkVF7C6BH6WmzjQoDC3pYYKRbwnucpUnCOVeWXDutsdWvarQ==}
     engines: {node: '>=22.0'}
     peerDependencies:
-      hl7v2: ^2.3.5
-      hl7v2-dictionary: ^2.3.5
+      hl7v2: ^2.4.3
+      hl7v2-dictionary: ^2.4.3
 
-  hl7v2@2.3.5:
-    resolution: {integrity: sha512-C4slK2xUyndTUQMKYMEIFLzM4KvKQhWdRugTKr9pFY+GPa1QtXaKlt/6ybFkMA142HJ4aTepLSczc20wmxHK/g==}
+  hl7v2@2.4.3:
+    resolution: {integrity: sha512-oAZDYMcSPcLK5jQmnfir/QFtT/JEWOI64lQfCVIsqH0bJLVxyudYLWYatnwtSHuzod/2jWaoQH7zeIv2UFy0/w==}
     engines: {node: '>=22.0'}
     peerDependencies:
-      hl7v2-dictionary: ^2.3.5
+      hl7v2-dictionary: ^2.4.3
 
   hookified@1.15.1:
     resolution: {integrity: sha512-MvG/clsADq1GPM2KGo2nyfaWVyn9naPiXrqIe4jYjXNZQt238kWyOGrsyc/DmRAQ+Re6yeo6yX/yoNCG5KAEVg==}
@@ -2511,13 +2545,17 @@ packages:
     resolution: {integrity: sha512-ifK0CgjALofS5bkrcTy4RaQ9Vx2Knf/eLeIO+NaswQEpH1UblrtTSCIvN71qQDMq0PeQ/SSPojvEJp9vvvfr+w==}
     engines: {node: ^22.22.2 || ^24.15.0 || >=26.0.0}
 
-  ioredis@6.1.0:
-    resolution: {integrity: sha512-0ooWUoxEiWEcCA0FFBsmCnYHnjiFgWPQwA144NxpQzLIVkW20JUjAoKtMg+7spFn+6OAI68XwpcLcGKW5xe4UA==}
+  ioredis@6.2.0:
+    resolution: {integrity: sha512-83CkI1bvtxX/Cw02kXUpLe4vrc5UX1N4q3iQawwXTiM2/+G0zSzkvUrTxn8fW4dCuWe5yDOd/HoYfmGLtk4Nfg==}
     engines: {node: '>=20.0.0'}
 
   ip-address@10.7.5:
     resolution: {integrity: sha512-t2v0rkILYv9WXmSL7TpAaU3HXgaFYOPUcH3QHgwQ++gpJuH3bqyMy4Fvt/DJCTKwzH3Cf+bAp5W/mFL39KPLzA==}
     engines: {node: '>= 12'}
+
+  is-core-module@2.18.0:
+    resolution: {integrity: sha512-qyax9fgaKOEC4qK8WZn7Q4IcoZC9RC1O1fFxRcRTq/oMMkWT/uXpqpXa12kzWR409zAt1drYN9N9BO26UmBCmw==}
+    engines: {node: '>= 0.4'}
 
   is-docker@3.0.0:
     resolution: {integrity: sha512-eljcgEDlEns/7AXFosB5K/2nCM4P7FQPkGc/DWLy5rmFEWvZayGrik1d9/QIY5nJ4f9YsVvBkA6kJpHn9rISdQ==}
@@ -2614,6 +2652,9 @@ packages:
     resolution: {integrity: sha512-yKuxmNy2rSbTXw+3SIPanJo+nV4/BS1p26v44IYBFMsswSQySfMMcPHErnOncda7i9HEz0q605rIhSTBVgrZTg==}
     engines: {node: ^18.14.0 || ^20.0.0 || ^22.0.0 || >=24.0.0}
 
+  jju@1.4.0:
+    resolution: {integrity: sha512-8wb9Yw966OSxApiCt0K3yNJL8pnNeIv+OEq2YMidz4FKP6nonSRoOXc80iXY4JaN2FC11B9qsNmDsm+ZOfMROA==}
+
   js-md4@0.3.2:
     resolution: {integrity: sha512-/GDnfQYsltsjRswQhN9fhv3EMw2sCpUdrdxyWDOUK7eyD++r3gRhzgiQgc/x4MAv2i1iuQ4lxO5mvqM3vj4bwA==}
 
@@ -2660,8 +2701,12 @@ packages:
     resolution: {integrity: sha512-+bT2uH4E5LGE7h/n3evcS/sQlJXCpIp6ym8OWJ5eV6+67Dsql/LaaT7qJBAt2rzfoa/5QBGBhxDix1dMt2kQKQ==}
     engines: {node: '>= 0.8.0'}
 
-  lightning-pool@4.15.0:
-    resolution: {integrity: sha512-y51LmbnUybEa4Ga1oBlMxd+q0gW+OwZAXGkHzXmOA9mmbi8azmNxNIZpnJ/DxaMLkX18U1g2odgb/EgltbtQNw==}
+  lightning-pool@4.15.1:
+    resolution: {integrity: sha512-QblHuNdoI9HygnUeftiAlmgpfP8E5akYErvpKfmO9DHi8ZhzeLYKGPv8biOQ1qk18PZaawdHz9Hsym2TFVhXBA==}
+    engines: {node: '>=22'}
+
+  lightning-pool@4.15.2:
+    resolution: {integrity: sha512-hUoF8Gu+8riSxXTCmwszAHd6wmk0jTAbaRv5Ca9epQve2tlCaLxxDJVFsOGwIWiJElEJ3iUIX4zRBLwsu0feRg==}
     engines: {node: '>=22'}
 
   locate-path@6.0.0:
@@ -2714,8 +2759,8 @@ packages:
     resolution: {integrity: sha512-hXdUTZYIVOt1Ex//jAQi+wTZZpUpwBj/0QsOzqegb3rGMMeJiSEu5xLHnYfBrRV4RH2+OCSOO95Is/7x1WJ4bw==}
     engines: {node: '>=10'}
 
-  mariadb@3.5.5:
-    resolution: {integrity: sha512-xvR622+h/ANbFvbi5SCkGnJWAFG2pGCUdSyISXXU3ObJ+P2X8KqdF8goCXquCD/lKnmqDeWfgTt1YY7dDI5i2Q==}
+  mariadb@3.5.6:
+    resolution: {integrity: sha512-6jRhemv/p+BmNrkxQ6cAuu0rQS50ZXI31SsZi0iWx1AtMrmjFvErcejkhIk5Gn84ss8aHGmk6bfwZswdT6pdHg==}
     engines: {node: '>= 20.0.0'}
 
   markdown-table@3.0.4:
@@ -2887,20 +2932,16 @@ packages:
   ms@2.1.3:
     resolution: {integrity: sha512-6FlzubTLZG3J2a/NVCAleEhjzq5oxgHyaCU9yYXvcLsvoVaHJq/s5xXI6/XXP6tz7R9xAOtHnSO/tXtF3WRTlA==}
 
-  mssql@12.8.3:
-    resolution: {integrity: sha512-+EZw4G9YjxMusECzBMs8tcMHEcHSstW5HhiRhi7UpUHUA5nnJgK6sg0pTeUHFo+1pZzXnT6ROfDn6DAyE3KHaA==}
+  mssql@12.8.9:
+    resolution: {integrity: sha512-2IKRzyJ5qxGJWiKuEHnIdqhcaJYe5gzWXKjHowIa9sw5eEhIz9nMwoxV7Sxg0f2WYpq0gBY/EJGuRxCO49KIsA==}
     engines: {node: '>=18.19.0'}
     hasBin: true
 
-  mysql2@3.24.6:
-    resolution: {integrity: sha512-enu73KhbAua2L3dIxjc6qg6ZJ7H3pt1BImZASWNWY5xSsmJ1ZuUPULTDGXgmJbI61vb+nJAG19IZclIq19UidQ==}
+  mysql2@3.27.0:
+    resolution: {integrity: sha512-KpQtTHxL5zxnAgkxeTGxqD7IJozLIXleWLXw814ic07jY/+1N6r2CFjdvzdwGmN8hmKRbkFzWSPigEhpubliLw==}
     engines: {node: '>= 8.0'}
     peerDependencies:
       '@types/node': '>= 8'
-
-  named-placeholders@1.1.6:
-    resolution: {integrity: sha512-Tz09sEL2EEuv5fFowm419c1+a/jSMiBjI9gHxVLrVdbUkkNUUfjsVYs9pVZu5oCon/kmRh9TfLEObFtkVxmY0w==}
-    engines: {node: '>=8.0.0'}
 
   napi-postinstall@0.3.7:
     resolution: {integrity: sha512-jyU4cU4kVAmy/3qjP+DcoQTNXfINHc+dFw54gGqWC8nu0mpV0kOnk7kff+J+Q18SbX0k3Np8Rm7yFjd3phatNQ==}
@@ -2920,6 +2961,10 @@ packages:
   node-events-async@1.5.2:
     resolution: {integrity: sha512-z/RTVL3/FIaNqptlkiLx+49vEuoO3lkLeYEWDmWSkDMOo52XVnr7jyd4Zq/bizdkPiqBOOp7/1BrK6MTEYx2nw==}
     engines: {node: '>=20.0'}
+
+  node-events-async@2.0.1:
+    resolution: {integrity: sha512-dGtAV3FUarae4CWTJpujWV7H3bz1JNTcNlltA7oYTwEZlANvevMA986EzMTxNXSB+kcZoGWB3LUsg8TDwZpSKw==}
+    engines: {node: '>=22'}
 
   node-fetch@2.7.0:
     resolution: {integrity: sha512-c4FRfUm/dbcWZ7U+1Wq0AwCyFL+3nt2bEw05wfxSz+DWpWsitgmSgYmy2dQdWyKC1694ELPqMs/YzUSNozLt8A==}
@@ -2988,9 +3033,9 @@ packages:
     resolution: {integrity: sha512-6VlU9MLXbjVQD04AZCMX28hVtA5bUoadvUqO76MUCVA0ilwJbMiHsITRPfyVm6p/BC0Av/BXMujx39WCe1LEqw==}
     engines: {node: '>=20'}
 
-  oracledb@26.0.0:
-    resolution: {integrity: sha512-ywUqFidj/mPjRjfpOQdzcXT98lhiJzavPCbyPF9JYivcgrpHx7ENj4ZGQDclrpGXeozUBLc5BNXV7yj5qTMxDw==}
-    engines: {node: '>=14.17'}
+  oracledb@26.1.0:
+    resolution: {integrity: sha512-pfxAMA9WrUU/vjTpbWEvB3y/XyKz5dnJRgcGnMDWVJricDqXUt1vjrYmPGiBesQrlOBbJMw+HD29aLdANnzu+Q==}
+    engines: {node: '>=18.12'}
 
   oxc-resolver@11.24.2:
     resolution: {integrity: sha512-FY91FiDBj7ls5MsFS9jN3tjz2o0/zsdSsymlakySaBwVJZorHhkWyICLZMKxlu1R9vYo+sd3z1jwb4J8x7bNDw==}
@@ -3011,8 +3056,15 @@ packages:
     resolution: {integrity: sha512-ojmeN0qd+y0jszEtoY48r0Peq5dwMEkIlCOu6Q5f41lfkswXuKtYrhgoTpLnyIcHm24Uhqx+5Tqm2InSwLhE6Q==}
     engines: {node: '>=8'}
 
+  path-parse@1.0.7:
+    resolution: {integrity: sha512-LDJzPVEEEPR+y48z93A0Ed0yXb8pAByGWo/k5YYdYgpY2/2EsOsksJrq7lOHxryrVOn1ejG6oAp8ahvOIQD8sw==}
+
   path-scurry@2.0.2:
     resolution: {integrity: sha512-3O/iVVsJAPsOnpwWIeD+d6z/7PmqApyQePUtCndjatj/9I5LylHvt5qluFaBT3I5h3r1ejfR056c+FCv+NnNXg==}
+    engines: {node: 18 || 20 || >=22}
+
+  path-scurry@3.0.3:
+    resolution: {integrity: sha512-Ie3c3F+7WJOUCr0r8V8uEunY5Sj4PGFDoBZvFw7JmHJs/+H5GZK+GsIM8tHMcZy7c27Zj+U1NOcVzqlC7tBJpg==}
     engines: {node: 18 || 20 || >=22}
 
   picocolors@1.1.1:
@@ -3030,13 +3082,13 @@ packages:
     resolution: {integrity: sha512-TfySrs/5nm8fQJDcBDuUng3VOUKsd7S+zqvbOTiGXHfxX4wK31ard+hoNuvkicM/2YFzlpDgABOevKSsB4G/FA==}
     engines: {node: '>= 6'}
 
-  pnpm@12.18.0:
-    resolution: {integrity: sha512-nXiC1dyCFH7PxOBiqjSDTgrQKWcQoYN6ERWuASEn02txCeMhrBWYod0KZVl2gbHpmRfhLtDXSerpEYeUM2O+sw==}
+  pnpm@12.28.0:
+    resolution: {integrity: sha512-Hb5zvDuXWpKAPLWLXmXnYawi5gmQ5rxbXYm3PfYW7sdKruX4MpDd1ij+wpiP6Gn7+4gRf2iiyGxdElvatzITaQ==}
     engines: {node: '>=18'}
     hasBin: true
 
-  postgrejs@3.16.0:
-    resolution: {integrity: sha512-tApiv+j4eLlYUZ6yEynuLtoWXbPdQkG8GteMs27HMDN0p5Ks3NGfsyZgTySn/8vNYjgOA205igYi8A6AtL1gWQ==}
+  postgrejs@3.18.1:
+    resolution: {integrity: sha512-MrEu7T3PHHRc/eTt2c42WtyWNqMKwlJFtmZHaZLyuuZlNIlBs85+LbgCrkVLclgPk0e1JKUJRtD3CgURwjUVJQ==}
     engines: {node: '>=22.0'}
 
   power-tasks@1.14.2:
@@ -3059,8 +3111,8 @@ packages:
     resolution: {integrity: sha512-SxToR7P8Y2lWmv/kTzVLC1t/GDI2WGjMwNhLLE9qtH8Q13C+aEmuRlzDst4Up4s0Wc8sF2M+J57iB3cMLqftfg==}
     engines: {node: '>=6.0.0'}
 
-  prettier@3.10.1:
-    resolution: {integrity: sha512-70vp3ZUYoPlFbF9uiTdXHUUCGEIp7d4+6p+8DYbkm2jP7x/3i/paXVF6dopSI3zd/CEitrZN1rc4i85xWmmXlg==}
+  prettier@3.10.3:
+    resolution: {integrity: sha512-BTnIlluKDaNehpeqxmLdnGWzqQymkp9A7bk0oPcKBeXaTGreVa0Kc/Wmu/T1baKNCbxvDPBVCaRP4ZGCfL16QA==}
     engines: {node: '>=14'}
     hasBin: true
 
@@ -3149,6 +3201,11 @@ packages:
 
   resolve-pkg-maps@1.0.0:
     resolution: {integrity: sha512-seS2Tj26TBVOC2NIc2rOe2y2ZO7efxITtLZcGSOnHHNOQ7CkiUBfw0Iw2ck6xkIhPwLhKNLS8BO+hEpngQlqzw==}
+
+  resolve@1.22.14:
+    resolution: {integrity: sha512-1ZjYvR9sbkiwC5+9QHetqW5HmA2pHRMaoupD01t2HlYnV/vydC2zPwLixhsMieSWVZt0JJRg5LVIk0Ow1D/TrA==}
+    engines: {node: '>= 0.4'}
+    hasBin: true
 
   restore-cursor@5.1.0:
     resolution: {integrity: sha512-oMA2dcrw6u0YfxJQXm342bFKX/E4sG9rbTzO9ptUcR/e8A33cHuvStiYOwH7fszkZlZ1z/ta9AAoPk2F4qIOHA==}
@@ -3247,8 +3304,8 @@ packages:
   spdx-license-ids@3.0.24:
     resolution: {integrity: sha512-cLS9TtWkIQFyLkJ3/5aFQAOHOSKTlOs/7WDut/XPSdjom1fJhUdkepeJAKXa9Y05+FabHd0sti+Et559vDtkpQ==}
 
-  sql-escaper@1.5.2:
-    resolution: {integrity: sha512-6CKD38c31SENivxOADeMNLdukOnUxUcflKtzVWzace7Riv1v7cAEym5Cx9Q7gYZ3ezIJI7ZpqecQq8cqNeSSFg==}
+  sql-escaper@1.10.0:
+    resolution: {integrity: sha512-VUdatKvOeFF4AWButQ2W0PhQ0qM2Umd30K4FojOsl/7NpW0Wu0NhRbzIQGoP+/4tjgjuXeGei+WZ6mvCTajcvw==}
     engines: {bun: '>=1.0.0', deno: '>=2.0.0', node: '>=12.0.0'}
 
   stable-hash-x@0.2.0:
@@ -3265,10 +3322,6 @@ packages:
   stdin-discarder@0.3.2:
     resolution: {integrity: sha512-eCPu1qRxPVkl5605OTWF8Wz40b4Mf45NY5LQmVPQ599knfs5QhASUm9GbJ5BDMDOXgrnh0wyEdvzmL//YMlw0A==}
     engines: {node: '>=18'}
-
-  strict-typed-events@2.8.0:
-    resolution: {integrity: sha512-mDCPe06HIzzDliG09N9ypPvx2nDgAFl3IDJe8NNCoViDWYh0E98+02WJdZnUSFWiUphaRbUDbDksg/SgiaEBDA==}
-    engines: {node: '>=16.0'}
 
   string-width@7.2.0:
     resolution: {integrity: sha512-tsaTIkKW9b4N+AEj+SVA+WhJzV7/zMhcSu78mLKWSk7cXMOSHsBKFWUs0fWwq8QyK3MgJBQRX6Gbi4kYbdvGkQ==}
@@ -3299,6 +3352,10 @@ packages:
   supports-color@8.1.1:
     resolution: {integrity: sha512-MpUEN2OodtUzxvKQl72cUF7RQ5EiHsGvSsVG0ia9c5RbWGL2CI4C7EpPS8UTBIplnlzZiNuV56w+FuNxy3ty2Q==}
     engines: {node: '>=10'}
+
+  supports-preserve-symlinks-flag@1.0.0:
+    resolution: {integrity: sha512-ot0WnXS9fgdkgIcePe6RHNk1WA8+muPa6cSjeR3V8K27q9BB1rTE3R1p7Hv0z1ZyAc8s6Vvv8DIyWf681MAt0w==}
+    engines: {node: '>= 0.4'}
 
   synckit@0.12.3:
     resolution: {integrity: sha512-U+/AXT6LWsxnj2vz9HeUuPWBNgdWxjyIEjEPdbJARC9txmgPzo2VEdqnFo4hHaNyMPtycyVJrSaQYeQv/PoyyA==}
@@ -3336,16 +3393,6 @@ packages:
     engines: {node: '>=18.12'}
     peerDependencies:
       typescript: '>=4.8.4'
-
-  ts-gems@3.12.0:
-    resolution: {integrity: sha512-49S+SeAmwtbb/fnJ3yiRj4aw0Kdxwq4u0bZazX86kuXbLu4YDmZAwwBWNd+LZ/ALfJilug61gGl1g3LOfADUYA==}
-
-  ts-gems@4.0.4:
-    resolution: {integrity: sha512-PtOMCStD3a8DGJDdFKirDVr9Rt13/DcjmZu+Lh1ZAshyaS0R1gcpUgkTRCz0V1/vB0O1vFzGjee8l6pxcRq/7w==}
-
-  ts-gems@4.0.5:
-    resolution: {integrity: sha512-irbAZyGQkHet9U35KqRLPYffz4L/YB5YkU1b9mUE+AP1Pejw1M8Me8yCd1hRDu8zC4QkcOPXzMDUD2ImxbFIRw==}
-    engines: {node: '>=22'}
 
   ts-gems@4.0.6:
     resolution: {integrity: sha512-CPK+acQjr8fr0MuB+OHIwPB0YspxSSRZRvTBw+KO3Hb+S3L8azBv06a5OWYchvQGxBZLRdIfX35xr4e/AiWlWQ==}
@@ -3421,8 +3468,12 @@ packages:
     resolution: {integrity: sha512-kiGUalWN+rgBJ/1OHZsBtU4rXZOfj/7rKQxULKlIzwzQSvMJUUNgPwJEEh7gU6xEVxC0ahoOBvN2YI8GH6FNgA==}
     engines: {node: '>=10.12.0'}
 
-  valgen@7.0.13:
-    resolution: {integrity: sha512-3KOD11vbqN/c1NWUtinVgP20CVUsc/lQGa2cHIMq8MNYleuLBU7ja0YkoUEmlbRF50wXv90SfEhBmIB3E4qN9w==}
+  valgen@7.0.15:
+    resolution: {integrity: sha512-P/KHWhbOAxbBoQdzbvhLjgJBDhEEBMlYVpMtrEywSCE5Fb90LTv2H5EnShRM2b1RLj986dwqUgaLcGLBvl02gw==}
+    engines: {node: '>=22.0'}
+
+  valgen@7.0.18:
+    resolution: {integrity: sha512-veRfEhVPhwwqmbSwSQ8VTQ7glTR3qekAreRmeO20HLM7+ALrRo1F+56tvv8puWfgA5+WNb989R/yOIoPyQ8Z0g==}
     engines: {node: '>=22.0'}
 
   validate-npm-package-name@8.0.0:
@@ -3736,9 +3787,9 @@ snapshots:
       tslib: 2.8.1
     optional: true
 
-  '@eslint-community/eslint-utils@4.10.1(eslint@10.16.0(supports-color@8.1.1))':
+  '@eslint-community/eslint-utils@4.10.1(eslint@10.17.0(supports-color@8.1.1))':
     dependencies:
-      eslint: 10.16.0(supports-color@8.1.1)
+      eslint: 10.17.0(supports-color@8.1.1)
       eslint-visitor-keys: 3.4.3
 
   '@eslint-community/regexpp@4.12.2': {}
@@ -3759,9 +3810,9 @@ snapshots:
     dependencies:
       '@types/json-schema': 7.0.15
 
-  '@eslint/js@10.0.1(eslint@10.16.0(supports-color@8.1.1))':
+  '@eslint/js@10.0.1(eslint@10.17.0(supports-color@8.1.1))':
     optionalDependencies:
-      eslint: 10.16.0(supports-color@8.1.1)
+      eslint: 10.17.0(supports-color@8.1.1)
 
   '@eslint/object-schema@3.0.5': {}
 
@@ -3863,6 +3914,15 @@ snapshots:
       - encoding
       - supports-color
 
+  '@microsoft/tsdoc-config@0.18.3':
+    dependencies:
+      '@microsoft/tsdoc': 0.17.1
+      ajv: 8.18.0
+      jju: 1.4.0
+      resolve: 1.22.14
+
+  '@microsoft/tsdoc@0.17.1': {}
+
   '@napi-rs/wasm-runtime@1.2.6(@emnapi/core@1.10.0)(@emnapi/runtime@1.10.0)':
     dependencies:
       '@emnapi/core': 1.10.0
@@ -3924,31 +3984,44 @@ snapshots:
       '@ngrok/ngrok-win32-ia32-msvc': 1.8.1
       '@ngrok/ngrok-win32-x64-msvc': 1.8.1
 
-  '@node-rs/crc32-android-arm-eabi@1.10.8': {}
+  '@node-rs/crc32-android-arm-eabi@1.10.8':
+    optional: true
 
-  '@node-rs/crc32-android-arm64@1.10.8': {}
+  '@node-rs/crc32-android-arm64@1.10.8':
+    optional: true
 
-  '@node-rs/crc32-darwin-arm64@1.10.8': {}
+  '@node-rs/crc32-darwin-arm64@1.10.8':
+    optional: true
 
-  '@node-rs/crc32-darwin-x64@1.10.8': {}
+  '@node-rs/crc32-darwin-x64@1.10.8':
+    optional: true
 
-  '@node-rs/crc32-freebsd-x64@1.10.8': {}
+  '@node-rs/crc32-freebsd-x64@1.10.8':
+    optional: true
 
-  '@node-rs/crc32-linux-arm-gnueabihf@1.10.8': {}
+  '@node-rs/crc32-linux-arm-gnueabihf@1.10.8':
+    optional: true
 
-  '@node-rs/crc32-linux-arm64-gnu@1.10.8': {}
+  '@node-rs/crc32-linux-arm64-gnu@1.10.8':
+    optional: true
 
-  '@node-rs/crc32-linux-arm64-musl@1.10.8': {}
+  '@node-rs/crc32-linux-arm64-musl@1.10.8':
+    optional: true
 
-  '@node-rs/crc32-linux-x64-gnu@1.10.8': {}
+  '@node-rs/crc32-linux-x64-gnu@1.10.8':
+    optional: true
 
-  '@node-rs/crc32-linux-x64-musl@1.10.8': {}
+  '@node-rs/crc32-linux-x64-musl@1.10.8':
+    optional: true
 
-  '@node-rs/crc32-win32-arm64-msvc@1.10.8': {}
+  '@node-rs/crc32-win32-arm64-msvc@1.10.8':
+    optional: true
 
-  '@node-rs/crc32-win32-ia32-msvc@1.10.8': {}
+  '@node-rs/crc32-win32-ia32-msvc@1.10.8':
+    optional: true
 
-  '@node-rs/crc32-win32-x64-msvc@1.10.8': {}
+  '@node-rs/crc32-win32-x64-msvc@1.10.8':
+    optional: true
 
   '@node-rs/crc32@1.10.8':
     optionalDependencies:
@@ -3965,6 +4038,7 @@ snapshots:
       '@node-rs/crc32-win32-arm64-msvc': 1.10.8
       '@node-rs/crc32-win32-ia32-msvc': 1.10.8
       '@node-rs/crc32-win32-x64-msvc': 1.10.8
+    optional: true
 
   '@node-rs/xxhash-android-arm-eabi@1.7.8':
     optional: true
@@ -4041,17 +4115,17 @@ snapshots:
       lru-cache: 11.5.3
       npm-pick-manifest: 12.0.0
       proc-log: 7.0.0
-      semver: 7.8.5
+      semver: 7.8.6
       which: 7.0.0
 
-  '@npmcli/package-json@8.0.0':
+  '@npmcli/package-json@8.0.1':
     dependencies:
       '@npmcli/git': 8.0.0
-      glob: 13.0.6
+      glob: 14.0.8
       hosted-git-info: 10.1.1
       json-parse-even-better-errors: 6.0.0
       proc-log: 7.0.0
-      semver: 7.8.5
+      semver: 7.8.6
       spdx-expression-parse: 4.0.0
 
   '@npmcli/promise-spawn@10.0.1':
@@ -4066,16 +4140,16 @@ snapshots:
       '@browsery/i18next': 26.4.2
       '@browsery/type-is': 2.0.2-rev.1
       '@jsopen/objects': 2.3.4
-      fast-tokenizer: 1.10.3
+      fast-tokenizer: 1.10.4
       object-hash: 3.0.0
       putil-promisify: 1.10.1
       putil-varhelpers: 1.7.0
       reflect-metadata: 0.2.2
       super-fast-md5: 1.0.3
-      ts-gems: 4.0.5
+      ts-gems: 4.0.6
       tslib: 2.9.1
       uid: 2.0.2
-      valgen: 7.0.13
+      valgen: 7.0.15
 
   '@oxc-resolver/binding-android-arm-eabi@11.24.2':
     optional: true
@@ -4138,14 +4212,16 @@ snapshots:
   '@oxc-resolver/binding-win32-x64-msvc@11.24.2':
     optional: true
 
-  '@panates/eslint-config-ts@2.4.0(@eslint/js@10.0.1(eslint@10.16.0(supports-color@8.1.1)))(eslint-config-prettier@10.1.8(eslint@10.16.0(supports-color@8.1.1)))(eslint-plugin-import-x@4.17.1(@typescript-eslint/utils@8.72.1(eslint@10.16.0(supports-color@8.1.1))(supports-color@8.1.1)(typescript@6.0.3))(eslint@10.16.0(supports-color@8.1.1))(supports-color@8.1.1))(eslint-plugin-prettier@5.5.7(eslint-config-prettier@10.1.8(eslint@10.16.0(supports-color@8.1.1)))(eslint@10.16.0(supports-color@8.1.1))(prettier@3.10.1))(eslint-plugin-security@4.2.0)(eslint-plugin-simple-import-sort@14.0.0(eslint@10.16.0(supports-color@8.1.1)))(eslint@10.16.0(supports-color@8.1.1))(globals@17.14.0)(typescript-eslint@8.72.1(eslint@10.16.0(supports-color@8.1.1))(supports-color@8.1.1)(typescript@6.0.3))(typescript@6.0.3)':
+  '@panates/eslint-config-ts@2.5.4(@eslint/js@10.0.1(eslint@10.17.0(supports-color@8.1.1)))(eslint-config-prettier@10.1.8(eslint@10.17.0(supports-color@8.1.1)))(eslint-plugin-import-x@4.17.1(@typescript-eslint/utils@8.72.1(eslint@10.17.0(supports-color@8.1.1))(supports-color@8.1.1)(typescript@6.0.3))(eslint@10.17.0(supports-color@8.1.1))(supports-color@8.1.1))(eslint-plugin-prettier@5.5.7(eslint-config-prettier@10.1.8(eslint@10.17.0(supports-color@8.1.1)))(eslint@10.17.0(supports-color@8.1.1))(prettier@3.10.3))(eslint-plugin-security@4.2.0)(eslint-plugin-simple-import-sort@14.0.0(eslint@10.17.0(supports-color@8.1.1)))(eslint@10.17.0(supports-color@8.1.1))(globals@17.15.0)(typescript-eslint@8.72.1(eslint@10.17.0(supports-color@8.1.1))(supports-color@8.1.1)(typescript@6.0.3))(typescript@6.0.3)':
     dependencies:
-      '@panates/eslint-config': 2.4.0(@eslint/js@10.0.1(eslint@10.16.0(supports-color@8.1.1)))(eslint-config-prettier@10.1.8(eslint@10.16.0(supports-color@8.1.1)))(eslint-plugin-import-x@4.17.1(@typescript-eslint/utils@8.72.1(eslint@10.16.0(supports-color@8.1.1))(supports-color@8.1.1)(typescript@6.0.3))(eslint@10.16.0(supports-color@8.1.1))(supports-color@8.1.1))(eslint-plugin-prettier@5.5.7(eslint-config-prettier@10.1.8(eslint@10.16.0(supports-color@8.1.1)))(eslint@10.16.0(supports-color@8.1.1))(prettier@3.10.1))(eslint-plugin-security@4.2.0)(eslint-plugin-simple-import-sort@14.0.0(eslint@10.16.0(supports-color@8.1.1)))(eslint@10.16.0(supports-color@8.1.1))(globals@17.14.0)
+      '@microsoft/tsdoc': 0.17.1
+      '@microsoft/tsdoc-config': 0.18.3
+      '@panates/eslint-config': 2.5.4(@eslint/js@10.0.1(eslint@10.17.0(supports-color@8.1.1)))(eslint-config-prettier@10.1.8(eslint@10.17.0(supports-color@8.1.1)))(eslint-plugin-import-x@4.17.1(@typescript-eslint/utils@8.72.1(eslint@10.17.0(supports-color@8.1.1))(supports-color@8.1.1)(typescript@6.0.3))(eslint@10.17.0(supports-color@8.1.1))(supports-color@8.1.1))(eslint-plugin-prettier@5.5.7(eslint-config-prettier@10.1.8(eslint@10.17.0(supports-color@8.1.1)))(eslint@10.17.0(supports-color@8.1.1))(prettier@3.10.3))(eslint-plugin-security@4.2.0)(eslint-plugin-simple-import-sort@14.0.0(eslint@10.17.0(supports-color@8.1.1)))(eslint@10.17.0(supports-color@8.1.1))(globals@17.15.0)
+      eslint: 10.17.0(supports-color@8.1.1)
       typescript: 6.0.3
-      typescript-eslint: 8.72.1(eslint@10.16.0(supports-color@8.1.1))(supports-color@8.1.1)(typescript@6.0.3)
+      typescript-eslint: 8.72.1(eslint@10.17.0(supports-color@8.1.1))(supports-color@8.1.1)(typescript@6.0.3)
     transitivePeerDependencies:
       - '@eslint/js'
-      - eslint
       - eslint-config-prettier
       - eslint-plugin-import-x
       - eslint-plugin-prettier
@@ -4153,27 +4229,27 @@ snapshots:
       - eslint-plugin-simple-import-sort
       - globals
 
-  '@panates/eslint-config@2.4.0(@eslint/js@10.0.1(eslint@10.16.0(supports-color@8.1.1)))(eslint-config-prettier@10.1.8(eslint@10.16.0(supports-color@8.1.1)))(eslint-plugin-import-x@4.17.1(@typescript-eslint/utils@8.72.1(eslint@10.16.0(supports-color@8.1.1))(supports-color@8.1.1)(typescript@6.0.3))(eslint@10.16.0(supports-color@8.1.1))(supports-color@8.1.1))(eslint-plugin-prettier@5.5.7(eslint-config-prettier@10.1.8(eslint@10.16.0(supports-color@8.1.1)))(eslint@10.16.0(supports-color@8.1.1))(prettier@3.10.1))(eslint-plugin-security@4.2.0)(eslint-plugin-simple-import-sort@14.0.0(eslint@10.16.0(supports-color@8.1.1)))(eslint@10.16.0(supports-color@8.1.1))(globals@17.14.0)':
+  '@panates/eslint-config@2.5.4(@eslint/js@10.0.1(eslint@10.17.0(supports-color@8.1.1)))(eslint-config-prettier@10.1.8(eslint@10.17.0(supports-color@8.1.1)))(eslint-plugin-import-x@4.17.1(@typescript-eslint/utils@8.72.1(eslint@10.17.0(supports-color@8.1.1))(supports-color@8.1.1)(typescript@6.0.3))(eslint@10.17.0(supports-color@8.1.1))(supports-color@8.1.1))(eslint-plugin-prettier@5.5.7(eslint-config-prettier@10.1.8(eslint@10.17.0(supports-color@8.1.1)))(eslint@10.17.0(supports-color@8.1.1))(prettier@3.10.3))(eslint-plugin-security@4.2.0)(eslint-plugin-simple-import-sort@14.0.0(eslint@10.17.0(supports-color@8.1.1)))(eslint@10.17.0(supports-color@8.1.1))(globals@17.15.0)':
     dependencies:
-      '@eslint/js': 10.0.1(eslint@10.16.0(supports-color@8.1.1))
-      eslint: 10.16.0(supports-color@8.1.1)
-      eslint-config-prettier: 10.1.8(eslint@10.16.0(supports-color@8.1.1))
-      eslint-plugin-import-x: 4.17.1(@typescript-eslint/utils@8.72.1(eslint@10.16.0(supports-color@8.1.1))(supports-color@8.1.1)(typescript@6.0.3))(eslint@10.16.0(supports-color@8.1.1))(supports-color@8.1.1)
-      eslint-plugin-prettier: 5.5.7(eslint-config-prettier@10.1.8(eslint@10.16.0(supports-color@8.1.1)))(eslint@10.16.0(supports-color@8.1.1))(prettier@3.10.1)
+      '@eslint/js': 10.0.1(eslint@10.17.0(supports-color@8.1.1))
+      eslint: 10.17.0(supports-color@8.1.1)
+      eslint-config-prettier: 10.1.8(eslint@10.17.0(supports-color@8.1.1))
+      eslint-plugin-import-x: 4.17.1(@typescript-eslint/utils@8.72.1(eslint@10.17.0(supports-color@8.1.1))(supports-color@8.1.1)(typescript@6.0.3))(eslint@10.17.0(supports-color@8.1.1))(supports-color@8.1.1)
+      eslint-plugin-prettier: 5.5.7(eslint-config-prettier@10.1.8(eslint@10.17.0(supports-color@8.1.1)))(eslint@10.17.0(supports-color@8.1.1))(prettier@3.10.3)
       eslint-plugin-security: 4.2.0
-      eslint-plugin-simple-import-sort: 14.0.0(eslint@10.16.0(supports-color@8.1.1))
-      globals: 17.14.0
+      eslint-plugin-simple-import-sort: 14.0.0(eslint@10.17.0(supports-color@8.1.1))
+      globals: 17.15.0
 
-  '@panates/rman-preset@2.2.2(dpdm@4.3.0)(eslint@10.16.0(supports-color@8.1.1))(prettier@3.10.1)(rman@2.42.1)':
+  '@panates/rman-preset@2.3.4(dpdm@4.3.0)(eslint@10.17.0(supports-color@8.1.1))(prettier@3.10.3)(rman@2.42.1)':
     dependencies:
-      '@npmcli/package-json': 8.0.0
+      '@npmcli/package-json': 8.0.1
       dpdm: 4.3.0
-      eslint: 10.16.0(supports-color@8.1.1)
-      prettier: 3.10.1
+      eslint: 10.17.0(supports-color@8.1.1)
+      prettier: 3.10.3
       rman: 2.42.1
       tinyglobby: 0.2.17
 
-  '@panates/tsconfig@2.1.8': {}
+  '@panates/tsconfig@2.1.10': {}
 
   '@pinggy/pinggy@0.5.4(supports-color@8.1.1)':
     dependencies:
@@ -4190,7 +4266,7 @@ snapshots:
     dependencies:
       buffer: 6.0.3
 
-  '@platformatic/kafka@2.20.0(supports-color@8.1.1)':
+  '@platformatic/kafka@2.22.0(supports-color@8.1.1)':
     dependencies:
       '@platformatic/dynamic-buffer': 0.6.0
       '@platformatic/wasm-utils': 0.5.0
@@ -4211,46 +4287,52 @@ snapshots:
     dependencies:
       '@platformatic/dynamic-buffer': 0.6.0
 
-  '@pnpm/exe.android-arm64@12.18.0':
+  '@pnpm/exe.android-arm64@12.28.0':
     optional: true
 
-  '@pnpm/exe.android-x64@12.18.0':
+  '@pnpm/exe.android-x64@12.28.0':
     optional: true
 
-  '@pnpm/exe.darwin-arm64@12.18.0':
+  '@pnpm/exe.darwin-arm64@12.28.0':
     optional: true
 
-  '@pnpm/exe.darwin-x64@12.18.0':
+  '@pnpm/exe.darwin-x64@12.28.0':
     optional: true
 
-  '@pnpm/exe.freebsd-x64@12.18.0':
+  '@pnpm/exe.freebsd-x64@12.28.0':
     optional: true
 
-  '@pnpm/exe.linux-arm64-musl@12.18.0':
+  '@pnpm/exe.linux-arm64-musl@12.28.0':
     optional: true
 
-  '@pnpm/exe.linux-arm64@12.18.0':
+  '@pnpm/exe.linux-arm64@12.28.0':
     optional: true
 
-  '@pnpm/exe.linux-ppc64@12.18.0':
+  '@pnpm/exe.linux-loong64@12.28.0':
     optional: true
 
-  '@pnpm/exe.linux-riscv64@12.18.0':
+  '@pnpm/exe.linux-ppc64@12.28.0':
     optional: true
 
-  '@pnpm/exe.linux-s390x@12.18.0':
+  '@pnpm/exe.linux-riscv64@12.28.0':
     optional: true
 
-  '@pnpm/exe.linux-x64-musl@12.18.0':
+  '@pnpm/exe.linux-s390x@12.28.0':
     optional: true
 
-  '@pnpm/exe.linux-x64@12.18.0':
+  '@pnpm/exe.linux-x64-musl@12.28.0':
     optional: true
 
-  '@pnpm/exe.win32-arm64@12.18.0':
+  '@pnpm/exe.linux-x64@12.28.0':
     optional: true
 
-  '@pnpm/exe.win32-x64@12.18.0':
+  '@pnpm/exe.netbsd-x64@12.28.0':
+    optional: true
+
+  '@pnpm/exe.win32-arm64@12.28.0':
+    optional: true
+
+  '@pnpm/exe.win32-x64@12.28.0':
     optional: true
 
   '@serialport/binding-mock@10.2.2(supports-color@8.1.1)':
@@ -4309,10 +4391,10 @@ snapshots:
 
   '@sinclair/typebox@0.34.52': {}
 
-  '@sqb/builder@6.5.0(supports-color@8.1.1)':
+  '@sqb/builder@6.10.0(supports-color@8.1.1)':
     dependencies:
       debug: 4.4.3(supports-color@8.1.1)
-      fast-tokenizer: 1.10.3
+      fast-tokenizer: 1.10.4
       putil-flattentext: 2.1.1
       putil-isplainobject: 1.1.5
       putil-merge: 3.13.0
@@ -4321,119 +4403,119 @@ snapshots:
     transitivePeerDependencies:
       - supports-color
 
-  '@sqb/connect@6.5.0(@sqb/builder@6.5.0(supports-color@8.1.1))(reflect-metadata@0.2.2)(supports-color@8.1.1)':
+  '@sqb/connect@6.10.0(@sqb/builder@6.10.0(supports-color@8.1.1))(reflect-metadata@0.2.2)(supports-color@8.1.1)':
     dependencies:
       '@jsopen/objects': 2.3.4
-      '@sqb/builder': 6.5.0(supports-color@8.1.1)
+      '@sqb/builder': 6.10.0(supports-color@8.1.1)
       debug: 4.4.3(supports-color@8.1.1)
       doublylinked: 2.5.6
-      fast-tokenizer: 1.10.3
-      lightning-pool: 4.15.0
+      fast-tokenizer: 1.10.4
+      lightning-pool: 4.15.2
       lodash: 4.18.1
+      node-events-async: 2.0.1
       power-tasks: 1.14.2
       putil-isplainobject: 1.1.5
       putil-merge: 3.13.0
       putil-promisify: 1.10.1
       putil-varhelpers: 1.7.0
       reflect-metadata: 0.2.2
-      strict-typed-events: 2.8.0
-      ts-gems: 4.0.4
+      ts-gems: 4.0.6
       tslib: 2.9.1
     transitivePeerDependencies:
       - supports-color
 
-  '@sqb/mariadb-dialect@6.5.0(@sqb/builder@6.5.0(supports-color@8.1.1))':
+  '@sqb/mariadb-dialect@6.10.0(@sqb/builder@6.10.0(supports-color@8.1.1))':
     dependencies:
-      '@sqb/builder': 6.5.0(supports-color@8.1.1)
+      '@sqb/builder': 6.10.0(supports-color@8.1.1)
       tslib: 2.9.1
 
-  '@sqb/mariadb@6.5.0(@sqb/builder@6.5.0(supports-color@8.1.1))(@sqb/connect@6.5.0(@sqb/builder@6.5.0(supports-color@8.1.1))(reflect-metadata@0.2.2)(supports-color@8.1.1))(@sqb/mariadb-dialect@6.5.0(@sqb/builder@6.5.0(supports-color@8.1.1)))(mariadb@3.5.5)':
+  '@sqb/mariadb@6.10.0(@sqb/builder@6.10.0(supports-color@8.1.1))(@sqb/connect@6.10.0(@sqb/builder@6.10.0(supports-color@8.1.1))(reflect-metadata@0.2.2)(supports-color@8.1.1))(@sqb/mariadb-dialect@6.10.0(@sqb/builder@6.10.0(supports-color@8.1.1)))(mariadb@3.5.6)':
     dependencies:
-      '@sqb/builder': 6.5.0(supports-color@8.1.1)
-      '@sqb/connect': 6.5.0(@sqb/builder@6.5.0(supports-color@8.1.1))(reflect-metadata@0.2.2)(supports-color@8.1.1)
-      '@sqb/mariadb-dialect': 6.5.0(@sqb/builder@6.5.0(supports-color@8.1.1))
-      mariadb: 3.5.5
+      '@sqb/builder': 6.10.0(supports-color@8.1.1)
+      '@sqb/connect': 6.10.0(@sqb/builder@6.10.0(supports-color@8.1.1))(reflect-metadata@0.2.2)(supports-color@8.1.1)
+      '@sqb/mariadb-dialect': 6.10.0(@sqb/builder@6.10.0(supports-color@8.1.1))
+      mariadb: 3.5.6
       tslib: 2.9.1
 
-  '@sqb/mssql-dialect@6.5.0(@sqb/builder@6.5.0(supports-color@8.1.1))':
+  '@sqb/mssql-dialect@6.10.0(@sqb/builder@6.10.0(supports-color@8.1.1))':
     dependencies:
-      '@sqb/builder': 6.5.0(supports-color@8.1.1)
+      '@sqb/builder': 6.10.0(supports-color@8.1.1)
       tslib: 2.9.1
 
-  '@sqb/mssql@6.5.0(@sqb/builder@6.5.0(supports-color@8.1.1))(@sqb/connect@6.5.0(@sqb/builder@6.5.0(supports-color@8.1.1))(reflect-metadata@0.2.2)(supports-color@8.1.1))(@sqb/mssql-dialect@6.5.0(@sqb/builder@6.5.0(supports-color@8.1.1)))(mssql@12.8.3(supports-color@8.1.1))':
+  '@sqb/mssql@6.10.0(@sqb/builder@6.10.0(supports-color@8.1.1))(@sqb/connect@6.10.0(@sqb/builder@6.10.0(supports-color@8.1.1))(reflect-metadata@0.2.2)(supports-color@8.1.1))(@sqb/mssql-dialect@6.10.0(@sqb/builder@6.10.0(supports-color@8.1.1)))(mssql@12.8.9(supports-color@8.1.1))':
     dependencies:
-      '@sqb/builder': 6.5.0(supports-color@8.1.1)
-      '@sqb/connect': 6.5.0(@sqb/builder@6.5.0(supports-color@8.1.1))(reflect-metadata@0.2.2)(supports-color@8.1.1)
-      '@sqb/mssql-dialect': 6.5.0(@sqb/builder@6.5.0(supports-color@8.1.1))
-      fast-tokenizer: 1.10.3
-      mssql: 12.8.3(supports-color@8.1.1)
+      '@sqb/builder': 6.10.0(supports-color@8.1.1)
+      '@sqb/connect': 6.10.0(@sqb/builder@6.10.0(supports-color@8.1.1))(reflect-metadata@0.2.2)(supports-color@8.1.1)
+      '@sqb/mssql-dialect': 6.10.0(@sqb/builder@6.10.0(supports-color@8.1.1))
+      fast-tokenizer: 1.10.4
+      mssql: 12.8.9(supports-color@8.1.1)
       tslib: 2.9.1
 
-  '@sqb/mysql-dialect@6.5.0(@sqb/builder@6.5.0(supports-color@8.1.1))':
+  '@sqb/mysql-dialect@6.10.0(@sqb/builder@6.10.0(supports-color@8.1.1))':
     dependencies:
-      '@sqb/builder': 6.5.0(supports-color@8.1.1)
+      '@sqb/builder': 6.10.0(supports-color@8.1.1)
       tslib: 2.9.1
 
-  '@sqb/mysql@6.5.0(@sqb/builder@6.5.0(supports-color@8.1.1))(@sqb/connect@6.5.0(@sqb/builder@6.5.0(supports-color@8.1.1))(reflect-metadata@0.2.2)(supports-color@8.1.1))(@sqb/mysql-dialect@6.5.0(@sqb/builder@6.5.0(supports-color@8.1.1)))(mysql2@3.24.6(@types/node@26.6.11))':
+  '@sqb/mysql@6.10.0(@sqb/builder@6.10.0(supports-color@8.1.1))(@sqb/connect@6.10.0(@sqb/builder@6.10.0(supports-color@8.1.1))(reflect-metadata@0.2.2)(supports-color@8.1.1))(@sqb/mysql-dialect@6.10.0(@sqb/builder@6.10.0(supports-color@8.1.1)))(mysql2@3.27.0(@types/node@26.6.12))':
     dependencies:
-      '@sqb/builder': 6.5.0(supports-color@8.1.1)
-      '@sqb/connect': 6.5.0(@sqb/builder@6.5.0(supports-color@8.1.1))(reflect-metadata@0.2.2)(supports-color@8.1.1)
-      '@sqb/mysql-dialect': 6.5.0(@sqb/builder@6.5.0(supports-color@8.1.1))
-      mysql2: 3.24.6(@types/node@26.6.11)
+      '@sqb/builder': 6.10.0(supports-color@8.1.1)
+      '@sqb/connect': 6.10.0(@sqb/builder@6.10.0(supports-color@8.1.1))(reflect-metadata@0.2.2)(supports-color@8.1.1)
+      '@sqb/mysql-dialect': 6.10.0(@sqb/builder@6.10.0(supports-color@8.1.1))
+      mysql2: 3.27.0(@types/node@26.6.12)
       tslib: 2.9.1
 
-  '@sqb/oracle-dialect@6.5.0(@sqb/builder@6.5.0(supports-color@8.1.1))':
+  '@sqb/oracle-dialect@6.10.0(@sqb/builder@6.10.0(supports-color@8.1.1))':
     dependencies:
-      '@sqb/builder': 6.5.0(supports-color@8.1.1)
+      '@sqb/builder': 6.10.0(supports-color@8.1.1)
       tslib: 2.9.1
-      valgen: 7.0.13
+      valgen: 7.0.18
 
-  '@sqb/oracle@6.5.0(@sqb/builder@6.5.0(supports-color@8.1.1))(@sqb/connect@6.5.0(@sqb/builder@6.5.0(supports-color@8.1.1))(reflect-metadata@0.2.2)(supports-color@8.1.1))(@sqb/oracle-dialect@6.5.0(@sqb/builder@6.5.0(supports-color@8.1.1)))(oracledb@26.0.0)':
+  '@sqb/oracle@6.10.0(@sqb/builder@6.10.0(supports-color@8.1.1))(@sqb/connect@6.10.0(@sqb/builder@6.10.0(supports-color@8.1.1))(reflect-metadata@0.2.2)(supports-color@8.1.1))(@sqb/oracle-dialect@6.10.0(@sqb/builder@6.10.0(supports-color@8.1.1)))(oracledb@26.1.0)':
     dependencies:
-      '@sqb/builder': 6.5.0(supports-color@8.1.1)
-      '@sqb/connect': 6.5.0(@sqb/builder@6.5.0(supports-color@8.1.1))(reflect-metadata@0.2.2)(supports-color@8.1.1)
-      '@sqb/oracle-dialect': 6.5.0(@sqb/builder@6.5.0(supports-color@8.1.1))
-      oracledb: 26.0.0
-      tslib: 2.9.1
-
-  '@sqb/postgres-dialect@6.5.0(@sqb/builder@6.5.0(supports-color@8.1.1))':
-    dependencies:
-      '@sqb/builder': 6.5.0(supports-color@8.1.1)
+      '@sqb/builder': 6.10.0(supports-color@8.1.1)
+      '@sqb/connect': 6.10.0(@sqb/builder@6.10.0(supports-color@8.1.1))(reflect-metadata@0.2.2)(supports-color@8.1.1)
+      '@sqb/oracle-dialect': 6.10.0(@sqb/builder@6.10.0(supports-color@8.1.1))
+      oracledb: 26.1.0
       tslib: 2.9.1
 
-  '@sqb/postgres@6.5.0(@sqb/builder@6.5.0(supports-color@8.1.1))(@sqb/connect@6.5.0(@sqb/builder@6.5.0(supports-color@8.1.1))(reflect-metadata@0.2.2)(supports-color@8.1.1))(@sqb/postgres-dialect@6.5.0(@sqb/builder@6.5.0(supports-color@8.1.1)))(postgrejs@3.16.0)':
+  '@sqb/postgres-dialect@6.10.0(@sqb/builder@6.10.0(supports-color@8.1.1))':
     dependencies:
-      '@sqb/builder': 6.5.0(supports-color@8.1.1)
-      '@sqb/connect': 6.5.0(@sqb/builder@6.5.0(supports-color@8.1.1))(reflect-metadata@0.2.2)(supports-color@8.1.1)
-      '@sqb/postgres-dialect': 6.5.0(@sqb/builder@6.5.0(supports-color@8.1.1))
-      fast-tokenizer: 1.10.3
-      postgrejs: 3.16.0
+      '@sqb/builder': 6.10.0(supports-color@8.1.1)
+      tslib: 2.9.1
+
+  '@sqb/postgres@6.10.0(@sqb/builder@6.10.0(supports-color@8.1.1))(@sqb/connect@6.10.0(@sqb/builder@6.10.0(supports-color@8.1.1))(reflect-metadata@0.2.2)(supports-color@8.1.1))(@sqb/postgres-dialect@6.10.0(@sqb/builder@6.10.0(supports-color@8.1.1)))(postgrejs@3.18.1)':
+    dependencies:
+      '@sqb/builder': 6.10.0(supports-color@8.1.1)
+      '@sqb/connect': 6.10.0(@sqb/builder@6.10.0(supports-color@8.1.1))(reflect-metadata@0.2.2)(supports-color@8.1.1)
+      '@sqb/postgres-dialect': 6.10.0(@sqb/builder@6.10.0(supports-color@8.1.1))
+      fast-tokenizer: 1.10.4
+      postgrejs: 3.18.1
       putil-promisify: 1.10.1
       tslib: 2.9.1
 
-  '@sqb/sqlite-dialect@6.5.0(@sqb/builder@6.5.0(supports-color@8.1.1))':
+  '@sqb/sqlite-dialect@6.10.0(@sqb/builder@6.10.0(supports-color@8.1.1))':
     dependencies:
-      '@sqb/builder': 6.5.0(supports-color@8.1.1)
+      '@sqb/builder': 6.10.0(supports-color@8.1.1)
       tslib: 2.9.1
 
-  '@sqb/sqlite@6.5.0(@sqb/builder@6.5.0(supports-color@8.1.1))(@sqb/connect@6.5.0(@sqb/builder@6.5.0(supports-color@8.1.1))(reflect-metadata@0.2.2)(supports-color@8.1.1))(@sqb/sqlite-dialect@6.5.0(@sqb/builder@6.5.0(supports-color@8.1.1)))':
+  '@sqb/sqlite@6.10.0(@sqb/builder@6.10.0(supports-color@8.1.1))(@sqb/connect@6.10.0(@sqb/builder@6.10.0(supports-color@8.1.1))(reflect-metadata@0.2.2)(supports-color@8.1.1))(@sqb/sqlite-dialect@6.10.0(@sqb/builder@6.10.0(supports-color@8.1.1)))':
     dependencies:
-      '@sqb/builder': 6.5.0(supports-color@8.1.1)
-      '@sqb/connect': 6.5.0(@sqb/builder@6.5.0(supports-color@8.1.1))(reflect-metadata@0.2.2)(supports-color@8.1.1)
-      '@sqb/sqlite-dialect': 6.5.0(@sqb/builder@6.5.0(supports-color@8.1.1))
+      '@sqb/builder': 6.10.0(supports-color@8.1.1)
+      '@sqb/connect': 6.10.0(@sqb/builder@6.10.0(supports-color@8.1.1))(reflect-metadata@0.2.2)(supports-color@8.1.1)
+      '@sqb/sqlite-dialect': 6.10.0(@sqb/builder@6.10.0(supports-color@8.1.1))
       tslib: 2.9.1
 
-  '@swc-node/core@1.15.0(@swc/core@1.16.22(@swc/helpers@0.5.24))(@swc/types@0.1.28)':
+  '@swc-node/core@1.15.0(@swc/core@1.16.31(@swc/helpers@0.5.24))(@swc/types@0.1.28)':
     dependencies:
-      '@swc/core': 1.16.22(@swc/helpers@0.5.24)
+      '@swc/core': 1.16.31(@swc/helpers@0.5.24)
       '@swc/types': 0.1.28
 
-  '@swc-node/register@1.12.1(@swc/core@1.16.22(@swc/helpers@0.5.24))(@swc/types@0.1.28)(supports-color@8.1.1)(typescript@6.0.3)':
+  '@swc-node/register@1.12.1(@swc/core@1.16.31(@swc/helpers@0.5.24))(@swc/types@0.1.28)(supports-color@8.1.1)(typescript@6.0.3)':
     dependencies:
       '@node-rs/xxhash': 1.7.8
-      '@swc-node/core': 1.15.0(@swc/core@1.16.22(@swc/helpers@0.5.24))(@swc/types@0.1.28)
+      '@swc-node/core': 1.15.0(@swc/core@1.16.31(@swc/helpers@0.5.24))(@swc/types@0.1.28)
       '@swc-node/sourcemap-support': 0.6.1
-      '@swc/core': 1.16.22(@swc/helpers@0.5.24)
+      '@swc/core': 1.16.31(@swc/helpers@0.5.24)
       colorette: 2.0.20
       debug: 4.4.3(supports-color@8.1.1)
       fast-json-stable-stringify: 2.1.0
@@ -4450,59 +4532,59 @@ snapshots:
       source-map-support: 0.5.21
       tslib: 2.8.1
 
-  '@swc/core-darwin-arm64@1.16.22':
+  '@swc/core-darwin-arm64@1.16.31':
     optional: true
 
-  '@swc/core-darwin-x64@1.16.22':
+  '@swc/core-darwin-x64@1.16.31':
     optional: true
 
-  '@swc/core-linux-arm-gnueabihf@1.16.22':
+  '@swc/core-linux-arm-gnueabihf@1.16.31':
     optional: true
 
-  '@swc/core-linux-arm64-gnu@1.16.22':
+  '@swc/core-linux-arm64-gnu@1.16.31':
     optional: true
 
-  '@swc/core-linux-arm64-musl@1.16.22':
+  '@swc/core-linux-arm64-musl@1.16.31':
     optional: true
 
-  '@swc/core-linux-ppc64-gnu@1.16.22':
+  '@swc/core-linux-ppc64-gnu@1.16.31':
     optional: true
 
-  '@swc/core-linux-s390x-gnu@1.16.22':
+  '@swc/core-linux-s390x-gnu@1.16.31':
     optional: true
 
-  '@swc/core-linux-x64-gnu@1.16.22':
+  '@swc/core-linux-x64-gnu@1.16.31':
     optional: true
 
-  '@swc/core-linux-x64-musl@1.16.22':
+  '@swc/core-linux-x64-musl@1.16.31':
     optional: true
 
-  '@swc/core-win32-arm64-msvc@1.16.22':
+  '@swc/core-win32-arm64-msvc@1.16.31':
     optional: true
 
-  '@swc/core-win32-ia32-msvc@1.16.22':
+  '@swc/core-win32-ia32-msvc@1.16.31':
     optional: true
 
-  '@swc/core-win32-x64-msvc@1.16.22':
+  '@swc/core-win32-x64-msvc@1.16.31':
     optional: true
 
-  '@swc/core@1.16.22(@swc/helpers@0.5.24)':
+  '@swc/core@1.16.31(@swc/helpers@0.5.24)':
     dependencies:
       '@swc/counter': 0.1.3
       '@swc/types': 0.1.28
     optionalDependencies:
-      '@swc/core-darwin-arm64': 1.16.22
-      '@swc/core-darwin-x64': 1.16.22
-      '@swc/core-linux-arm-gnueabihf': 1.16.22
-      '@swc/core-linux-arm64-gnu': 1.16.22
-      '@swc/core-linux-arm64-musl': 1.16.22
-      '@swc/core-linux-ppc64-gnu': 1.16.22
-      '@swc/core-linux-s390x-gnu': 1.16.22
-      '@swc/core-linux-x64-gnu': 1.16.22
-      '@swc/core-linux-x64-musl': 1.16.22
-      '@swc/core-win32-arm64-msvc': 1.16.22
-      '@swc/core-win32-ia32-msvc': 1.16.22
-      '@swc/core-win32-x64-msvc': 1.16.22
+      '@swc/core-darwin-arm64': 1.16.31
+      '@swc/core-darwin-x64': 1.16.31
+      '@swc/core-linux-arm-gnueabihf': 1.16.31
+      '@swc/core-linux-arm64-gnu': 1.16.31
+      '@swc/core-linux-arm64-musl': 1.16.31
+      '@swc/core-linux-ppc64-gnu': 1.16.31
+      '@swc/core-linux-s390x-gnu': 1.16.31
+      '@swc/core-linux-x64-gnu': 1.16.31
+      '@swc/core-linux-x64-musl': 1.16.31
+      '@swc/core-win32-arm64-msvc': 1.16.31
+      '@swc/core-win32-ia32-msvc': 1.16.31
+      '@swc/core-win32-x64-msvc': 1.16.31
       '@swc/helpers': 0.5.24
 
   '@swc/counter@0.1.3': {}
@@ -4513,40 +4595,41 @@ snapshots:
     dependencies:
       '@swc/counter': 0.1.3
 
-  '@syncbridge/common@2.32.0(@opra/common@1.33.0)':
+  '@syncbridge/common@2.37.0(@opra/common@1.33.0)':
     dependencies:
       '@jsopen/objects': 2.3.4
       '@opra/common': 1.33.0
       caller-callsite: 6.0.0
       fast-deep-equal: 3.1.3
-      node-events-async: 1.5.2
+      node-events-async: 2.0.1
       reflect-metadata: 0.2.2
       semver: 7.8.6
       ts-gems: 4.0.6
-      valgen: 7.0.13
+      tslib: 2.9.1
+      valgen: 7.0.15
 
-  '@syncbridge/plugin-api@2.6.0(@syncbridge/common@2.32.0(@opra/common@1.33.0))':
+  '@syncbridge/plugin-api@2.6.2(@syncbridge/common@2.37.0(@opra/common@1.33.0))':
     dependencies:
-      '@syncbridge/common': 2.32.0(@opra/common@1.33.0)
+      '@syncbridge/common': 2.37.0(@opra/common@1.33.0)
       reflect-metadata: 0.2.2
-      ts-gems: 4.0.4
+      ts-gems: 4.0.6
 
-  '@syncbridge/pnpm-config@1.0.0': {}
+  '@syncbridge/pnpm-config@1.0.1': {}
 
-  '@syncbridge/runtime@2.12.2(@syncbridge/common@2.32.0(@opra/common@1.33.0))':
+  '@syncbridge/runtime@2.13.0(@syncbridge/common@2.37.0(@opra/common@1.33.0))':
     dependencies:
       '@jsopen/objects': 2.3.4
-      '@syncbridge/common': 2.32.0(@opra/common@1.33.0)
+      '@syncbridge/common': 2.37.0(@opra/common@1.33.0)
       adm-zip: 0.6.1
       jsonc-parser: 3.3.1
       semver: 7.8.6
 
-  '@syncbridge/syncbuild@2.21.0(@syncbridge/common@2.32.0(@opra/common@1.33.0))(supports-color@8.1.1)':
+  '@syncbridge/syncbuild@2.22.0(@syncbridge/common@2.37.0(@opra/common@1.33.0))(supports-color@8.1.1)':
     dependencies:
       '@jsopen/objects': 2.3.4
-      '@syncbridge/common': 2.32.0(@opra/common@1.33.0)
-      '@syncbridge/pnpm-config': 1.0.0
-      '@syncbridge/runtime': 2.12.2(@syncbridge/common@2.32.0(@opra/common@1.33.0))
+      '@syncbridge/common': 2.37.0(@opra/common@1.33.0)
+      '@syncbridge/pnpm-config': 1.0.1
+      '@syncbridge/runtime': 2.13.0(@syncbridge/common@2.37.0(@opra/common@1.33.0))
       adm-zip: 0.6.1
       ansi-colors: 4.1.3
       commander: 15.1.0
@@ -4555,7 +4638,7 @@ snapshots:
       mdast-util-from-markdown: 2.1.0(supports-color@8.1.1)
       mdast-util-gfm: 3.1.0(supports-color@8.1.1)
       micromark-extension-gfm: 3.0.0
-      pnpm: 12.18.0
+      pnpm: 12.28.0
       reflect-metadata: 0.2.2
       semver: 7.8.6
       typescript: 6.0.3
@@ -4564,9 +4647,9 @@ snapshots:
     transitivePeerDependencies:
       - supports-color
 
-  '@syncbridge/testing@2.7.0(@syncbridge/common@2.32.0(@opra/common@1.33.0))':
+  '@syncbridge/testing@2.8.0(@syncbridge/common@2.37.0(@opra/common@1.33.0))':
     dependencies:
-      '@syncbridge/common': 2.32.0(@opra/common@1.33.0)
+      '@syncbridge/common': 2.37.0(@opra/common@1.33.0)
       caller-callsite: 6.0.0
       reflect-metadata: 0.2.2
       ts-gems: 4.0.6
@@ -4585,8 +4668,6 @@ snapshots:
   '@types/debug@4.1.13':
     dependencies:
       '@types/ms': 2.1.0
-
-  '@types/esrecurse@4.3.1': {}
 
   '@types/estree@1.0.10': {}
 
@@ -4620,6 +4701,10 @@ snapshots:
     dependencies:
       undici-types: 8.9.0
 
+  '@types/node@26.6.12':
+    dependencies:
+      undici-types: 8.9.0
+
   '@types/node@26.6.6':
     dependencies:
       undici-types: 8.9.0
@@ -4638,15 +4723,15 @@ snapshots:
     dependencies:
       '@types/yargs-parser': 21.0.3
 
-  '@typescript-eslint/eslint-plugin@8.72.1(@typescript-eslint/parser@8.72.1(eslint@10.16.0(supports-color@8.1.1))(supports-color@8.1.1)(typescript@6.0.3))(eslint@10.16.0(supports-color@8.1.1))(supports-color@8.1.1)(typescript@6.0.3)':
+  '@typescript-eslint/eslint-plugin@8.72.1(@typescript-eslint/parser@8.72.1(eslint@10.17.0(supports-color@8.1.1))(supports-color@8.1.1)(typescript@6.0.3))(eslint@10.17.0(supports-color@8.1.1))(supports-color@8.1.1)(typescript@6.0.3)':
     dependencies:
       '@eslint-community/regexpp': 4.12.2
-      '@typescript-eslint/parser': 8.72.1(eslint@10.16.0(supports-color@8.1.1))(supports-color@8.1.1)(typescript@6.0.3)
+      '@typescript-eslint/parser': 8.72.1(eslint@10.17.0(supports-color@8.1.1))(supports-color@8.1.1)(typescript@6.0.3)
       '@typescript-eslint/scope-manager': 8.72.1
-      '@typescript-eslint/type-utils': 8.72.1(eslint@10.16.0(supports-color@8.1.1))(supports-color@8.1.1)(typescript@6.0.3)
-      '@typescript-eslint/utils': 8.72.1(eslint@10.16.0(supports-color@8.1.1))(supports-color@8.1.1)(typescript@6.0.3)
+      '@typescript-eslint/type-utils': 8.72.1(eslint@10.17.0(supports-color@8.1.1))(supports-color@8.1.1)(typescript@6.0.3)
+      '@typescript-eslint/utils': 8.72.1(eslint@10.17.0(supports-color@8.1.1))(supports-color@8.1.1)(typescript@6.0.3)
       '@typescript-eslint/visitor-keys': 8.72.1
-      eslint: 10.16.0(supports-color@8.1.1)
+      eslint: 10.17.0(supports-color@8.1.1)
       ignore: 7.0.14
       natural-compare: 1.4.0
       ts-api-utils: 2.5.0(typescript@6.0.3)
@@ -4654,14 +4739,14 @@ snapshots:
     transitivePeerDependencies:
       - supports-color
 
-  '@typescript-eslint/parser@8.72.1(eslint@10.16.0(supports-color@8.1.1))(supports-color@8.1.1)(typescript@6.0.3)':
+  '@typescript-eslint/parser@8.72.1(eslint@10.17.0(supports-color@8.1.1))(supports-color@8.1.1)(typescript@6.0.3)':
     dependencies:
       '@typescript-eslint/scope-manager': 8.72.1
       '@typescript-eslint/types': 8.72.1
       '@typescript-eslint/typescript-estree': 8.72.1(supports-color@8.1.1)(typescript@6.0.3)
       '@typescript-eslint/visitor-keys': 8.72.1
       debug: 4.4.3(supports-color@8.1.1)
-      eslint: 10.16.0(supports-color@8.1.1)
+      eslint: 10.17.0(supports-color@8.1.1)
       typescript: 6.0.3
     transitivePeerDependencies:
       - supports-color
@@ -4684,13 +4769,13 @@ snapshots:
     dependencies:
       typescript: 6.0.3
 
-  '@typescript-eslint/type-utils@8.72.1(eslint@10.16.0(supports-color@8.1.1))(supports-color@8.1.1)(typescript@6.0.3)':
+  '@typescript-eslint/type-utils@8.72.1(eslint@10.17.0(supports-color@8.1.1))(supports-color@8.1.1)(typescript@6.0.3)':
     dependencies:
       '@typescript-eslint/types': 8.72.1
       '@typescript-eslint/typescript-estree': 8.72.1(supports-color@8.1.1)(typescript@6.0.3)
-      '@typescript-eslint/utils': 8.72.1(eslint@10.16.0(supports-color@8.1.1))(supports-color@8.1.1)(typescript@6.0.3)
+      '@typescript-eslint/utils': 8.72.1(eslint@10.17.0(supports-color@8.1.1))(supports-color@8.1.1)(typescript@6.0.3)
       debug: 4.4.3(supports-color@8.1.1)
-      eslint: 10.16.0(supports-color@8.1.1)
+      eslint: 10.17.0(supports-color@8.1.1)
       ts-api-utils: 2.5.0(typescript@6.0.3)
       typescript: 6.0.3
     transitivePeerDependencies:
@@ -4713,13 +4798,13 @@ snapshots:
     transitivePeerDependencies:
       - supports-color
 
-  '@typescript-eslint/utils@8.72.1(eslint@10.16.0(supports-color@8.1.1))(supports-color@8.1.1)(typescript@6.0.3)':
+  '@typescript-eslint/utils@8.72.1(eslint@10.17.0(supports-color@8.1.1))(supports-color@8.1.1)(typescript@6.0.3)':
     dependencies:
-      '@eslint-community/eslint-utils': 4.10.1(eslint@10.16.0(supports-color@8.1.1))
+      '@eslint-community/eslint-utils': 4.10.1(eslint@10.17.0(supports-color@8.1.1))
       '@typescript-eslint/scope-manager': 8.72.1
       '@typescript-eslint/types': 8.72.1
       '@typescript-eslint/typescript-estree': 8.72.1(supports-color@8.1.1)(typescript@6.0.3)
-      eslint: 10.16.0(supports-color@8.1.1)
+      eslint: 10.17.0(supports-color@8.1.1)
       typescript: 6.0.3
     transitivePeerDependencies:
       - supports-color
@@ -4837,6 +4922,13 @@ snapshots:
       fast-json-stable-stringify: 2.1.0
       json-schema-traverse: 0.4.1
       uri-js: 4.4.1
+
+  ajv@8.18.0:
+    dependencies:
+      fast-deep-equal: 3.1.3
+      fast-uri: 3.1.9
+      json-schema-traverse: 1.0.0
+      require-from-string: 2.0.2
 
   ajv@8.20.0:
     dependencies:
@@ -5074,6 +5166,8 @@ snapshots:
 
   envinfo@7.21.0: {}
 
+  es-errors@1.3.0: {}
+
   escalade@3.2.0: {}
 
   escape-string-regexp@2.0.0: {}
@@ -5082,9 +5176,9 @@ snapshots:
 
   escape-string-regexp@5.0.0: {}
 
-  eslint-config-prettier@10.1.8(eslint@10.16.0(supports-color@8.1.1)):
+  eslint-config-prettier@10.1.8(eslint@10.17.0(supports-color@8.1.1)):
     dependencies:
-      eslint: 10.16.0(supports-color@8.1.1)
+      eslint: 10.17.0(supports-color@8.1.1)
 
   eslint-import-context@0.1.9(unrs-resolver@1.12.2):
     dependencies:
@@ -5093,12 +5187,12 @@ snapshots:
     optionalDependencies:
       unrs-resolver: 1.12.2
 
-  eslint-plugin-import-x@4.17.1(@typescript-eslint/utils@8.72.1(eslint@10.16.0(supports-color@8.1.1))(supports-color@8.1.1)(typescript@6.0.3))(eslint@10.16.0(supports-color@8.1.1))(supports-color@8.1.1):
+  eslint-plugin-import-x@4.17.1(@typescript-eslint/utils@8.72.1(eslint@10.17.0(supports-color@8.1.1))(supports-color@8.1.1)(typescript@6.0.3))(eslint@10.17.0(supports-color@8.1.1))(supports-color@8.1.1):
     dependencies:
       '@typescript-eslint/types': 8.72.1
       comment-parser: 1.4.9
       debug: 4.4.3(supports-color@8.1.1)
-      eslint: 10.16.0(supports-color@8.1.1)
+      eslint: 10.17.0(supports-color@8.1.1)
       eslint-import-context: 0.1.9(unrs-resolver@1.12.2)
       is-glob: 4.0.3
       minimatch: 10.2.6
@@ -5106,41 +5200,39 @@ snapshots:
       stable-hash-x: 0.2.0
       unrs-resolver: 1.12.2
     optionalDependencies:
-      '@typescript-eslint/utils': 8.72.1(eslint@10.16.0(supports-color@8.1.1))(supports-color@8.1.1)(typescript@6.0.3)
+      '@typescript-eslint/utils': 8.72.1(eslint@10.17.0(supports-color@8.1.1))(supports-color@8.1.1)(typescript@6.0.3)
     transitivePeerDependencies:
       - supports-color
 
-  eslint-plugin-prettier@5.5.7(eslint-config-prettier@10.1.8(eslint@10.16.0(supports-color@8.1.1)))(eslint@10.16.0(supports-color@8.1.1))(prettier@3.10.1):
+  eslint-plugin-prettier@5.5.7(eslint-config-prettier@10.1.8(eslint@10.17.0(supports-color@8.1.1)))(eslint@10.17.0(supports-color@8.1.1))(prettier@3.10.3):
     dependencies:
-      eslint: 10.16.0(supports-color@8.1.1)
-      prettier: 3.10.1
+      eslint: 10.17.0(supports-color@8.1.1)
+      prettier: 3.10.3
       prettier-linter-helpers: 1.0.1
       synckit: 0.12.3
     optionalDependencies:
-      eslint-config-prettier: 10.1.8(eslint@10.16.0(supports-color@8.1.1))
+      eslint-config-prettier: 10.1.8(eslint@10.17.0(supports-color@8.1.1))
 
   eslint-plugin-security@4.2.0:
     dependencies:
       safe-regex: 2.1.1
 
-  eslint-plugin-simple-import-sort@14.0.0(eslint@10.16.0(supports-color@8.1.1)):
+  eslint-plugin-simple-import-sort@14.0.0(eslint@10.17.0(supports-color@8.1.1)):
     dependencies:
-      eslint: 10.16.0(supports-color@8.1.1)
+      eslint: 10.17.0(supports-color@8.1.1)
 
-  eslint-scope@9.1.2:
+  eslint-scope@9.1.3:
     dependencies:
-      '@types/esrecurse': 4.3.1
       '@types/estree': 1.0.10
-      esrecurse: 4.3.0
       estraverse: 5.3.0
 
   eslint-visitor-keys@3.4.3: {}
 
   eslint-visitor-keys@5.0.1: {}
 
-  eslint@10.16.0(supports-color@8.1.1):
+  eslint@10.17.0(supports-color@8.1.1):
     dependencies:
-      '@eslint-community/eslint-utils': 4.10.1(eslint@10.16.0(supports-color@8.1.1))
+      '@eslint-community/eslint-utils': 4.10.1(eslint@10.17.0(supports-color@8.1.1))
       '@eslint-community/regexpp': 4.12.2
       '@eslint/config-array': 0.23.7(supports-color@8.1.1)
       '@eslint/config-helpers': 0.7.0
@@ -5154,7 +5246,7 @@ snapshots:
       cross-spawn: 7.0.6
       debug: 4.4.3(supports-color@8.1.1)
       escape-string-regexp: 4.0.0
-      eslint-scope: 9.1.2
+      eslint-scope: 9.1.3
       eslint-visitor-keys: 5.0.1
       espree: 11.2.0
       esquery: 1.7.0
@@ -5180,10 +5272,6 @@ snapshots:
       eslint-visitor-keys: 5.0.1
 
   esquery@1.7.0:
-    dependencies:
-      estraverse: 5.3.0
-
-  esrecurse@4.3.0:
     dependencies:
       estraverse: 5.3.0
 
@@ -5222,7 +5310,7 @@ snapshots:
 
   fast-levenshtein@2.0.6: {}
 
-  fast-tokenizer@1.10.3:
+  fast-tokenizer@1.10.4:
     dependencies:
       tslib: 2.9.1
 
@@ -5261,7 +5349,7 @@ snapshots:
 
   flexy-buffer@1.1.2:
     dependencies:
-      ts-gems: 4.0.5
+      ts-gems: 4.0.6
       tslib: 2.9.1
 
   foreground-child@3.3.1:
@@ -5274,6 +5362,8 @@ snapshots:
       graceful-fs: 4.2.11
       jsonfile: 6.2.1
       universalify: 2.0.1
+
+  function-bind@1.1.2: {}
 
   generate-function@2.3.1:
     dependencies:
@@ -5301,7 +5391,13 @@ snapshots:
       minipass: 7.1.3
       path-scurry: 2.0.2
 
-  globals@17.14.0: {}
+  glob@14.0.8:
+    dependencies:
+      minimatch: 11.0.8
+      minipass: 7.1.3
+      path-scurry: 3.0.3
+
+  globals@17.15.0: {}
 
   graceful-fs@4.2.11: {}
 
@@ -5311,28 +5407,32 @@ snapshots:
     dependencies:
       hookified: 1.15.1
 
-  hl7v2-dictionary@2.3.5:
+  hasown@2.0.4:
+    dependencies:
+      function-bind: 1.1.2
+
+  hl7v2-dictionary@2.4.3:
     dependencies:
       '@jsopen/objects': 2.3.4
-      ts-gems: 4.0.5
+      ts-gems: 4.0.6
       tslib: 2.9.1
 
-  hl7v2-net@2.3.5(hl7v2-dictionary@2.3.5)(hl7v2@2.3.5(hl7v2-dictionary@2.3.5)):
+  hl7v2-net@2.4.3(hl7v2-dictionary@2.4.3)(hl7v2@2.4.3(hl7v2-dictionary@2.4.3)):
     dependencies:
       backoff: 2.5.0
-      hl7v2: 2.3.5(hl7v2-dictionary@2.3.5)
-      hl7v2-dictionary: 2.3.5
-      node-events-async: 1.5.2
+      hl7v2: 2.4.3(hl7v2-dictionary@2.4.3)
+      hl7v2-dictionary: 2.4.3
+      node-events-async: 2.0.1
       reconnect-core: 1.3.0
       socks: 2.8.11
-      ts-gems: 4.0.4
+      ts-gems: 4.0.6
       tslib: 2.9.1
       uid: 2.0.2
 
-  hl7v2@2.3.5(hl7v2-dictionary@2.3.5):
+  hl7v2@2.4.3(hl7v2-dictionary@2.4.3):
     dependencies:
       any-ascii: 0.3.3
-      hl7v2-dictionary: 2.3.5
+      hl7v2-dictionary: 2.4.3
       iconv-lite: 0.7.3
       is-typedarray: 1.0.0
       tslib: 2.9.1
@@ -5378,7 +5478,7 @@ snapshots:
 
   ini@7.0.0: {}
 
-  ioredis@6.1.0(supports-color@8.1.1):
+  ioredis@6.2.0(supports-color@8.1.1):
     dependencies:
       '@ioredis/commands': 2.4.0
       debug: 4.4.3(supports-color@8.1.1)
@@ -5389,6 +5489,10 @@ snapshots:
       - supports-color
 
   ip-address@10.7.5: {}
+
+  is-core-module@2.18.0:
+    dependencies:
+      hasown: 2.0.4
 
   is-docker@3.0.0: {}
 
@@ -5484,6 +5588,8 @@ snapshots:
       graceful-fs: 4.2.11
       picomatch: 4.0.7
 
+  jju@1.4.0: {}
+
   js-md4@0.3.2: {}
 
   js-tokens@4.0.0: {}
@@ -5541,7 +5647,13 @@ snapshots:
       prelude-ls: 1.2.1
       type-check: 0.4.0
 
-  lightning-pool@4.15.0:
+  lightning-pool@4.15.1:
+    dependencies:
+      doublylinked: 2.5.6
+      putil-promisify: 1.10.1
+      tslib: 2.9.1
+
+  lightning-pool@4.15.2:
     dependencies:
       doublylinked: 2.5.6
       putil-promisify: 1.10.1
@@ -5584,10 +5696,10 @@ snapshots:
     dependencies:
       semver: 7.8.5
 
-  mariadb@3.5.5:
+  mariadb@3.5.6:
     dependencies:
       '@types/geojson': 7946.0.16
-      '@types/node': 26.6.6
+      '@types/node': 26.6.11
       denque: 2.1.0
       iconv-lite: 0.7.3
       lru-cache: 11.5.3
@@ -5950,7 +6062,7 @@ snapshots:
 
   ms@2.1.3: {}
 
-  mssql@12.8.3(supports-color@8.1.1):
+  mssql@12.8.9(supports-color@8.1.1):
     dependencies:
       '@tediousjs/connection-string': 1.1.3
       commander: 11.1.0
@@ -5960,20 +6072,15 @@ snapshots:
     transitivePeerDependencies:
       - supports-color
 
-  mysql2@3.24.6(@types/node@26.6.11):
+  mysql2@3.27.0(@types/node@26.6.12):
     dependencies:
-      '@types/node': 26.6.11
+      '@types/node': 26.6.12
       aws-ssl-profiles: 1.1.2
       generate-function: 2.3.1
       iconv-lite: 0.7.3
       long: 5.3.2
       lru.min: 1.1.5
-      named-placeholders: 1.1.6
-      sql-escaper: 1.5.2
-
-  named-placeholders@1.1.6:
-    dependencies:
-      lru.min: 1.1.5
+      sql-escaper: 1.10.0
 
   napi-postinstall@0.3.7: {}
 
@@ -5986,7 +6093,11 @@ snapshots:
   node-events-async@1.5.2:
     dependencies:
       putil-promisify: 1.10.1
-      tslib: 2.8.1
+      tslib: 2.9.1
+
+  node-events-async@2.0.1:
+    dependencies:
+      tslib: 2.9.1
 
   node-fetch@2.7.0:
     dependencies:
@@ -6017,7 +6128,7 @@ snapshots:
 
   npm-install-checks@9.0.0:
     dependencies:
-      semver: 7.8.5
+      semver: 7.8.6
 
   npm-normalize-package-bin@6.0.0: {}
 
@@ -6025,7 +6136,7 @@ snapshots:
     dependencies:
       hosted-git-info: 10.1.1
       proc-log: 7.0.0
-      semver: 7.8.5
+      semver: 7.8.6
       validate-npm-package-name: 8.0.0
 
   npm-pick-manifest@12.0.0:
@@ -6033,7 +6144,7 @@ snapshots:
       npm-install-checks: 9.0.0
       npm-normalize-package-bin: 6.0.0
       npm-package-arg: 14.0.0
-      semver: 7.8.5
+      semver: 7.8.6
 
   object-hash@3.0.0: {}
 
@@ -6072,7 +6183,7 @@ snapshots:
       stdin-discarder: 0.3.2
       string-width: 8.3.0
 
-  oracledb@26.0.0: {}
+  oracledb@26.1.0: {}
 
   oxc-resolver@11.24.2:
     optionalDependencies:
@@ -6108,7 +6219,14 @@ snapshots:
 
   path-key@3.1.1: {}
 
+  path-parse@1.0.7: {}
+
   path-scurry@2.0.2:
+    dependencies:
+      lru-cache: 11.5.3
+      minipass: 7.1.3
+
+  path-scurry@3.0.3:
     dependencies:
       lru-cache: 11.5.3
       minipass: 7.1.3
@@ -6121,29 +6239,31 @@ snapshots:
 
   pirates@4.0.7: {}
 
-  pnpm@12.18.0:
+  pnpm@12.28.0:
     optionalDependencies:
-      '@pnpm/exe.android-arm64': 12.18.0
-      '@pnpm/exe.android-x64': 12.18.0
-      '@pnpm/exe.darwin-arm64': 12.18.0
-      '@pnpm/exe.darwin-x64': 12.18.0
-      '@pnpm/exe.freebsd-x64': 12.18.0
-      '@pnpm/exe.linux-arm64': 12.18.0
-      '@pnpm/exe.linux-arm64-musl': 12.18.0
-      '@pnpm/exe.linux-ppc64': 12.18.0
-      '@pnpm/exe.linux-riscv64': 12.18.0
-      '@pnpm/exe.linux-s390x': 12.18.0
-      '@pnpm/exe.linux-x64': 12.18.0
-      '@pnpm/exe.linux-x64-musl': 12.18.0
-      '@pnpm/exe.win32-arm64': 12.18.0
-      '@pnpm/exe.win32-x64': 12.18.0
+      '@pnpm/exe.android-arm64': 12.28.0
+      '@pnpm/exe.android-x64': 12.28.0
+      '@pnpm/exe.darwin-arm64': 12.28.0
+      '@pnpm/exe.darwin-x64': 12.28.0
+      '@pnpm/exe.freebsd-x64': 12.28.0
+      '@pnpm/exe.linux-arm64': 12.28.0
+      '@pnpm/exe.linux-arm64-musl': 12.28.0
+      '@pnpm/exe.linux-loong64': 12.28.0
+      '@pnpm/exe.linux-ppc64': 12.28.0
+      '@pnpm/exe.linux-riscv64': 12.28.0
+      '@pnpm/exe.linux-s390x': 12.28.0
+      '@pnpm/exe.linux-x64': 12.28.0
+      '@pnpm/exe.linux-x64-musl': 12.28.0
+      '@pnpm/exe.netbsd-x64': 12.28.0
+      '@pnpm/exe.win32-arm64': 12.28.0
+      '@pnpm/exe.win32-x64': 12.28.0
 
-  postgrejs@3.16.0:
+  postgrejs@3.18.1:
     dependencies:
       '@jsopen/objects': 2.3.4
       doublylinked: 2.5.6
       flexy-buffer: 1.1.2
-      lightning-pool: 4.15.0
+      lightning-pool: 4.15.1
       power-tasks: 1.14.2
       putil-promisify: 1.10.1
       putil-varhelpers: 1.7.0
@@ -6165,7 +6285,7 @@ snapshots:
     dependencies:
       fast-diff: 1.3.0
 
-  prettier@3.10.1: {}
+  prettier@3.10.3: {}
 
   pretty-format@30.5.1:
     dependencies:
@@ -6183,6 +6303,7 @@ snapshots:
   protobufjs@8.8.1:
     dependencies:
       long: 5.3.2
+    optional: true
 
   punycode@2.3.1: {}
 
@@ -6230,6 +6351,13 @@ snapshots:
 
   resolve-pkg-maps@1.0.0: {}
 
+  resolve@1.22.14:
+    dependencies:
+      es-errors: 1.3.0
+      is-core-module: 2.18.0
+      path-parse: 1.0.7
+      supports-preserve-symlinks-flag: 1.0.0
+
   restore-cursor@5.1.0:
     dependencies:
       onetime: 7.0.0
@@ -6246,7 +6374,7 @@ snapshots:
       easy-table: 1.2.0
       envinfo: 7.21.0
       fast-glob: 3.3.3
-      fast-tokenizer: 1.10.3
+      fast-tokenizer: 1.10.4
       ini: 7.0.0
       js-yaml: 5.5.0
       micromatch: 4.0.8
@@ -6333,7 +6461,7 @@ snapshots:
 
   spdx-license-ids@3.0.24: {}
 
-  sql-escaper@1.5.2: {}
+  sql-escaper@1.10.0: {}
 
   stable-hash-x@0.2.0: {}
 
@@ -6344,12 +6472,6 @@ snapshots:
   standard-as-callback@2.1.0: {}
 
   stdin-discarder@0.3.2: {}
-
-  strict-typed-events@2.8.0:
-    dependencies:
-      putil-promisify: 1.10.1
-      ts-gems: 3.12.0
-      tslib: 2.9.1
 
   string-width@7.2.0:
     dependencies:
@@ -6383,6 +6505,8 @@ snapshots:
   supports-color@8.1.1:
     dependencies:
       has-flag: 4.0.0
+
+  supports-preserve-symlinks-flag@1.0.0: {}
 
   synckit@0.12.3:
     dependencies:
@@ -6434,12 +6558,6 @@ snapshots:
     dependencies:
       typescript: 6.0.3
 
-  ts-gems@3.12.0: {}
-
-  ts-gems@4.0.4: {}
-
-  ts-gems@4.0.5: {}
-
   ts-gems@4.0.6: {}
 
   tslib@2.8.1: {}
@@ -6450,13 +6568,13 @@ snapshots:
     dependencies:
       prelude-ls: 1.2.1
 
-  typescript-eslint@8.72.1(eslint@10.16.0(supports-color@8.1.1))(supports-color@8.1.1)(typescript@6.0.3):
+  typescript-eslint@8.72.1(eslint@10.17.0(supports-color@8.1.1))(supports-color@8.1.1)(typescript@6.0.3):
     dependencies:
-      '@typescript-eslint/eslint-plugin': 8.72.1(@typescript-eslint/parser@8.72.1(eslint@10.16.0(supports-color@8.1.1))(supports-color@8.1.1)(typescript@6.0.3))(eslint@10.16.0(supports-color@8.1.1))(supports-color@8.1.1)(typescript@6.0.3)
-      '@typescript-eslint/parser': 8.72.1(eslint@10.16.0(supports-color@8.1.1))(supports-color@8.1.1)(typescript@6.0.3)
+      '@typescript-eslint/eslint-plugin': 8.72.1(@typescript-eslint/parser@8.72.1(eslint@10.17.0(supports-color@8.1.1))(supports-color@8.1.1)(typescript@6.0.3))(eslint@10.17.0(supports-color@8.1.1))(supports-color@8.1.1)(typescript@6.0.3)
+      '@typescript-eslint/parser': 8.72.1(eslint@10.17.0(supports-color@8.1.1))(supports-color@8.1.1)(typescript@6.0.3)
       '@typescript-eslint/typescript-estree': 8.72.1(supports-color@8.1.1)(typescript@6.0.3)
-      '@typescript-eslint/utils': 8.72.1(eslint@10.16.0(supports-color@8.1.1))(supports-color@8.1.1)(typescript@6.0.3)
-      eslint: 10.16.0(supports-color@8.1.1)
+      '@typescript-eslint/utils': 8.72.1(eslint@10.17.0(supports-color@8.1.1))(supports-color@8.1.1)(typescript@6.0.3)
+      eslint: 10.17.0(supports-color@8.1.1)
       typescript: 6.0.3
     transitivePeerDependencies:
       - supports-color
@@ -6535,13 +6653,22 @@ snapshots:
       '@types/istanbul-lib-coverage': 2.0.6
       convert-source-map: 2.0.0
 
-  valgen@7.0.13:
+  valgen@7.0.15:
     dependencies:
       '@browsery/validator': 13.15.35
       '@jsopen/objects': 2.3.4
       date-fns: 4.4.0
       reflect-metadata: 0.2.2
-      ts-gems: 4.0.5
+      ts-gems: 4.0.6
+      tslib: 2.9.1
+
+  valgen@7.0.18:
+    dependencies:
+      '@browsery/validator': 13.15.35
+      '@jsopen/objects': 2.3.4
+      date-fns: 4.4.0
+      reflect-metadata: 0.2.2
+      ts-gems: 4.0.6
       tslib: 2.9.1
 
   validate-npm-package-name@8.0.0: {}

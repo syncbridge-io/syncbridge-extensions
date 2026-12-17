@@ -172,9 +172,6 @@ export class IoClientBaseComponent<
   }
 }
 
-/**
- * @namespace
- */
 export namespace IoClientBaseComponent {
   export interface Events extends ComponentBase.Events {
     data: [data: Buffer, ...any];

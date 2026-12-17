@@ -209,10 +209,6 @@ export class NgrokTcpClientComponent<
   }
 }
 
-/**
- /**
- * @namespace
- */
 export namespace NgrokTcpClientComponent {
   export interface Events extends IoClientBaseComponent.Events {
     connect: [];

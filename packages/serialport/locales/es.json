@@ -1,5 +1,6 @@
 {
   "SerialPort": {
+    "@extends": "@syncbridge/builtins:IoClient",
     "displayName": "Puerto serie",
     "description": "Componente de conexión por puerto serie",
     "summary": "Abre un puerto serie, lo vuelve a abrir cuando el dispositivo regresa, y lee y escribe sus bytes.",

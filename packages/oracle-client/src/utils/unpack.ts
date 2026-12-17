@@ -54,7 +54,7 @@ export function unpackClient(zip: string, target: string): void {
  * alone: adm-zip's `extractAllTo` stats every directory from the root down,
  * which throws there, and Node refuses a symlink to a plugin altogether. So
  * the directories are made with `mkdirSync`, which asks for the path itself
- * only, and a symlink (`libclntsh.so` -> `libclntsh.so.19.1`) becomes a hard
+ * only, and a symlink (`libclntsh.so` to `libclntsh.so.19.1`) becomes a hard
  * link to its target, the same file to the loader.
  */
 function extract(entries: AdmZip.IZipEntry[], directory: string): void {

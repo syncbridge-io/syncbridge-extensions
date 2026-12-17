@@ -79,7 +79,7 @@ export class HL7ServerComponent<
         ? HL7Server.createTlsServer(listenerOptions, options)
         : HL7Server.createServer(listenerOptions, options);
     this._attachHandlers();
-    this.server.on('error', (error: any, socket: HL7Socket) => {
+    this.server.on('error', (error: any, socket?: HL7Socket) => {
       if (error.code === 'ECONNRESET') return;
       if (socket) {
         error.message =
@@ -184,9 +184,6 @@ export class HL7ServerComponent<
   }
 }
 
-/**
- * @namespace
- */
 export namespace HL7ServerComponent {
   export interface Events extends HL7EndpointComponent.Events {
     listening: [];

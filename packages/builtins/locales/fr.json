@@ -423,7 +423,7 @@
       },
       "filter": {
         "label": "Filtre",
-        "description": "Les trames à capturer, en filtre BPF : \"udp port 24000\". Vide capture toutes les trames. Un administrateur approuve l'interface et ce filtre"
+        "description": "Les trames à capturer, en filtre BPF : \"udp port 24000\". Vide capture toutes les trames"
       },
       "promiscuous": {
         "label": "Promiscuité",

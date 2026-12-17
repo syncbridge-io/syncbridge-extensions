@@ -1,5 +1,6 @@
 {
   "SerialPort": {
+    "@extends": "@syncbridge/builtins:IoClient",
     "displayName": "Seri Port",
     "description": "Seri port bağlantı bileşeni",
     "summary": "Bir seri portu açar, cihaz geri geldiğinde yeniden açar ve baytlarını okuyup yazar.",

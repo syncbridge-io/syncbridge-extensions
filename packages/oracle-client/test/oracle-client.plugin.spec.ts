@@ -104,6 +104,35 @@ describe('OracleClientPlugin', () => {
     expect(downloading.at(-1)?.progress).toBe(1);
   });
 
+  it('should tell the progress once per whole percent, not per chunk', async () => {
+    await server.close();
+    server = await zipServer(clientZip(undefined, 8 * 1024 * 1024));
+    const p = plugin();
+    await p.activate();
+    await waitFor(() => env.last()?.state === 'ready', 10000);
+    const progress = env.statuses
+      .filter(s => s.message === 'Downloading')
+      .map(s => s.progress!);
+    expect(progress.length).toBeGreaterThan(2);
+    expect(progress.length).toBeLessThanOrEqual(101);
+    expect(progress.at(-1)).toBe(1);
+    /* Each one ahead of the one before */
+    expect(progress.every((v, i) => !i || v > progress[i - 1])).toBe(true);
+  });
+
+  it('should tell a download of unknown size at most every quarter second', async () => {
+    const p = plugin({}, {}, '/unsized.zip');
+    await p.activate();
+    await waitFor(() => env.last()?.state === 'ready', 5000);
+    const downloading = env.statuses.filter(s => s.message === 'Downloading');
+    /* The first, and one per 250 ms of the four pieces 150 ms apart */
+    expect(downloading.length).toBeGreaterThanOrEqual(1);
+    expect(downloading.length).toBeLessThanOrEqual(3);
+    expect(downloading.slice(1).every(s => s.progress === undefined)).toBe(
+      true,
+    );
+  });
+
   it('should download nothing when the license is declined', async () => {
     const p = plugin({}, { choice: 'decline' });
     await p.activate();
@@ -149,15 +178,33 @@ describe('OracleClientPlugin', () => {
     expect(env.environments).toEqual([]);
   });
 
-  it("should tell the admin the link to make when the host has Ubuntu 24.04's libaio.so.1t64 alone", async () => {
+  it("should copy Ubuntu 24.04's libaio.so.1t64 beside the client as libaio.so.1, and give it to the workers", async () => {
+    const t64 = path.join(dataDirectory, 'host-lib', 'libaio.so.1t64');
+    fs.mkdirSync(path.dirname(t64));
+    fs.writeFileSync(t64, 'libaio');
     const p = plugin();
-    p.libaio = '/usr/lib/x86_64-linux-gnu/libaio.so.1t64';
+    p.libaio = t64;
+    await p.activate();
+    await waitFor(() => env.last()?.state === 'ready');
+    const copy = path.join(p.clientDirectory, 'libaio.so.1');
+    expect(fs.readFileSync(copy, 'utf8')).toBe('libaio');
+    expect(fs.statSync(copy).mode & 0o777).toBe(0o644);
+    expect(env.environments).toEqual([
+      expect.objectContaining({ LD_LIBRARY_PATH: [p.clientDirectory] }),
+    ]);
+  });
+
+  it('should tell the admin the link to make when libaio.so.1t64 cannot be copied', async () => {
+    const p = plugin();
+    /* Found, but not readable to the plugin */
+    p.libaio = path.join(dataDirectory, 'gone', 'libaio.so.1t64');
+    const link = path.join(dataDirectory, 'gone', 'libaio.so.1');
     await p.activate();
     await waitFor(() => env.last()?.state === 'error');
     expect(env.last()?.message).toContain(
-      '"sudo ln -s libaio.so.1t64 /usr/lib/x86_64-linux-gnu/libaio.so.1"',
+      `"sudo ln -s libaio.so.1t64 ${link}"`,
     );
-    /* The plugin changes nothing of the system, nor gives an unloadable client */
+    /* No unloadable client given to the workers */
     expect(env.environments).toEqual([]);
   });
 

@@ -239,10 +239,6 @@ export class PinggyTcpClientComponent<
   }
 }
 
-/**
- /**
- * @namespace
- */
 export namespace PinggyTcpClientComponent {
   export interface Events extends IoClientBaseComponent.Events {
     connect: [];

@@ -423,7 +423,7 @@
       },
       "filter": {
         "label": "Filtro",
-        "description": "Quali frame catturare, come filtro BPF: \"udp port 24000\". Vuoto cattura ogni frame. Un amministratore approva l'interfaccia e questo filtro"
+        "description": "Quali frame catturare, come filtro BPF: \"udp port 24000\". Vuoto cattura ogni frame"
       },
       "promiscuous": {
         "label": "Promiscua",

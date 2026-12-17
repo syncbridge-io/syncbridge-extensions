@@ -7,8 +7,8 @@ import type { RequiredSome } from 'ts-gems';
 import { TcpReconnectManager } from './tcp-reconnect-manager.js';
 
 export class TcpClient<
-  T extends TcpClient.Events = TcpClient.Events,
-> extends AsyncEventEmitter<EventMap<T>> {
+  T extends TcpClient.Events & EventMap<T> = TcpClient.Events,
+> extends AsyncEventEmitter<T> {
   protected _connectionManager?: TcpReconnectManager;
   protected _socket?: net.Socket;
   protected _options: RequiredSome<TcpClient.Options, 'reconnect'>;

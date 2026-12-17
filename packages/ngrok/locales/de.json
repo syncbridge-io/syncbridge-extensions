@@ -1,5 +1,6 @@
 {
   "NgrokTcpClient": {
+    "@extends": "@syncbridge/builtins:IoClient",
     "displayName": "ngrok-TCP-Client-Tunnel",
     "description": "TCP-Client-Tunnel für ngrok (https://ngrok.com)",
     "summary": "Öffnet einen ngrok-TCP-Tunnel zur Komponente, damit sich ein entferntes Gerät verbinden kann, und liest und schreibt dessen Bytes.",

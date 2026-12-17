@@ -423,7 +423,7 @@
       },
       "filter": {
         "label": "Filter",
-        "description": "Welche Frames mitgeschnitten werden, als BPF-Filter: \"udp port 24000\". Leer schneidet jeden Frame mit. Ein Administrator gibt Schnittstelle und diesen Filter frei"
+        "description": "Welche Frames mitgeschnitten werden, als BPF-Filter: \"udp port 24000\". Leer schneidet jeden Frame mit"
       },
       "promiscuous": {
         "label": "Promiscuous",

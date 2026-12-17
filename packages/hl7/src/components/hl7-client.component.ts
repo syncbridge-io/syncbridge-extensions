@@ -110,8 +110,10 @@ export class HL7ClientComponent<
         err?.message || `Disconnected from ${this._address}`,
       );
     });
-    this.client.on('error', error => {
-      error = error instanceof AggregateError ? error.errors[0] : error;
+    this.client.on('error', (err: Error) => {
+      /* A refused connection is a net error: it carries its address and port */
+      const error: NodeJS.ErrnoException & { address?: string; port?: number } =
+        err instanceof AggregateError ? err.errors[0] : err;
       if (error.code === 'ECONNREFUSED')
         error.message = `Connection refused to ${error.address}:${error.port}`;
       this.logger?.error(error);
@@ -165,9 +167,6 @@ export class HL7ClientComponent<
   }
 }
 
-/**
- * @namespace
- */
 export namespace HL7ClientComponent {
   export interface Events extends HL7EndpointComponent.Events {
     connect: [info: AddressInfo];

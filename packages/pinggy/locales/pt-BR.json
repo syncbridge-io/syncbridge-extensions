@@ -1,5 +1,6 @@
 {
   "PinggyTcpClient": {
+    "@extends": "@syncbridge/builtins:IoClient",
     "displayName": "Cliente de túnel TCP Pinggy",
     "description": "Componente de cliente TCP que cria um túnel com o Pinggy (https://pinggy.io)",
     "summary": "Abre um túnel TCP Pinggy para o componente, para que um dispositivo remoto possa se conectar, e lê e escreve seus bytes.",

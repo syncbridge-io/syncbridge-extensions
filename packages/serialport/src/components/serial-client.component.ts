@@ -201,9 +201,6 @@ const socketReconnect = reconnectCore<any, any>(args => {
   return emitter;
 });
 
-/**
- * @namespace
- */
 export namespace SerialClientComponent {
   export interface Events extends IoClientBaseComponent.Events {
     connect: [];

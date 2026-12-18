@@ -64,10 +64,12 @@ mesajlar. Bkz. [HL7Endpoint](../HL7Endpoint/README.md#pano).
 
 ## Durum
 
-- Started: bağlantı açıktır. `start()` bağlanmaya başlar ama bağlantıyı
-  beklemez. Bağlantı açılana kadar durum unhealthy olur.
-- Unhealthy: bağlantı henüz açılmadı ya da koptu. Bileşen Yeniden bağlanma
-  ayarlarıyla yeniden bağlanır.
+- Starting: `start()` ilk bağlanma denemesini bekler; en fazla Bağlantı zaman
+  aşımı kadar (ve en fazla worker'ın başlatma süresinin yarısı kadar).
+- Started: bağlantı açıktır.
+- Unhealthy: ilk deneme başarısız oldu (reddedildi, zaman aşımı, sunucu
+  bulunamadı; nedeni durum mesajındadır) ya da bağlantı koptu. Bileşen Yeniden
+  bağlanma ayarlarıyla yeniden bağlanır.
 - Stopped: bağlantı kapalıdır. Çalışan işleyiciler için en fazla 30 saniye
   bekler.
 

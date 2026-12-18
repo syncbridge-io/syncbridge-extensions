@@ -1,5 +1,6 @@
 import { Buffer } from 'node:buffer';
 import type { AddressInfo } from 'node:net';
+import { setTimeout as delay } from 'node:timers/promises';
 import { peerOf } from '@syncbridge/builtins';
 import { Component, ServiceStatus } from '@syncbridge/common';
 import colors from 'ansi-colors';
@@ -85,7 +86,7 @@ export class HL7ClientComponent<
         details: peerOf(this._address),
       });
       this.logger?.trace(`Connected to ${colors.blueBright(this._address)}`);
-      /* Unhealthy while it was connecting (_start); healthy once connected */
+      /* Started once connected, from starting or from unhealthy */
       this.setStatus(ServiceStatus.started);
       this.emit('connect', this._address);
     });
@@ -156,8 +157,33 @@ export class HL7ClientComponent<
     await super._start(abortSignal);
     this._stopping = false;
     this._createClient();
-    this.client.connect().catch(noOp);
-    if (!this.client.connected) this.setStatus(ServiceStatus.unhealthy);
+    /*
+     * Starting until the first attempt ends: started once connected (the
+     * 'connect' handler), unhealthy when it fails. The wait is bounded, so a
+     * long connect timeout never turns into a start timeout of the worker.
+     */
+    const attempt = this.client.connect();
+    attempt.catch(noOp);
+    const limit = this._context.startMaxWaitMs
+      ? this._context.startMaxWaitMs / 2
+      : Infinity;
+    const wait = Math.min(this.values.connectTimeout || limit, limit);
+    let failure: Error | undefined;
+    const waited = new AbortController();
+    await Promise.race([
+      attempt.catch(err => (failure = err)),
+      delay(wait, undefined, {
+        signal: AbortSignal.any([abortSignal, waited.signal]),
+        ref: false,
+      }),
+    ])
+      .catch(noOp)
+      .finally(() => waited.abort());
+    if (this.client.connected || abortSignal.aborted) return;
+    this.setStatus(
+      ServiceStatus.unhealthy,
+      failure?.message || `Connecting to ${this._glanceText}`,
+    );
   }
 
   protected async _stop(): Promise<void> {

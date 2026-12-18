@@ -26,7 +26,7 @@ The component emits no events of its own. The client it returns emits
 
 | Method        | Description                                                                        |
 | ------------- | ---------------------------------------------------------------------------------- |
-| `getClient()` | Returns the SQB `SqbClient`. Throws `SqbClient component is not initialized` before the component is initialized. |
+| `getClient()` | Returns the SQB `SqbClient`. Throws `SqbClient component is not initialized` before the component is initialized, and `SqbClient component is stopped` once it has stopped, until it starts again. |
 
 The client object is replaced each time the component starts, so an app
 calls `getClient()` for each use instead of keeping the result. For the
@@ -87,7 +87,9 @@ export class RecordsApp extends AppBase {
 - While running, the component tests the connection every 5 seconds (the
   timer restarts on each connection acquire). A failed test sets
   `unhealthy`; the next successful test sets `started` again.
-- `stopped`: the client is closed, which waits for the pool to drain.
+- `stopped`: the client is closed, which waits for the pool to drain. A
+  query made after that, with a client taken before the stop, fails with
+  `Pool is closed`: the pool is not opened again.
 
 ## Example
 

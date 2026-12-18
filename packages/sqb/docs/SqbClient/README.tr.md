@@ -26,7 +26,7 @@ Bileşenin kendi olayı yoktur. Döndürdüğü istemci şu olayları yayar:
 
 | Metot         | Açıklama                                                                                                                            |
 | ------------- | ----------------------------------------------------------------------------------------------------------------------------------- |
-| `getClient()` | SQB `SqbClient` nesnesini döndürür. Bileşen hazırlanmadan önce çağrılırsa `SqbClient component is not initialized` hatası fırlatır. |
+| `getClient()` | SQB `SqbClient` nesnesini döndürür. Bileşen hazırlanmadan önce çağrılırsa `SqbClient component is not initialized`, bileşen durdurulduktan sonra yeniden başlatılana kadar `SqbClient component is stopped` hatası fırlatır. |
 
 İstemci nesnesi bileşen her başladığında yenilenir. Bu yüzden uygulama
 sonucu saklamaz, her kullanımda `getClient()` çağırır. İstemcinin kendi API'si
@@ -86,6 +86,8 @@ export class RecordsApp extends AppBase {
   alımında zamanlayıcı yeniden başlar). Başarısız bir test durumu `unhealthy` yapar.
   Sonraki başarılı test durumu yeniden `started` yapar.
 - `stopped`: istemci kapatılmıştır. Kapatma, havuzun boşalmasını bekler.
+  Durdurmadan önce alınmış bir istemciyle sonradan yapılan sorgu
+  `Pool is closed` hatasıyla düşer; havuz yeniden açılmaz.
 
 ## Örnek
 

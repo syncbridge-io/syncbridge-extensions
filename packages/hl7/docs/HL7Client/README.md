@@ -59,9 +59,11 @@ Its `messages` dashboard shows messages a second, errors, the types received and
 
 ## Status
 
-- Started: the connection is open. `start()` begins to connect and does not
-  wait for the connection; until it is open, the status is unhealthy.
-- Unhealthy: the connection is not open yet, or it was lost. The component
+- Starting: `start()` waits for the first attempt to connect, for at most
+  the Connect timeout (and at most half of the worker's start timeout).
+- Started: the connection is open.
+- Unhealthy: the first attempt failed (refused, timed out, host not found),
+  with the reason as its message, or the connection was lost. The component
   connects again with the Reconnect settings.
 - Stopped: the connection is closed. It waits up to 30 seconds for running
   handlers.

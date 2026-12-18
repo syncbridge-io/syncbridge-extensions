@@ -19,20 +19,20 @@
     "cover": "c8 mocha --config ../../.mocharc.cjs"
   },
   "dependencies": {
-    "@sqb/mariadb": ">=6.3.1 <7",
-    "@sqb/mssql": ">=6.3.1 <7",
-    "@sqb/mysql": ">=6.3.1 <7",
+    "@sqb/mariadb": ">=6.11.1 <7",
+    "@sqb/mssql": ">=6.11.1 <7",
+    "@sqb/mysql": ">=6.11.1 <7",
     "mariadb": ">=3.5.4 <4",
     "mssql": ">=11.0.0 <13",
     "mysql2": ">=3.24.6 <4",
     "tslib": "^2.9.1"
   },
   "peerDependencies": {
-    "@sqb/builder": ">=6.3.1 <7",
-    "@sqb/connect": ">=6.3.1 <7",
-    "@sqb/oracle": ">=6.3.1 <7",
-    "@sqb/postgres": ">=6.3.1 <7",
-    "@sqb/sqlite": ">=6.3.1 <7",
+    "@sqb/builder": ">=6.11.1 <7",
+    "@sqb/connect": ">=6.11.1 <7",
+    "@sqb/oracle": ">=6.11.1 <7",
+    "@sqb/postgres": ">=6.11.1 <7",
+    "@sqb/sqlite": ">=6.11.1 <7",
     "@syncbridge/common": "^2.27.0",
     "ansi-colors": ">=4.1.3 <5",
     "oracledb": ">=7.0.1",

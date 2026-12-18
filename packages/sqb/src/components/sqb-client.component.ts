@@ -49,6 +49,8 @@ export class SqbClientComponent<
   TEvents extends SqbClientComponent.Events = SqbClientComponent.Events,
 > extends ComponentBase<TEvents> {
   protected _livenessTimer?: NodeJS.Timeout;
+  /* Set by a stop, until the next start: its pool is closed */
+  protected _closed?: boolean;
   declare protected client: SqbClient;
 
   @Component.UseVariables()
@@ -194,16 +196,19 @@ export class SqbClientComponent<
     // The values are the client's: it is built again to take them
     await this.client?.close().catch(noOp);
     await this._createClient();
+    this._closed = false;
     await this._testConnection(abortSignal);
   }
 
   protected async _stop(): Promise<void> {
+    this._closed = true;
     clearTimeout(this._livenessTimer);
     await this.client.close();
     return super._stop();
   }
 
   protected async _terminate(): Promise<void> {
+    this._closed = true;
     clearTimeout(this._livenessTimer);
     await this.client.close(0);
   }
@@ -238,8 +243,13 @@ export class SqbClientComponent<
     );
   }
 
+  /**
+   * Its client. Refused once it has stopped: a query made then, by a handler
+   * still running, would find the pool closed
+   */
   getClient() {
     if (!this.client) throw new Error('SqbClient component is not initialized');
+    if (this._closed) throw new Error('SqbClient component is stopped');
     return this.client;
   }
 

@@ -475,29 +475,29 @@ importers:
   packages/sqb:
     dependencies:
       '@sqb/builder':
-        specifier: '>=6.3.1 <7'
-        version: 6.11.0(supports-color@8.1.1)
+        specifier: '>=6.11.1 <7'
+        version: 6.11.1(supports-color@8.1.1)
       '@sqb/connect':
-        specifier: '>=6.3.1 <7'
-        version: 6.11.0(@sqb/builder@6.11.0(supports-color@8.1.1))(reflect-metadata@0.2.2)(supports-color@8.1.1)
+        specifier: '>=6.11.1 <7'
+        version: 6.11.1(@sqb/builder@6.11.1(supports-color@8.1.1))(reflect-metadata@0.2.2)(supports-color@8.1.1)
       '@sqb/mariadb':
-        specifier: '>=6.3.1 <7'
-        version: 6.11.0(@sqb/builder@6.11.0(supports-color@8.1.1))(@sqb/connect@6.11.0(@sqb/builder@6.11.0(supports-color@8.1.1))(reflect-metadata@0.2.2)(supports-color@8.1.1))(@sqb/mariadb-dialect@6.11.0(@sqb/builder@6.11.0(supports-color@8.1.1)))(mariadb@3.5.6)
+        specifier: '>=6.11.1 <7'
+        version: 6.11.1(@sqb/builder@6.11.1(supports-color@8.1.1))(@sqb/connect@6.11.1(@sqb/builder@6.11.1(supports-color@8.1.1))(reflect-metadata@0.2.2)(supports-color@8.1.1))(@sqb/mariadb-dialect@6.11.1(@sqb/builder@6.11.1(supports-color@8.1.1)))(mariadb@3.5.6)
       '@sqb/mssql':
-        specifier: '>=6.3.1 <7'
-        version: 6.11.0(@sqb/builder@6.11.0(supports-color@8.1.1))(@sqb/connect@6.11.0(@sqb/builder@6.11.0(supports-color@8.1.1))(reflect-metadata@0.2.2)(supports-color@8.1.1))(@sqb/mssql-dialect@6.11.0(@sqb/builder@6.11.0(supports-color@8.1.1)))(mssql@12.8.9(supports-color@8.1.1))
+        specifier: '>=6.11.1 <7'
+        version: 6.11.1(@sqb/builder@6.11.1(supports-color@8.1.1))(@sqb/connect@6.11.1(@sqb/builder@6.11.1(supports-color@8.1.1))(reflect-metadata@0.2.2)(supports-color@8.1.1))(@sqb/mssql-dialect@6.11.1(@sqb/builder@6.11.1(supports-color@8.1.1)))(mssql@12.8.9(supports-color@8.1.1))
       '@sqb/mysql':
-        specifier: '>=6.3.1 <7'
-        version: 6.11.0(@sqb/builder@6.11.0(supports-color@8.1.1))(@sqb/connect@6.11.0(@sqb/builder@6.11.0(supports-color@8.1.1))(reflect-metadata@0.2.2)(supports-color@8.1.1))(@sqb/mysql-dialect@6.11.0(@sqb/builder@6.11.0(supports-color@8.1.1)))(mysql2@3.27.0(@types/node@26.6.12))
+        specifier: '>=6.11.1 <7'
+        version: 6.11.1(@sqb/builder@6.11.1(supports-color@8.1.1))(@sqb/connect@6.11.1(@sqb/builder@6.11.1(supports-color@8.1.1))(reflect-metadata@0.2.2)(supports-color@8.1.1))(@sqb/mysql-dialect@6.11.1(@sqb/builder@6.11.1(supports-color@8.1.1)))(mysql2@3.27.0(@types/node@26.6.12))
       '@sqb/oracle':
-        specifier: '>=6.3.1 <7'
-        version: 6.11.0(@sqb/builder@6.11.0(supports-color@8.1.1))(@sqb/connect@6.11.0(@sqb/builder@6.11.0(supports-color@8.1.1))(reflect-metadata@0.2.2)(supports-color@8.1.1))(@sqb/oracle-dialect@6.11.0(@sqb/builder@6.11.0(supports-color@8.1.1)))(oracledb@26.1.0)
+        specifier: '>=6.11.1 <7'
+        version: 6.11.1(@sqb/builder@6.11.1(supports-color@8.1.1))(@sqb/connect@6.11.1(@sqb/builder@6.11.1(supports-color@8.1.1))(reflect-metadata@0.2.2)(supports-color@8.1.1))(@sqb/oracle-dialect@6.11.1(@sqb/builder@6.11.1(supports-color@8.1.1)))(oracledb@26.1.0)
       '@sqb/postgres':
-        specifier: '>=6.3.1 <7'
-        version: 6.11.0(@sqb/builder@6.11.0(supports-color@8.1.1))(@sqb/connect@6.11.0(@sqb/builder@6.11.0(supports-color@8.1.1))(reflect-metadata@0.2.2)(supports-color@8.1.1))(@sqb/postgres-dialect@6.11.0(@sqb/builder@6.11.0(supports-color@8.1.1)))(postgrejs@3.18.1)
+        specifier: '>=6.11.1 <7'
+        version: 6.11.1(@sqb/builder@6.11.1(supports-color@8.1.1))(@sqb/connect@6.11.1(@sqb/builder@6.11.1(supports-color@8.1.1))(reflect-metadata@0.2.2)(supports-color@8.1.1))(@sqb/postgres-dialect@6.11.1(@sqb/builder@6.11.1(supports-color@8.1.1)))(postgrejs@3.18.1)
       '@sqb/sqlite':
-        specifier: '>=6.3.1 <7'
-        version: 6.11.0(@sqb/builder@6.11.0(supports-color@8.1.1))(@sqb/connect@6.11.0(@sqb/builder@6.11.0(supports-color@8.1.1))(reflect-metadata@0.2.2)(supports-color@8.1.1))(@sqb/sqlite-dialect@6.11.0(@sqb/builder@6.11.0(supports-color@8.1.1)))
+        specifier: '>=6.11.1 <7'
+        version: 6.11.1(@sqb/builder@6.11.1(supports-color@8.1.1))(@sqb/connect@6.11.1(@sqb/builder@6.11.1(supports-color@8.1.1))(reflect-metadata@0.2.2)(supports-color@8.1.1))(@sqb/sqlite-dialect@6.11.1(@sqb/builder@6.11.1(supports-color@8.1.1)))
       '@syncbridge/common':
         specifier: ^2.27.0
         version: 2.37.0(@opra/common@1.33.0)
@@ -1421,105 +1421,105 @@ packages:
   '@sinclair/typebox@0.34.52':
     resolution: {integrity: sha512-XiMQh7qqVlxZzcVD+kkGMNGMzcTrDMLWI7S4x7z1MkCkbDPrekpZXEUK0eZqZFMuHQg2a2DZOcDIh9o5v3Gonw==}
 
-  '@sqb/builder@6.11.0':
-    resolution: {integrity: sha512-E2pLKdkimEBxLPZAQp1RjyxZmlqH2q2CJ26obfy/EzyRGWYWDwyBOOFgXdEX1Lm0R4/I+AuQQfqV7Ry+GdbHOQ==}
+  '@sqb/builder@6.11.1':
+    resolution: {integrity: sha512-DscGRWxytuURtGqUl75ZyVRNR4m5mqiawZqz95Qx8JuPpGE76htOML7llUXb1+gh4FSfN38d9Wv0tSwnlxRG/g==}
     engines: {node: '>=22'}
 
-  '@sqb/connect@6.11.0':
-    resolution: {integrity: sha512-auFTd2Hn3P7+Wcrr58yyye9/m9PXhFCz67ktsF1D6xcgxBjGCHWsPsNQyxZO5apMimWWXhPOx/5EW4b0s/mN6Q==}
+  '@sqb/connect@6.11.1':
+    resolution: {integrity: sha512-/w88vbOlOLJPJuH1ePZv8iLq9b2gJheXoawAZe1PUr3B8Oeu6Oju96w2DZMNB1MY461PbtyLYgvwXxrQ2+ixgw==}
     engines: {node: '>=22'}
     peerDependencies:
-      '@sqb/builder': ^6.11.0
+      '@sqb/builder': ^6.11.1
       reflect-metadata: ^0.2.2
 
-  '@sqb/mariadb-dialect@6.11.0':
-    resolution: {integrity: sha512-mIgMlN/97sJxkmESi9lV6d3RSePCIMuooQyrwUFJgx/v8yy8GE/OCE//Y04PVYCxcrcbSkkdMLAhUb1pYD79tQ==}
+  '@sqb/mariadb-dialect@6.11.1':
+    resolution: {integrity: sha512-3975ILXBbJVlRyiftZ9Fnvm94xQ9dZRFW6S0S/4adXI7lN+yqr1hdRY5zJu+Us2+5hOU286ZErZL5/hu5SVmyQ==}
     engines: {node: '>=22'}
     peerDependencies:
-      '@sqb/builder': ^6.11.0
+      '@sqb/builder': ^6.11.1
 
-  '@sqb/mariadb@6.11.0':
-    resolution: {integrity: sha512-p9+xUK3sgoV2GLnrHA/VzZyW6/EMSsEkimi5KM4V+4SxFNMpWFyRy/VyZH2WqSNsxwjzE2QnpL18yLbL9cxHtg==}
+  '@sqb/mariadb@6.11.1':
+    resolution: {integrity: sha512-AtZkHmgTkrvQJH+Y1W5CtWcIdwIXpLAmuBRLjS5UOZxw9akfaNKvX33EN6WQfDRgTrL8PaVr5oX/miqCVv3thg==}
     engines: {node: '>=22'}
     peerDependencies:
-      '@sqb/builder': ^6.11.0
-      '@sqb/connect': ^6.11.0
-      '@sqb/mariadb-dialect': ^6.11.0
+      '@sqb/builder': ^6.11.1
+      '@sqb/connect': ^6.11.1
+      '@sqb/mariadb-dialect': ^6.11.1
       mariadb: ^3.5.6
 
-  '@sqb/mssql-dialect@6.11.0':
-    resolution: {integrity: sha512-3wl5smEuYSldHIVbogIsUkvZ3isnvMJ9nCPh0s2ScMYJT4lES+DaPKd4dNsQnYV7KE3BL44mkvr1+MYFp2u1Vg==}
+  '@sqb/mssql-dialect@6.11.1':
+    resolution: {integrity: sha512-MmSeIq+/+dle7JF6gfEbFb3X7VOJSdhBkY9G0pDp5IyFc5/0DbTqFpUMg92I8niJCD7ALtoaDqZK+d9VLJC3lg==}
     engines: {node: '>=22'}
     peerDependencies:
-      '@sqb/builder': ^6.11.0
+      '@sqb/builder': ^6.11.1
 
-  '@sqb/mssql@6.11.0':
-    resolution: {integrity: sha512-pzjyHyUM1s1vXHCZsD9urJ2SmPXvpIrFm1HYhEY41MNYZqxkRmYMKd9U3Lcfej4LDExszkOAMqky0KjZcTIToQ==}
+  '@sqb/mssql@6.11.1':
+    resolution: {integrity: sha512-avRhOUrgcue1b1EoPSu8bok+W95PvaDHXV3KWlZzVl18fOgaKw+MHmKLkAj5esOJkNIY2etNtuwMy6M6b5NKSw==}
     engines: {node: '>=22'}
     peerDependencies:
-      '@sqb/builder': ^6.11.0
-      '@sqb/connect': ^6.11.0
-      '@sqb/mssql-dialect': ^6.11.0
+      '@sqb/builder': ^6.11.1
+      '@sqb/connect': ^6.11.1
+      '@sqb/mssql-dialect': ^6.11.1
       mssql: ^11.0.0 || ^12.0.0
 
-  '@sqb/mysql-dialect@6.11.0':
-    resolution: {integrity: sha512-jgDpk9v9FCOSyYybW6SoJv4C8uLye8TDcM4xVZbjZQ6wWY4d6MgvpkCvh3wylHrzeOeOWfsU3O7c1A99N2O7hg==}
+  '@sqb/mysql-dialect@6.11.1':
+    resolution: {integrity: sha512-GsDQnHBW/ja4lrQyKkb3U/gtx1QYxdRRbZyCXqnXM3jfwv12mmTouWzx/8fNjRLFs+V77sMQjCQ3eTlVliwiYQ==}
     engines: {node: '>=22'}
     peerDependencies:
-      '@sqb/builder': ^6.11.0
+      '@sqb/builder': ^6.11.1
 
-  '@sqb/mysql@6.11.0':
-    resolution: {integrity: sha512-HAW9OjLKZW50+3u0j02WwpETz6ZwsXhg4pGUqOAoDyNYcw25VEJAcCFKU76g9Rt3BMAxd1PVtOsSgn30IvhtvQ==}
+  '@sqb/mysql@6.11.1':
+    resolution: {integrity: sha512-gEbVP7Z2uNqODwPk1nROtlr7DkuUDpjNlCQeNQgXdgex3sWZQYkR9yWPbtuwRUzdaWNrY2DSiP4ZLwWPXy7Ulw==}
     engines: {node: '>=22'}
     peerDependencies:
-      '@sqb/builder': ^6.11.0
-      '@sqb/connect': ^6.11.0
-      '@sqb/mysql-dialect': ^6.11.0
+      '@sqb/builder': ^6.11.1
+      '@sqb/connect': ^6.11.1
+      '@sqb/mysql-dialect': ^6.11.1
       mysql2: ^3.27.0
 
-  '@sqb/oracle-dialect@6.11.0':
-    resolution: {integrity: sha512-rbBpoAPBms4zUWTPcuCRjqZve5/l4U++wcYKDpsCLlagKDzoxbr7qb1SjWhKAQQR4wi2BVcflJxzijzOF+0Eew==}
+  '@sqb/oracle-dialect@6.11.1':
+    resolution: {integrity: sha512-mXA7ugN5G34BL0Uum6dw1smRKwf1AYncf25SO0YPhikprXWEu6iwX+vy5y6AbodOWdW2N1N0BH4Nax51xWao4A==}
     engines: {node: '>=22'}
     peerDependencies:
-      '@sqb/builder': ^6.11.0
+      '@sqb/builder': ^6.11.1
 
-  '@sqb/oracle@6.11.0':
-    resolution: {integrity: sha512-DBPHBjHAKAmoUyXj+O5J47ORemQo1EiUAQyqm/ZZMQ+pb/wsj6kyaDAv0D3pNA6zgJ6tIAcDrNou1cU2V0AkYA==}
+  '@sqb/oracle@6.11.1':
+    resolution: {integrity: sha512-M4synFDrN1zK8wxuEJJHlbOQOZHQExtBpKB+AOiktSdjByF5VSbZHO8P+tGD3GFXS6QZy/asvT7NtzHxvSuS1Q==}
     engines: {node: '>=22'}
     peerDependencies:
-      '@sqb/builder': ^6.11.0
-      '@sqb/connect': ^6.11.0
-      '@sqb/oracle-dialect': ^6.11.0
+      '@sqb/builder': ^6.11.1
+      '@sqb/connect': ^6.11.1
+      '@sqb/oracle-dialect': ^6.11.1
       oracledb: '>=6.4.0'
 
-  '@sqb/postgres-dialect@6.11.0':
-    resolution: {integrity: sha512-r/CgkatomlOjAFzTKitiRyuFVeXf8s8f2+1g8YdP1twlqVm3PsU4WdBqB3O4ZnKVB0mrh6uo7slIomp4OS7BsQ==}
+  '@sqb/postgres-dialect@6.11.1':
+    resolution: {integrity: sha512-OBAfGP+HO6Jw4iaGJG9sp5/srM/C5a16j8LHrHFKQXqjSN4rji+56tj2pbWZ1tggfTLw3mpKne4IMQakh4xiYQ==}
     engines: {node: '>=22'}
     peerDependencies:
-      '@sqb/builder': ^6.11.0
+      '@sqb/builder': ^6.11.1
 
-  '@sqb/postgres@6.11.0':
-    resolution: {integrity: sha512-lyhYlyw5fubNjV5UOIiZEs07ytaBNXMiDQg1/QbkFDLOSjiva9YeilWF+61DlgxffwTE2cWUuWMyGnlUdZG95w==}
+  '@sqb/postgres@6.11.1':
+    resolution: {integrity: sha512-0mMyDrFdvq5A1JuuUzszCvVUOPLI/wr2IROIlidutt35X9eDKod39Uc8YMHjTDw/NI2VK4ktMEBO0LwKcnCW5A==}
     engines: {node: '>=22'}
     peerDependencies:
-      '@sqb/builder': ^6.11.0
-      '@sqb/connect': ^6.11.0
-      '@sqb/postgres-dialect': ^6.11.0
+      '@sqb/builder': ^6.11.1
+      '@sqb/connect': ^6.11.1
+      '@sqb/postgres-dialect': ^6.11.1
       postgrejs: '>=3.8.0 <4'
 
-  '@sqb/sqlite-dialect@6.11.0':
-    resolution: {integrity: sha512-86JG4m8WevlLmjnKxSA1hbxHvV4oXAfqGrOg7DT6rnanpcVda+IP33UIK5QdWM9Bh8myfS7XpqGInsWp6w1rTA==}
+  '@sqb/sqlite-dialect@6.11.1':
+    resolution: {integrity: sha512-yKtCHJH3JKjNtCzx7je2DSqrO7gVhhcCatt5i5FMmdtSmvxwVxXSDfSJZuM2UGcNIxwSoeXF9+yfBwc0S472Xg==}
     engines: {node: '>=22'}
     peerDependencies:
-      '@sqb/builder': ^6.11.0
+      '@sqb/builder': ^6.11.1
 
-  '@sqb/sqlite@6.11.0':
-    resolution: {integrity: sha512-xx17KGOTLQZtasc8HtSu6EFAKM5XDGuPzjTQD/CWaPAc8AohSzF3xZlCz1mrHHYv6SFp5bJ2ec/ZEwFBg9oR1A==}
+  '@sqb/sqlite@6.11.1':
+    resolution: {integrity: sha512-ql2e5dkHGIz7cHDsAIulAgr1PkqGNJWj5pCP3kGqlldcBOSL3tfRZZPKEAOoKvgmUzNg86rzZ7DMq97sPAh8Rw==}
     engines: {node: '>=22.5.0'}
     peerDependencies:
-      '@sqb/builder': ^6.11.0
-      '@sqb/connect': ^6.11.0
-      '@sqb/sqlite-dialect': ^6.11.0
+      '@sqb/builder': ^6.11.1
+      '@sqb/connect': ^6.11.1
+      '@sqb/sqlite-dialect': ^6.11.1
 
   '@swc-node/core@1.15.0':
     resolution: {integrity: sha512-WAerrrl087WgenB92XG4Th2t0NQFfMNLYSe0sW2cEMMqM/LQmP4rozsDJl0vuzTrbewjpKQryxFXI+aYig/dBg==}
@@ -4373,7 +4373,7 @@ snapshots:
 
   '@sinclair/typebox@0.34.52': {}
 
-  '@sqb/builder@6.11.0(supports-color@8.1.1)':
+  '@sqb/builder@6.11.1(supports-color@8.1.1)':
     dependencies:
       debug: 4.4.3(supports-color@8.1.1)
       fast-tokenizer: 1.10.4
@@ -4385,10 +4385,10 @@ snapshots:
     transitivePeerDependencies:
       - supports-color
 
-  '@sqb/connect@6.11.0(@sqb/builder@6.11.0(supports-color@8.1.1))(reflect-metadata@0.2.2)(supports-color@8.1.1)':
+  '@sqb/connect@6.11.1(@sqb/builder@6.11.1(supports-color@8.1.1))(reflect-metadata@0.2.2)(supports-color@8.1.1)':
     dependencies:
       '@jsopen/objects': 2.3.4
-      '@sqb/builder': 6.11.0(supports-color@8.1.1)
+      '@sqb/builder': 6.11.1(supports-color@8.1.1)
       debug: 4.4.3(supports-color@8.1.1)
       doublylinked: 2.5.6
       fast-tokenizer: 1.10.4
@@ -4406,85 +4406,85 @@ snapshots:
     transitivePeerDependencies:
       - supports-color
 
-  '@sqb/mariadb-dialect@6.11.0(@sqb/builder@6.11.0(supports-color@8.1.1))':
+  '@sqb/mariadb-dialect@6.11.1(@sqb/builder@6.11.1(supports-color@8.1.1))':
     dependencies:
-      '@sqb/builder': 6.11.0(supports-color@8.1.1)
+      '@sqb/builder': 6.11.1(supports-color@8.1.1)
       tslib: 2.9.1
 
-  '@sqb/mariadb@6.11.0(@sqb/builder@6.11.0(supports-color@8.1.1))(@sqb/connect@6.11.0(@sqb/builder@6.11.0(supports-color@8.1.1))(reflect-metadata@0.2.2)(supports-color@8.1.1))(@sqb/mariadb-dialect@6.11.0(@sqb/builder@6.11.0(supports-color@8.1.1)))(mariadb@3.5.6)':
+  '@sqb/mariadb@6.11.1(@sqb/builder@6.11.1(supports-color@8.1.1))(@sqb/connect@6.11.1(@sqb/builder@6.11.1(supports-color@8.1.1))(reflect-metadata@0.2.2)(supports-color@8.1.1))(@sqb/mariadb-dialect@6.11.1(@sqb/builder@6.11.1(supports-color@8.1.1)))(mariadb@3.5.6)':
     dependencies:
-      '@sqb/builder': 6.11.0(supports-color@8.1.1)
-      '@sqb/connect': 6.11.0(@sqb/builder@6.11.0(supports-color@8.1.1))(reflect-metadata@0.2.2)(supports-color@8.1.1)
-      '@sqb/mariadb-dialect': 6.11.0(@sqb/builder@6.11.0(supports-color@8.1.1))
+      '@sqb/builder': 6.11.1(supports-color@8.1.1)
+      '@sqb/connect': 6.11.1(@sqb/builder@6.11.1(supports-color@8.1.1))(reflect-metadata@0.2.2)(supports-color@8.1.1)
+      '@sqb/mariadb-dialect': 6.11.1(@sqb/builder@6.11.1(supports-color@8.1.1))
       mariadb: 3.5.6
       tslib: 2.9.1
 
-  '@sqb/mssql-dialect@6.11.0(@sqb/builder@6.11.0(supports-color@8.1.1))':
+  '@sqb/mssql-dialect@6.11.1(@sqb/builder@6.11.1(supports-color@8.1.1))':
     dependencies:
-      '@sqb/builder': 6.11.0(supports-color@8.1.1)
+      '@sqb/builder': 6.11.1(supports-color@8.1.1)
       tslib: 2.9.1
 
-  '@sqb/mssql@6.11.0(@sqb/builder@6.11.0(supports-color@8.1.1))(@sqb/connect@6.11.0(@sqb/builder@6.11.0(supports-color@8.1.1))(reflect-metadata@0.2.2)(supports-color@8.1.1))(@sqb/mssql-dialect@6.11.0(@sqb/builder@6.11.0(supports-color@8.1.1)))(mssql@12.8.9(supports-color@8.1.1))':
+  '@sqb/mssql@6.11.1(@sqb/builder@6.11.1(supports-color@8.1.1))(@sqb/connect@6.11.1(@sqb/builder@6.11.1(supports-color@8.1.1))(reflect-metadata@0.2.2)(supports-color@8.1.1))(@sqb/mssql-dialect@6.11.1(@sqb/builder@6.11.1(supports-color@8.1.1)))(mssql@12.8.9(supports-color@8.1.1))':
     dependencies:
-      '@sqb/builder': 6.11.0(supports-color@8.1.1)
-      '@sqb/connect': 6.11.0(@sqb/builder@6.11.0(supports-color@8.1.1))(reflect-metadata@0.2.2)(supports-color@8.1.1)
-      '@sqb/mssql-dialect': 6.11.0(@sqb/builder@6.11.0(supports-color@8.1.1))
+      '@sqb/builder': 6.11.1(supports-color@8.1.1)
+      '@sqb/connect': 6.11.1(@sqb/builder@6.11.1(supports-color@8.1.1))(reflect-metadata@0.2.2)(supports-color@8.1.1)
+      '@sqb/mssql-dialect': 6.11.1(@sqb/builder@6.11.1(supports-color@8.1.1))
       fast-tokenizer: 1.10.4
       mssql: 12.8.9(supports-color@8.1.1)
       tslib: 2.9.1
 
-  '@sqb/mysql-dialect@6.11.0(@sqb/builder@6.11.0(supports-color@8.1.1))':
+  '@sqb/mysql-dialect@6.11.1(@sqb/builder@6.11.1(supports-color@8.1.1))':
     dependencies:
-      '@sqb/builder': 6.11.0(supports-color@8.1.1)
+      '@sqb/builder': 6.11.1(supports-color@8.1.1)
       tslib: 2.9.1
 
-  '@sqb/mysql@6.11.0(@sqb/builder@6.11.0(supports-color@8.1.1))(@sqb/connect@6.11.0(@sqb/builder@6.11.0(supports-color@8.1.1))(reflect-metadata@0.2.2)(supports-color@8.1.1))(@sqb/mysql-dialect@6.11.0(@sqb/builder@6.11.0(supports-color@8.1.1)))(mysql2@3.27.0(@types/node@26.6.12))':
+  '@sqb/mysql@6.11.1(@sqb/builder@6.11.1(supports-color@8.1.1))(@sqb/connect@6.11.1(@sqb/builder@6.11.1(supports-color@8.1.1))(reflect-metadata@0.2.2)(supports-color@8.1.1))(@sqb/mysql-dialect@6.11.1(@sqb/builder@6.11.1(supports-color@8.1.1)))(mysql2@3.27.0(@types/node@26.6.12))':
     dependencies:
-      '@sqb/builder': 6.11.0(supports-color@8.1.1)
-      '@sqb/connect': 6.11.0(@sqb/builder@6.11.0(supports-color@8.1.1))(reflect-metadata@0.2.2)(supports-color@8.1.1)
-      '@sqb/mysql-dialect': 6.11.0(@sqb/builder@6.11.0(supports-color@8.1.1))
+      '@sqb/builder': 6.11.1(supports-color@8.1.1)
+      '@sqb/connect': 6.11.1(@sqb/builder@6.11.1(supports-color@8.1.1))(reflect-metadata@0.2.2)(supports-color@8.1.1)
+      '@sqb/mysql-dialect': 6.11.1(@sqb/builder@6.11.1(supports-color@8.1.1))
       mysql2: 3.27.0(@types/node@26.6.12)
       tslib: 2.9.1
 
-  '@sqb/oracle-dialect@6.11.0(@sqb/builder@6.11.0(supports-color@8.1.1))':
+  '@sqb/oracle-dialect@6.11.1(@sqb/builder@6.11.1(supports-color@8.1.1))':
     dependencies:
-      '@sqb/builder': 6.11.0(supports-color@8.1.1)
+      '@sqb/builder': 6.11.1(supports-color@8.1.1)
       tslib: 2.9.1
       valgen: 7.0.18
 
-  '@sqb/oracle@6.11.0(@sqb/builder@6.11.0(supports-color@8.1.1))(@sqb/connect@6.11.0(@sqb/builder@6.11.0(supports-color@8.1.1))(reflect-metadata@0.2.2)(supports-color@8.1.1))(@sqb/oracle-dialect@6.11.0(@sqb/builder@6.11.0(supports-color@8.1.1)))(oracledb@26.1.0)':
+  '@sqb/oracle@6.11.1(@sqb/builder@6.11.1(supports-color@8.1.1))(@sqb/connect@6.11.1(@sqb/builder@6.11.1(supports-color@8.1.1))(reflect-metadata@0.2.2)(supports-color@8.1.1))(@sqb/oracle-dialect@6.11.1(@sqb/builder@6.11.1(supports-color@8.1.1)))(oracledb@26.1.0)':
     dependencies:
-      '@sqb/builder': 6.11.0(supports-color@8.1.1)
-      '@sqb/connect': 6.11.0(@sqb/builder@6.11.0(supports-color@8.1.1))(reflect-metadata@0.2.2)(supports-color@8.1.1)
-      '@sqb/oracle-dialect': 6.11.0(@sqb/builder@6.11.0(supports-color@8.1.1))
+      '@sqb/builder': 6.11.1(supports-color@8.1.1)
+      '@sqb/connect': 6.11.1(@sqb/builder@6.11.1(supports-color@8.1.1))(reflect-metadata@0.2.2)(supports-color@8.1.1)
+      '@sqb/oracle-dialect': 6.11.1(@sqb/builder@6.11.1(supports-color@8.1.1))
       oracledb: 26.1.0
       tslib: 2.9.1
 
-  '@sqb/postgres-dialect@6.11.0(@sqb/builder@6.11.0(supports-color@8.1.1))':
+  '@sqb/postgres-dialect@6.11.1(@sqb/builder@6.11.1(supports-color@8.1.1))':
     dependencies:
-      '@sqb/builder': 6.11.0(supports-color@8.1.1)
+      '@sqb/builder': 6.11.1(supports-color@8.1.1)
       tslib: 2.9.1
 
-  '@sqb/postgres@6.11.0(@sqb/builder@6.11.0(supports-color@8.1.1))(@sqb/connect@6.11.0(@sqb/builder@6.11.0(supports-color@8.1.1))(reflect-metadata@0.2.2)(supports-color@8.1.1))(@sqb/postgres-dialect@6.11.0(@sqb/builder@6.11.0(supports-color@8.1.1)))(postgrejs@3.18.1)':
+  '@sqb/postgres@6.11.1(@sqb/builder@6.11.1(supports-color@8.1.1))(@sqb/connect@6.11.1(@sqb/builder@6.11.1(supports-color@8.1.1))(reflect-metadata@0.2.2)(supports-color@8.1.1))(@sqb/postgres-dialect@6.11.1(@sqb/builder@6.11.1(supports-color@8.1.1)))(postgrejs@3.18.1)':
     dependencies:
-      '@sqb/builder': 6.11.0(supports-color@8.1.1)
-      '@sqb/connect': 6.11.0(@sqb/builder@6.11.0(supports-color@8.1.1))(reflect-metadata@0.2.2)(supports-color@8.1.1)
-      '@sqb/postgres-dialect': 6.11.0(@sqb/builder@6.11.0(supports-color@8.1.1))
+      '@sqb/builder': 6.11.1(supports-color@8.1.1)
+      '@sqb/connect': 6.11.1(@sqb/builder@6.11.1(supports-color@8.1.1))(reflect-metadata@0.2.2)(supports-color@8.1.1)
+      '@sqb/postgres-dialect': 6.11.1(@sqb/builder@6.11.1(supports-color@8.1.1))
       fast-tokenizer: 1.10.4
       postgrejs: 3.18.1
       putil-promisify: 1.10.1
       tslib: 2.9.1
 
-  '@sqb/sqlite-dialect@6.11.0(@sqb/builder@6.11.0(supports-color@8.1.1))':
+  '@sqb/sqlite-dialect@6.11.1(@sqb/builder@6.11.1(supports-color@8.1.1))':
     dependencies:
-      '@sqb/builder': 6.11.0(supports-color@8.1.1)
+      '@sqb/builder': 6.11.1(supports-color@8.1.1)
       tslib: 2.9.1
 
-  '@sqb/sqlite@6.11.0(@sqb/builder@6.11.0(supports-color@8.1.1))(@sqb/connect@6.11.0(@sqb/builder@6.11.0(supports-color@8.1.1))(reflect-metadata@0.2.2)(supports-color@8.1.1))(@sqb/sqlite-dialect@6.11.0(@sqb/builder@6.11.0(supports-color@8.1.1)))':
+  '@sqb/sqlite@6.11.1(@sqb/builder@6.11.1(supports-color@8.1.1))(@sqb/connect@6.11.1(@sqb/builder@6.11.1(supports-color@8.1.1))(reflect-metadata@0.2.2)(supports-color@8.1.1))(@sqb/sqlite-dialect@6.11.1(@sqb/builder@6.11.1(supports-color@8.1.1)))':
     dependencies:
-      '@sqb/builder': 6.11.0(supports-color@8.1.1)
-      '@sqb/connect': 6.11.0(@sqb/builder@6.11.0(supports-color@8.1.1))(reflect-metadata@0.2.2)(supports-color@8.1.1)
-      '@sqb/sqlite-dialect': 6.11.0(@sqb/builder@6.11.0(supports-color@8.1.1))
+      '@sqb/builder': 6.11.1(supports-color@8.1.1)
+      '@sqb/connect': 6.11.1(@sqb/builder@6.11.1(supports-color@8.1.1))(reflect-metadata@0.2.2)(supports-color@8.1.1)
+      '@sqb/sqlite-dialect': 6.11.1(@sqb/builder@6.11.1(supports-color@8.1.1))
       tslib: 2.9.1
 
   '@swc-node/core@1.15.0(@swc/core@1.16.31(@swc/helpers@0.5.24))(@swc/types@0.1.28)':

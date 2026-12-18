@@ -1,7 +1,19 @@
 # Changelog
 
 
-<!-- rman:documented-up-to 7be5a943d233ce54c35b2cf74dc5742f42822fdf -->
+<!-- rman:documented-up-to a4283c3a774f83ae690eedeafc3a4c67a6b0d894 -->
+
+## @syncbridge/sqb@2.4.2 (2026-12-18)
+
+### 🐛 Bug Fixes
+
+- **sqb:** refuse queries once stopped, and require @sqb 6.11.1, whose pool is not opened again after it closed (feeff55)
+
+### 🧪 Tests
+
+- **sqb:** a query after stop does not open the pool again (lightning-pool 4.15.3) (744b93d)
+
+---
 
 ## @syncbridge/sqb@2.4.1 (2026-12-17)
 

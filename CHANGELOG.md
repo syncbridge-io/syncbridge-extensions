@@ -1,6 +1,18 @@
 # Changelog
 
-<!-- rman:documented-up-to 9e7ca57a548e3bc9f00d9791a9bdd4b9beb087c2 -->
+<!-- rman:documented-up-to a4283c3a774f83ae690eedeafc3a4c67a6b0d894 -->
+
+## v2026.12.18-1428 (2026-12-18)
+
+### 🐛 Bug Fixes
+
+- **sqb:** refuse queries once stopped, and require @sqb 6.11.1, whose pool is not opened again after it closed (feeff55)
+
+### 🧪 Tests
+
+- **sqb:** a query after stop does not open the pool again (lightning-pool 4.15.3) (744b93d)
+
+---
 
 ## v2026.12.17-2245 (2026-12-17)
 

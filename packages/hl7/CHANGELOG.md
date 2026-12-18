@@ -1,7 +1,15 @@
 # Changelog
 
 
-<!-- rman:documented-up-to 9e7ca57a548e3bc9f00d9791a9bdd4b9beb087c2 -->
+<!-- rman:documented-up-to a4283c3a774f83ae690eedeafc3a4c67a6b0d894 -->
+
+## @syncbridge/hl7@2.4.3 (2026-12-18)
+
+### 🐛 Bug Fixes
+
+- **hl7:** a client stays starting until its first connect attempt ends, not unhealthy (bb96824)
+
+---
 
 ## @syncbridge/hl7@2.4.2 (2026-12-17)
 

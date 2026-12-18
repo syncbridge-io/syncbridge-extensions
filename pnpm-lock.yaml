@@ -2701,12 +2701,8 @@ packages:
     resolution: {integrity: sha512-+bT2uH4E5LGE7h/n3evcS/sQlJXCpIp6ym8OWJ5eV6+67Dsql/LaaT7qJBAt2rzfoa/5QBGBhxDix1dMt2kQKQ==}
     engines: {node: '>= 0.8.0'}
 
-  lightning-pool@4.15.1:
-    resolution: {integrity: sha512-QblHuNdoI9HygnUeftiAlmgpfP8E5akYErvpKfmO9DHi8ZhzeLYKGPv8biOQ1qk18PZaawdHz9Hsym2TFVhXBA==}
-    engines: {node: '>=22'}
-
-  lightning-pool@4.15.2:
-    resolution: {integrity: sha512-hUoF8Gu+8riSxXTCmwszAHd6wmk0jTAbaRv5Ca9epQve2tlCaLxxDJVFsOGwIWiJElEJ3iUIX4zRBLwsu0feRg==}
+  lightning-pool@4.15.3:
+    resolution: {integrity: sha512-nb1IiP1JP2bZc2HcsG3PZ4QN7Bm4xTlYAkySp3h+TmrknA9F8STs8ahqJhayKNJOFgVNmpShINPMtfb2C1qQ2w==}
     engines: {node: '>=22'}
 
   locate-path@6.0.0:
@@ -4396,7 +4392,7 @@ snapshots:
       debug: 4.4.3(supports-color@8.1.1)
       doublylinked: 2.5.6
       fast-tokenizer: 1.10.4
-      lightning-pool: 4.15.2
+      lightning-pool: 4.15.3
       lodash: 4.18.1
       node-events-async: 2.0.1
       power-tasks: 1.14.2
@@ -5633,13 +5629,7 @@ snapshots:
       prelude-ls: 1.2.1
       type-check: 0.4.0
 
-  lightning-pool@4.15.1:
-    dependencies:
-      doublylinked: 2.5.6
-      putil-promisify: 1.10.1
-      tslib: 2.9.1
-
-  lightning-pool@4.15.2:
+  lightning-pool@4.15.3:
     dependencies:
       doublylinked: 2.5.6
       putil-promisify: 1.10.1
@@ -6249,7 +6239,7 @@ snapshots:
       '@jsopen/objects': 2.3.4
       doublylinked: 2.5.6
       flexy-buffer: 1.1.2
-      lightning-pool: 4.15.1
+      lightning-pool: 4.15.3
       power-tasks: 1.14.2
       putil-promisify: 1.10.1
       putil-varhelpers: 1.7.0

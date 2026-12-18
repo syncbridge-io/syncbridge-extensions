@@ -86,3 +86,27 @@ describe('SqbClientComponent', () => {
     );
   });
 });
+
+describe('SqbClientComponent stopped', () => {
+  it('should refuse a query made after it stopped, not open its pool again', async () => {
+    const component = new SqbClientComponent({
+      app: {} as any,
+      parent: {} as any,
+      name: 'database',
+      path: 'database',
+      values: { dialect: 'sqlite', database: ':memory:', pool: {} },
+    } as any);
+    await component.init();
+    await component.start();
+    await component.getClient().execute('select 1');
+    await component.stop();
+    const closed = component.getClient().pool.state;
+    /* A message handled at that moment still queries: lightning-pool < 4.15.3
+     * opened the pool again, a connection and its timer that nothing closed */
+    await expect(component.getClient().execute('select 1')).rejects.toThrow(
+      'Pool is closed',
+    );
+    expect(component.getClient().pool.state).toBe(closed);
+    expect(component.getClient().pool.size).toBe(0);
+  });
+});

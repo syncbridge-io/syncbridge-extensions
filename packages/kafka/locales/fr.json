@@ -8,6 +8,96 @@
         "label": "Connexion",
         "description": "Paramètres de connexion"
       },
+      "connection.brokers": {
+        "label": "Brokers",
+        "description": "Le client doit être configuré avec au moins un broker. Les brokers de la liste servent uniquement à démarrer le client et à charger les premières métadonnées."
+      },
+      "connection.clientId": {
+        "label": "ID client",
+        "description": "Identifiant logique d'une application. Les brokers peuvent l'utiliser pour appliquer des quotas ou suivre les requêtes d'une application donnée."
+      },
+      "connection.timeout": {
+        "label": "Délai d'expiration",
+        "description": "Délai d'expiration en secondes des requêtes Kafka qui prennent en charge ce paramètre."
+      },
+      "connection.retries": {
+        "label": "Nouvelles tentatives",
+        "description": "Nombre de fois qu'une opération est retentée avant d'échouer. `-1` signifie sans limite."
+      },
+      "connection.retryDelay": {
+        "label": "Délai entre les tentatives",
+        "description": "Temps d'attente en secondes entre les tentatives."
+      },
+      "connection.metadataMaxAge": {
+        "label": "Âge maximal des métadonnées",
+        "description": "Durée de vie maximale en secondes des métadonnées du cluster."
+      },
+      "connection.connectTimeout": {
+        "label": "Délai de connexion",
+        "description": "Délai de connexion du client en secondes."
+      },
+      "connection.requestTimeout": {
+        "label": "Délai de requête",
+        "description": "Délai local en secondes pendant l'attente de la réponse à une requête envoyée."
+      },
+      "connection.maxInflights": {
+        "label": "Requêtes simultanées maximales",
+        "description": "Nombre de requêtes envoyées en parallèle à Kafka sans attendre les réponses, lorsque le protocole le permet."
+      },
+      "connection.sasl_enabled": {
+        "label": "SASL activé"
+      },
+      "connection.sasl": {
+        "label": "SASL",
+        "description": "Options d'authentification SASL"
+      },
+      "connection.sasl.mechanism": {
+        "label": "Mécanisme",
+        "description": "Mécanisme SASL"
+      },
+      "connection.sasl.username": {
+        "label": "Nom d'utilisateur",
+        "description": "Nom d'utilisateur. Pour les mécanismes PLAIN, SCRAM-SHA-256 et SCRAM-SHA-512."
+      },
+      "connection.sasl.password": {
+        "label": "Mot de passe",
+        "description": "Mot de passe. Pour les mécanismes PLAIN, SCRAM-SHA-256 et SCRAM-SHA-512."
+      },
+      "connection.sasl.token": {
+        "label": "Jeton",
+        "description": "Jeton (par exemple un jeton de session AWS)."
+      },
+      "connection.tls_enabled": {
+        "label": "TLS activé"
+      },
+      "connection.tls": {
+        "label": "TLS",
+        "description": "Options TLS"
+      },
+      "connection.tls.servername": {
+        "label": "SNI",
+        "description": "SNI (Server Name Indication)"
+      },
+      "connection.tls.key": {
+        "label": "Clé",
+        "description": "Clés privées au format PEM"
+      },
+      "connection.tls.cert": {
+        "label": "Certificat",
+        "description": "Chaînes de certificats au format PEM"
+      },
+      "connection.tls.ca": {
+        "label": "Certificats CA",
+        "description": "Remplace, si besoin, les certificats CA de confiance. Par défaut, les CA reconnus sélectionnés par Mozilla sont approuvés ; ils sont entièrement remplacés lorsque des CA sont indiqués ici."
+      },
+      "connection.tls.passphrase": {
+        "label": "Phrase secrète",
+        "description": "Phrase secrète pour déchiffrer la clé privée"
+      },
+      "connection.tls.rejectUnauthorized": {
+        "label": "Rejeter les connexions non autorisées",
+        "description": "Si la valeur est true, rejette toute connexion non autorisée par la liste des CA fournis"
+      },
       "topics": {
         "label": "Topics",
         "description": "Topics auxquels s'abonner"
@@ -109,6 +199,96 @@
       "connection": {
         "label": "Connexion",
         "description": "Paramètres de connexion"
+      },
+      "connection.brokers": {
+        "label": "Brokers",
+        "description": "Le client doit être configuré avec au moins un broker. Les brokers de la liste servent uniquement à démarrer le client et à charger les premières métadonnées."
+      },
+      "connection.clientId": {
+        "label": "ID client",
+        "description": "Identifiant logique d'une application. Les brokers peuvent l'utiliser pour appliquer des quotas ou suivre les requêtes d'une application donnée."
+      },
+      "connection.timeout": {
+        "label": "Délai d'expiration",
+        "description": "Délai d'expiration en secondes des requêtes Kafka qui prennent en charge ce paramètre."
+      },
+      "connection.retries": {
+        "label": "Nouvelles tentatives",
+        "description": "Nombre de fois qu'une opération est retentée avant d'échouer. `-1` signifie sans limite."
+      },
+      "connection.retryDelay": {
+        "label": "Délai entre les tentatives",
+        "description": "Temps d'attente en secondes entre les tentatives."
+      },
+      "connection.metadataMaxAge": {
+        "label": "Âge maximal des métadonnées",
+        "description": "Durée de vie maximale en secondes des métadonnées du cluster."
+      },
+      "connection.connectTimeout": {
+        "label": "Délai de connexion",
+        "description": "Délai de connexion du client en secondes."
+      },
+      "connection.requestTimeout": {
+        "label": "Délai de requête",
+        "description": "Délai local en secondes pendant l'attente de la réponse à une requête envoyée."
+      },
+      "connection.maxInflights": {
+        "label": "Requêtes simultanées maximales",
+        "description": "Nombre de requêtes envoyées en parallèle à Kafka sans attendre les réponses, lorsque le protocole le permet."
+      },
+      "connection.sasl_enabled": {
+        "label": "SASL activé"
+      },
+      "connection.sasl": {
+        "label": "SASL",
+        "description": "Options d'authentification SASL"
+      },
+      "connection.sasl.mechanism": {
+        "label": "Mécanisme",
+        "description": "Mécanisme SASL"
+      },
+      "connection.sasl.username": {
+        "label": "Nom d'utilisateur",
+        "description": "Nom d'utilisateur. Pour les mécanismes PLAIN, SCRAM-SHA-256 et SCRAM-SHA-512."
+      },
+      "connection.sasl.password": {
+        "label": "Mot de passe",
+        "description": "Mot de passe. Pour les mécanismes PLAIN, SCRAM-SHA-256 et SCRAM-SHA-512."
+      },
+      "connection.sasl.token": {
+        "label": "Jeton",
+        "description": "Jeton (par exemple un jeton de session AWS)."
+      },
+      "connection.tls_enabled": {
+        "label": "TLS activé"
+      },
+      "connection.tls": {
+        "label": "TLS",
+        "description": "Options TLS"
+      },
+      "connection.tls.servername": {
+        "label": "SNI",
+        "description": "SNI (Server Name Indication)"
+      },
+      "connection.tls.key": {
+        "label": "Clé",
+        "description": "Clés privées au format PEM"
+      },
+      "connection.tls.cert": {
+        "label": "Certificat",
+        "description": "Chaînes de certificats au format PEM"
+      },
+      "connection.tls.ca": {
+        "label": "Certificats CA",
+        "description": "Remplace, si besoin, les certificats CA de confiance. Par défaut, les CA reconnus sélectionnés par Mozilla sont approuvés ; ils sont entièrement remplacés lorsque des CA sont indiqués ici."
+      },
+      "connection.tls.passphrase": {
+        "label": "Phrase secrète",
+        "description": "Phrase secrète pour déchiffrer la clé privée"
+      },
+      "connection.tls.rejectUnauthorized": {
+        "label": "Rejeter les connexions non autorisées",
+        "description": "Si la valeur est true, rejette toute connexion non autorisée par la liste des CA fournis"
       },
       "producerId": {
         "label": "ID de producteur",

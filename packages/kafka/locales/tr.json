@@ -8,6 +8,96 @@
         "label": "Bağlantı",
         "description": "Bağlantı ayarları"
       },
+      "connection.brokers": {
+        "label": "Broker'lar",
+        "description": "İstemcide en az bir broker tanımlı olmalıdır. Listedeki broker'lar yalnızca istemciyi başlatmak ve ilk metadata'yı yüklemek için kullanılır."
+      },
+      "connection.clientId": {
+        "label": "İstemci kimliği",
+        "description": "Uygulamanın mantıksal kimliği. Broker'lar bunu kota uygulamak veya istekleri belirli bir uygulamaya kadar izlemek için kullanabilir."
+      },
+      "connection.timeout": {
+        "label": "Zaman aşımı",
+        "description": "Bu parametreyi destekleyen Kafka istekleri için saniye cinsinden zaman aşımı."
+      },
+      "connection.retries": {
+        "label": "Yeniden deneme sayısı",
+        "description": "Bir işlem başarısız sayılmadan önce kaç kez yeniden deneneceği. `-1` sınırsız demektir."
+      },
+      "connection.retryDelay": {
+        "label": "Yeniden deneme beklemesi",
+        "description": "Yeniden denemeler arasında beklenecek süre (saniye)."
+      },
+      "connection.metadataMaxAge": {
+        "label": "Metadata ömrü",
+        "description": "Küme metadata'sının en uzun kullanım süresi (saniye)."
+      },
+      "connection.connectTimeout": {
+        "label": "Bağlantı zaman aşımı",
+        "description": "İstemcinin bağlantı zaman aşımı (saniye)."
+      },
+      "connection.requestTimeout": {
+        "label": "İstek zaman aşımı",
+        "description": "Gönderilmiş bir isteğin yanıtı beklenirken uygulanan yerel zaman aşımı (saniye)."
+      },
+      "connection.maxInflights": {
+        "label": "En fazla eşzamanlı istek",
+        "description": "Protokol izin verdiğinde, yanıt beklemeden Kafka'ya paralel gönderilecek istek sayısı."
+      },
+      "connection.sasl_enabled": {
+        "label": "SASL etkin"
+      },
+      "connection.sasl": {
+        "label": "SASL",
+        "description": "SASL kimlik doğrulama seçenekleri"
+      },
+      "connection.sasl.mechanism": {
+        "label": "Mekanizma",
+        "description": "SASL mekanizması"
+      },
+      "connection.sasl.username": {
+        "label": "Kullanıcı adı",
+        "description": "Kullanıcı adı. PLAIN, SCRAM-SHA-256 ve SCRAM-SHA-512 mekanizmalarında kullanılır."
+      },
+      "connection.sasl.password": {
+        "label": "Parola",
+        "description": "Parola. PLAIN, SCRAM-SHA-256 ve SCRAM-SHA-512 mekanizmalarında kullanılır."
+      },
+      "connection.sasl.token": {
+        "label": "Token",
+        "description": "Token (AWS oturum token'ı gibi)."
+      },
+      "connection.tls_enabled": {
+        "label": "TLS etkin"
+      },
+      "connection.tls": {
+        "label": "TLS",
+        "description": "TLS seçenekleri"
+      },
+      "connection.tls.servername": {
+        "label": "SNI",
+        "description": "SNI (Server Name Indication)"
+      },
+      "connection.tls.key": {
+        "label": "Anahtar",
+        "description": "PEM biçiminde özel anahtarlar"
+      },
+      "connection.tls.cert": {
+        "label": "Sertifika",
+        "description": "PEM biçiminde sertifika zincirleri"
+      },
+      "connection.tls.ca": {
+        "label": "CA sertifikaları",
+        "description": "Güvenilen CA sertifikalarını isteğe bağlı olarak değiştirir. Varsayılan olarak Mozilla'nın derlediği bilinen CA'lara güvenilir. Bu seçenekle CA'lar açıkça belirtildiğinde Mozilla'nın CA'ları tamamen bunlarla değiştirilir."
+      },
+      "connection.tls.passphrase": {
+        "label": "Parola",
+        "description": "Özel anahtarın şifresini çözmek için kullanılan parola"
+      },
+      "connection.tls.rejectUnauthorized": {
+        "label": "Yetkisiz bağlantıları reddet",
+        "description": "true ise verilen CA listesiyle yetkilendirilmemiş tüm bağlantılar reddedilir."
+      },
       "topics": {
         "label": "Topic'ler",
         "description": "Abone olunacak topic'ler"
@@ -109,6 +199,96 @@
       "connection": {
         "label": "Bağlantı",
         "description": "Bağlantı ayarları"
+      },
+      "connection.brokers": {
+        "label": "Broker'lar",
+        "description": "İstemcide en az bir broker tanımlı olmalıdır. Listedeki broker'lar yalnızca istemciyi başlatmak ve ilk metadata'yı yüklemek için kullanılır."
+      },
+      "connection.clientId": {
+        "label": "İstemci kimliği",
+        "description": "Uygulamanın mantıksal kimliği. Broker'lar bunu kota uygulamak veya istekleri belirli bir uygulamaya kadar izlemek için kullanabilir."
+      },
+      "connection.timeout": {
+        "label": "Zaman aşımı",
+        "description": "Bu parametreyi destekleyen Kafka istekleri için saniye cinsinden zaman aşımı."
+      },
+      "connection.retries": {
+        "label": "Yeniden deneme sayısı",
+        "description": "Bir işlem başarısız sayılmadan önce kaç kez yeniden deneneceği. `-1` sınırsız demektir."
+      },
+      "connection.retryDelay": {
+        "label": "Yeniden deneme beklemesi",
+        "description": "Yeniden denemeler arasında beklenecek süre (saniye)."
+      },
+      "connection.metadataMaxAge": {
+        "label": "Metadata ömrü",
+        "description": "Küme metadata'sının en uzun kullanım süresi (saniye)."
+      },
+      "connection.connectTimeout": {
+        "label": "Bağlantı zaman aşımı",
+        "description": "İstemcinin bağlantı zaman aşımı (saniye)."
+      },
+      "connection.requestTimeout": {
+        "label": "İstek zaman aşımı",
+        "description": "Gönderilmiş bir isteğin yanıtı beklenirken uygulanan yerel zaman aşımı (saniye)."
+      },
+      "connection.maxInflights": {
+        "label": "En fazla eşzamanlı istek",
+        "description": "Protokol izin verdiğinde, yanıt beklemeden Kafka'ya paralel gönderilecek istek sayısı."
+      },
+      "connection.sasl_enabled": {
+        "label": "SASL etkin"
+      },
+      "connection.sasl": {
+        "label": "SASL",
+        "description": "SASL kimlik doğrulama seçenekleri"
+      },
+      "connection.sasl.mechanism": {
+        "label": "Mekanizma",
+        "description": "SASL mekanizması"
+      },
+      "connection.sasl.username": {
+        "label": "Kullanıcı adı",
+        "description": "Kullanıcı adı. PLAIN, SCRAM-SHA-256 ve SCRAM-SHA-512 mekanizmalarında kullanılır."
+      },
+      "connection.sasl.password": {
+        "label": "Parola",
+        "description": "Parola. PLAIN, SCRAM-SHA-256 ve SCRAM-SHA-512 mekanizmalarında kullanılır."
+      },
+      "connection.sasl.token": {
+        "label": "Token",
+        "description": "Token (AWS oturum token'ı gibi)."
+      },
+      "connection.tls_enabled": {
+        "label": "TLS etkin"
+      },
+      "connection.tls": {
+        "label": "TLS",
+        "description": "TLS seçenekleri"
+      },
+      "connection.tls.servername": {
+        "label": "SNI",
+        "description": "SNI (Server Name Indication)"
+      },
+      "connection.tls.key": {
+        "label": "Anahtar",
+        "description": "PEM biçiminde özel anahtarlar"
+      },
+      "connection.tls.cert": {
+        "label": "Sertifika",
+        "description": "PEM biçiminde sertifika zincirleri"
+      },
+      "connection.tls.ca": {
+        "label": "CA sertifikaları",
+        "description": "Güvenilen CA sertifikalarını isteğe bağlı olarak değiştirir. Varsayılan olarak Mozilla'nın derlediği bilinen CA'lara güvenilir. Bu seçenekle CA'lar açıkça belirtildiğinde Mozilla'nın CA'ları tamamen bunlarla değiştirilir."
+      },
+      "connection.tls.passphrase": {
+        "label": "Parola",
+        "description": "Özel anahtarın şifresini çözmek için kullanılan parola"
+      },
+      "connection.tls.rejectUnauthorized": {
+        "label": "Yetkisiz bağlantıları reddet",
+        "description": "true ise verilen CA listesiyle yetkilendirilmemiş tüm bağlantılar reddedilir."
       },
       "producerId": {
         "label": "Üretici kimliği",

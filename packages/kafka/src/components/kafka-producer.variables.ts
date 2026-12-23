@@ -1,5 +1,5 @@
 import { DefineVariable, VariableType } from '@syncbridge/common';
-import type { KafkaConnectionVariables } from './kafka-client.variables.js';
+import { KafkaConnectionVariables } from './kafka-client.variables.js';
 
 /**
  * Variables

@@ -23,7 +23,7 @@
   },
   "peerDependencies": {
     "@platformatic/kafka": ">=1.34.0 <3",
-    "@syncbridge/common": "^2.27.0"
+    "@syncbridge/common": "^2.45.0"
   },
   "exports": {
     ".": {
@@ -43,7 +43,7 @@
   },
   "devDependencies": {
     "@syncbridge/builtins": "workspace:^",
-    "@syncbridge/testing": "^2.8.0",
+    "@syncbridge/testing": "^2.10.0",
     "expect": "^30.5.2"
   }
 }

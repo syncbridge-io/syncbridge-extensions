@@ -15,6 +15,7 @@ export class SerialClientReconnectVariables {
   declare strategy: 'fibonacci' | 'exponential';
 
   @DefineVariable({
+    type: VariableType.Integer,
     label: 'Initial delay',
     description: 'Initial delay in milliseconds',
     default: 2000,
@@ -23,6 +24,7 @@ export class SerialClientReconnectVariables {
   declare initialDelay: number;
 
   @DefineVariable({
+    type: VariableType.Integer,
     label: 'Maximum delay',
     description: 'Maximum delay in milliseconds',
     default: 10000,
@@ -47,7 +49,7 @@ export class SerialClientVariables extends IoClientBaseComponent.Variables {
   declare port: string;
 
   @DefineVariable({
-    type: VariableType.Number,
+    type: VariableType.Integer,
     label: 'Baud rate',
     description:
       'The baud rate of the port to be opened. This should match one of the commonly available ' +

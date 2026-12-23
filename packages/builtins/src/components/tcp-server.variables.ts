@@ -66,6 +66,7 @@ export class TcpServerTlsVariables implements tls.TlsOptions {
   declare rejectUnauthorized?: boolean;
 
   @DefineVariable({
+    type: VariableType.Integer,
     label: 'Handshake Timeout',
     description:
       'Abort the connection if the SSL/TLS handshake does not finish in the specified number of milliseconds.',
@@ -82,6 +83,7 @@ export class TcpServerTlsVariables implements tls.TlsOptions {
   declare requestCert?: boolean;
 
   @DefineVariable({
+    type: VariableType.Integer,
     label: 'Session Timeout',
     description:
       'The number of seconds after which a TLS session created by the server will no longer be resumable',
@@ -131,6 +133,7 @@ export class TcpServerSocketOptions implements StrictOmit<
   declare keepAlive?: boolean;
 
   @DefineVariable({
+    type: VariableType.Integer,
     label: 'Keep Alive Initial Delay',
     description:
       'If set to a positive number, it sets the initial delay before the first keepalive probe is sent on an idle socket.',
@@ -178,6 +181,7 @@ export class TcpServerSocketOptions implements StrictOmit<
  */
 export class TcpServerVariables extends IoServerBaseComponent.Variables {
   @DefineVariable({
+    type: VariableType.Integer,
     label: 'Port',
     description: 'Port number to be listen',
     required: true,

@@ -5,6 +5,7 @@ import { DefineVariable, VariableType } from '@syncbridge/common';
  */
 export class SqbClientPoolVariables {
   @DefineVariable({
+    type: VariableType.Integer,
     label: 'Acquire max retries',
     description:
       'Maximum number that Pool will try to create a resource before returning the error',
@@ -14,6 +15,7 @@ export class SqbClientPoolVariables {
   declare acquireMaxRetries: number;
 
   @DefineVariable({
+    type: VariableType.Integer,
     label: 'Acquire retry wait',
     description: 'Time in millis that Pool will wait after each tries',
     default: 2000,
@@ -22,6 +24,7 @@ export class SqbClientPoolVariables {
   declare acquireRetryWait: number;
 
   @DefineVariable({
+    type: VariableType.Integer,
     label: 'Acquire timeout millis',
     description:
       'Time in millis an acquire call will wait for a resource before timing out',
@@ -31,6 +34,7 @@ export class SqbClientPoolVariables {
   declare acquireTimeoutMillis: number;
 
   @DefineVariable({
+    type: VariableType.Integer,
     label: 'Idle timeout',
     description:
       'The minimum amount of time in millis that an resource may sit idle in the Pool',
@@ -40,6 +44,7 @@ export class SqbClientPoolVariables {
   declare idleTimeoutMillis: number;
 
   @DefineVariable({
+    type: VariableType.Integer,
     label: 'Min',
     description: 'Minimum number of resources that Pool will keep',
     default: 0,
@@ -48,6 +53,7 @@ export class SqbClientPoolVariables {
   declare min: number;
 
   @DefineVariable({
+    type: VariableType.Integer,
     label: 'Min idle',
     description:
       'Minimum number of resources that Pool will keep in idle state',
@@ -57,6 +63,7 @@ export class SqbClientPoolVariables {
   declare minIdle: number;
 
   @DefineVariable({
+    type: VariableType.Integer,
     label: 'Max',
     description: 'Maximum number of resources that Pool will create',
     default: 30,
@@ -65,6 +72,7 @@ export class SqbClientPoolVariables {
   declare max: number;
 
   @DefineVariable({
+    type: VariableType.Integer,
     label: 'Max queue',
     description: 'Maximum number of request that Pool will accept',
     default: 1000,
@@ -95,6 +103,7 @@ export class SqbClientVariables {
   declare host?: string;
 
   @DefineVariable({
+    type: VariableType.Integer,
     label: 'Port',
     description: 'Database listener port number',
     minValue: 1,

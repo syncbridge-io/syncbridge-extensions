@@ -1,5 +1,5 @@
 import https from 'node:https';
-import { DefineVariable } from '@syncbridge/common';
+import { DefineVariable, VariableType } from '@syncbridge/common';
 import {
   TcpServerVariables,
   tcpServerVariablesToNodeOptions,
@@ -7,6 +7,7 @@ import {
 
 export class HttpServerProtocolVariables {
   @DefineVariable({
+    type: VariableType.Integer,
     label: 'Socket timeout',
     description:
       'The number of milliseconds of inactivity before a socket is presumed to have timed out.\n' +
@@ -18,6 +19,7 @@ export class HttpServerProtocolVariables {
   declare timeout?: number;
 
   @DefineVariable({
+    type: VariableType.Integer,
     label: 'Request timeout',
     description:
       'Sets the timeout value in milliseconds for receiving the entire request from the client.\n' +
@@ -29,6 +31,7 @@ export class HttpServerProtocolVariables {
   declare requestTimeout?: number;
 
   @DefineVariable({
+    type: VariableType.Integer,
     label: 'Headers Timeout',
     description:
       'Limit the amount of time the parser will wait to receive the complete HTTP headers.\n' +
@@ -40,6 +43,7 @@ export class HttpServerProtocolVariables {
   declare headersTimeout?: number;
 
   @DefineVariable({
+    type: VariableType.Integer,
     label: 'Keep Alive Timeout',
     description:
       'The number of milliseconds of inactivity a server needs to wait for additional incoming data, ' +
@@ -50,6 +54,7 @@ export class HttpServerProtocolVariables {
   declare keepAliveTimeout?: number;
 
   @DefineVariable({
+    type: VariableType.Integer,
     label: 'Keep Alive Timeout Buffer',
     description:
       'An additional buffer time added to the "keepAliveTimeout" to extend the internal socket timeout.',
@@ -59,6 +64,7 @@ export class HttpServerProtocolVariables {
   declare keepAliveTimeoutBuffer?: number;
 
   @DefineVariable({
+    type: VariableType.Integer,
     label: 'Max Headers Count',
     description:
       'Limits maximum incoming headers count. If set to 0, no limit will be applied.',
@@ -68,6 +74,7 @@ export class HttpServerProtocolVariables {
   declare maxHeadersCount?: number;
 
   @DefineVariable({
+    type: VariableType.Integer,
     label: 'Max Header Size',
     description:
       'Sets maximum header size for requests received by this server, i.e. the maximum length of request headers in bytes.',
@@ -77,6 +84,7 @@ export class HttpServerProtocolVariables {
   declare maxHeaderSize?: number;
 
   @DefineVariable({
+    type: VariableType.Integer,
     label: 'Connections Checking Interval',
     description:
       'Interval in milliseconds at which the server checks for requests that passed the request or headers timeout.',

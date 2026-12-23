@@ -74,6 +74,7 @@ export class KafkaConsumerVariables {
   declare fallbackMode: 'latest' | 'earliest' | 'fail';
 
   @DefineVariable({
+    type: VariableType.Integer,
     label: 'Max Fetches',
     description:
       'The maximum number of fetches to perform on each partition before automatically closing the stream. ' +
@@ -98,6 +99,7 @@ export class KafkaConsumerVariables {
   declare autocommit: boolean;
 
   @DefineVariable({
+    type: VariableType.Integer,
     label: 'Min Bytes',
     description:
       'Minimum amount of data the brokers should return. The value might not be respected by Kafka.',
@@ -109,6 +111,7 @@ export class KafkaConsumerVariables {
   declare minBytes: number;
 
   @DefineVariable({
+    type: VariableType.Integer,
     label: 'Max Bytes',
     description:
       'Maximum amount of data the brokers should return. The value might not be respected by Kafka.',
@@ -189,6 +192,7 @@ export class KafkaConsumerVariables {
   declare groupProtocol?: 'classic' | 'consumer';
 
   @DefineVariable({
+    type: VariableType.Integer,
     label: 'High Watermark',
     description:
       'The maximum amount of messages to store in memory before delaying fetch requests. This value has a large effect on both performance and memory use.',

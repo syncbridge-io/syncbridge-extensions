@@ -1,5 +1,5 @@
 import { TcpServerComponent } from '@syncbridge/builtins';
-import { DefineVariable } from '@syncbridge/common';
+import { DefineVariable, VariableType } from '@syncbridge/common';
 import {
   defineHL7ProtocolVariables,
   type HL7ProtocolVariables,
@@ -13,6 +13,7 @@ export class HL7ServerVariables
   implements HL7ProtocolVariables
 {
   @DefineVariable({
+    type: VariableType.Integer,
     label: 'Response timeout',
     description:
       'How long a message may take to be handled, in milliseconds; past it the sender is ' +

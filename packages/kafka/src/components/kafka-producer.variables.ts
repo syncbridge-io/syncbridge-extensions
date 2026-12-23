@@ -23,6 +23,7 @@ export class KafkaProducerVariables {
   declare producerId: bigint;
 
   @DefineVariable({
+    type: VariableType.Integer,
     label: 'Producer Epoch',
     description: 'Producer epoch.',
     index: 101,

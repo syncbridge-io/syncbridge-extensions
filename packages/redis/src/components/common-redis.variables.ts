@@ -2,7 +2,7 @@ import {
   IoClientBaseComponent,
   TcpClientComponent,
 } from '@syncbridge/builtins';
-import { DefineVariable } from '@syncbridge/common';
+import { DefineVariable, VariableType } from '@syncbridge/common';
 import * as ioredis from 'ioredis';
 
 /**
@@ -13,6 +13,7 @@ export class CommonRedisVariables
   implements ioredis.CommonRedisOptions
 {
   @DefineVariable({
+    type: VariableType.Integer,
     label: 'Database',
     description: 'Database index to use.',
     index: 200,
@@ -36,6 +37,7 @@ export class CommonRedisVariables
   declare autoResendUnfulfilledCommands?: boolean;
 
   @DefineVariable({
+    type: VariableType.Integer,
     label: 'Keep alive',
     description:
       'Initial delay in milliseconds before the first keep-alive probe on the TCP socket',
@@ -60,6 +62,7 @@ export class CommonRedisVariables
   declare connectionName?: string;
 
   @DefineVariable({
+    type: VariableType.Integer,
     label: 'Max Retries Per Request',
     description:
       "The commands that don't get a reply due to the connection to the server is lost are put into a queue and will be " +
@@ -71,6 +74,7 @@ export class CommonRedisVariables
   declare maxRetriesPerRequest?: number;
 
   @DefineVariable({
+    type: VariableType.Integer,
     label: 'Command Timeout',
     description:
       'If a command does not return a reply within a set number of milliseconds, a "Command timed out" error will be thrown.',
@@ -79,6 +83,7 @@ export class CommonRedisVariables
   declare commandTimeout?: number;
 
   @DefineVariable({
+    type: VariableType.Integer,
     label: 'Disconnect Timeout',
     description:
       'The maximum time in milliseconds to wait for the connection to close.',

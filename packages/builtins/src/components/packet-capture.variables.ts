@@ -2,6 +2,7 @@ import {
   DefineVariable,
   EnumSource,
   PACKET_CAPTURE_SNAP_LENGTH,
+  VariableType,
 } from '@syncbridge/common';
 import { IoClientBaseComponent } from './io-client-base.component.js';
 
@@ -37,6 +38,7 @@ export class PacketCaptureVariables extends IoClientBaseComponent.Variables {
   declare promiscuous: boolean;
 
   @DefineVariable({
+    type: VariableType.Integer,
     label: 'Snapshot length',
     description: 'Bytes of each frame kept; the rest is cut',
     default: PACKET_CAPTURE_SNAP_LENGTH,

@@ -264,6 +264,26 @@
       "proxy": {
         "label": "Proxy",
         "description": "Opções de proxy"
+      },
+      "proxy.host": {
+        "label": "Host",
+        "description": "Nome do host ou endereço IP do servidor proxy"
+      },
+      "proxy.port": {
+        "label": "Porta",
+        "description": "Porta em que o proxy escuta"
+      },
+      "proxy.proxyType": {
+        "label": "Tipo de proxy",
+        "description": "Versão do protocolo SOCKS do proxy"
+      },
+      "proxy.username": {
+        "label": "Nome de usuário",
+        "description": "Nome de usuário para a autenticação"
+      },
+      "proxy.password": {
+        "label": "Senha",
+        "description": "Senha para a autenticação"
       }
     }
   },

@@ -264,6 +264,26 @@
       "proxy": {
         "label": "Proxy",
         "description": "Proxy seçenekleri"
+      },
+      "proxy.host": {
+        "label": "Sunucu",
+        "description": "Proxy sunucusunun adı veya IP adresi"
+      },
+      "proxy.port": {
+        "label": "Port",
+        "description": "Proxy sunucusunun dinlediği port"
+      },
+      "proxy.proxyType": {
+        "label": "Proxy türü",
+        "description": "Proxy sunucusunun SOCKS protokol sürümü"
+      },
+      "proxy.username": {
+        "label": "Kullanıcı adı",
+        "description": "Kimlik doğrulamada kullanılacak kullanıcı adı"
+      },
+      "proxy.password": {
+        "label": "Parola",
+        "description": "Kimlik doğrulamada kullanılacak parola"
       }
     }
   },

@@ -111,6 +111,26 @@
         "label": "Proxy",
         "description": "Proxy-Optionen"
       },
+      "proxy.host": {
+        "label": "Host",
+        "description": "Hostname oder IP-Adresse des Proxyservers"
+      },
+      "proxy.port": {
+        "label": "Port",
+        "description": "Port, auf dem der Proxy lauscht"
+      },
+      "proxy.proxyType": {
+        "label": "Proxytyp",
+        "description": "SOCKS-Protokollversion des Proxys"
+      },
+      "proxy.username": {
+        "label": "Benutzername",
+        "description": "Benutzername für die Authentifizierung"
+      },
+      "proxy.password": {
+        "label": "Passwort",
+        "description": "Passwort für die Authentifizierung"
+      },
       "responseTimeout": {
         "label": "Antwort-Timeout",
         "description": "Antwort-Timeout in Millisekunden"

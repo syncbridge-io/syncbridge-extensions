@@ -1,6 +1,6 @@
 import { DefineVariable, EnumSource, VariableType } from '@syncbridge/common';
 import { IoClientBaseComponent } from './io-client-base.component.js';
-import type { SocksVariables } from './socks.variables.js';
+import { SocksVariables } from './socks.variables.js';
 
 /**
  * TLS variables

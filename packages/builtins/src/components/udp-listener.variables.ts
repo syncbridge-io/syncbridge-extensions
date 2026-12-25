@@ -6,6 +6,7 @@ import { IoClientBaseComponent } from './io-client-base.component.js';
  */
 export class UdpListenerVariables extends IoClientBaseComponent.Variables {
   @DefineVariable({
+    type: VariableType.Integer,
     label: 'Port',
     description: 'Port number to listen on',
     required: true,

@@ -8,6 +8,96 @@
         "label": "Verbindung",
         "description": "Verbindungseinstellungen"
       },
+      "connection.brokers": {
+        "label": "Broker",
+        "description": "Für den Client muss mindestens ein Broker angegeben sein. Die Broker der Liste dienen nur dazu, den Client zu starten und die ersten Metadaten zu laden."
+      },
+      "connection.clientId": {
+        "label": "Client-ID",
+        "description": "Logische Kennung einer Anwendung. Broker können damit Kontingente anwenden oder Anfragen einer bestimmten Anwendung zuordnen."
+      },
+      "connection.timeout": {
+        "label": "Zeitlimit",
+        "description": "Zeitlimit in Sekunden für Kafka-Anfragen, die diesen Parameter unterstützen."
+      },
+      "connection.retries": {
+        "label": "Wiederholungen",
+        "description": "Wie oft ein Vorgang wiederholt wird, bevor er fehlschlägt. `-1` bedeutet unbegrenzt."
+      },
+      "connection.retryDelay": {
+        "label": "Wartezeit bis zur Wiederholung",
+        "description": "Wartezeit in Sekunden zwischen den Wiederholungen."
+      },
+      "connection.metadataMaxAge": {
+        "label": "Maximales Alter der Metadaten",
+        "description": "Maximale Lebensdauer der Cluster-Metadaten in Sekunden."
+      },
+      "connection.connectTimeout": {
+        "label": "Verbindungszeitlimit",
+        "description": "Zeitlimit in Sekunden für den Verbindungsaufbau des Clients."
+      },
+      "connection.requestTimeout": {
+        "label": "Anfragezeitlimit",
+        "description": "Lokales Zeitlimit in Sekunden beim Warten auf die Antwort auf eine gesendete Anfrage."
+      },
+      "connection.maxInflights": {
+        "label": "Maximale parallele Anfragen",
+        "description": "Anzahl der Anfragen, die parallel an Kafka gesendet werden, ohne auf Antworten zu warten, sofern das Protokoll es erlaubt."
+      },
+      "connection.sasl_enabled": {
+        "label": "SASL aktiviert"
+      },
+      "connection.sasl": {
+        "label": "SASL",
+        "description": "Optionen der SASL-Authentifizierung"
+      },
+      "connection.sasl.mechanism": {
+        "label": "Mechanismus",
+        "description": "SASL-Mechanismus"
+      },
+      "connection.sasl.username": {
+        "label": "Benutzername",
+        "description": "Benutzername. Für die Mechanismen PLAIN, SCRAM-SHA-256 und SCRAM-SHA-512."
+      },
+      "connection.sasl.password": {
+        "label": "Passwort",
+        "description": "Passwort. Für die Mechanismen PLAIN, SCRAM-SHA-256 und SCRAM-SHA-512."
+      },
+      "connection.sasl.token": {
+        "label": "Token",
+        "description": "Token (z. B. ein AWS-Sitzungstoken)."
+      },
+      "connection.tls_enabled": {
+        "label": "TLS aktiviert"
+      },
+      "connection.tls": {
+        "label": "TLS",
+        "description": "TLS-Optionen"
+      },
+      "connection.tls.servername": {
+        "label": "SNI",
+        "description": "SNI (Server Name Indication)"
+      },
+      "connection.tls.key": {
+        "label": "Schlüssel",
+        "description": "Private Schlüssel im PEM-Format"
+      },
+      "connection.tls.cert": {
+        "label": "Zertifikat",
+        "description": "Zertifikatsketten im PEM-Format"
+      },
+      "connection.tls.ca": {
+        "label": "CA-Zertifikate",
+        "description": "Ersetzt optional die vertrauenswürdigen CA-Zertifikate. Standardmäßig wird den bekannten, von Mozilla gepflegten CAs vertraut. Werden hier CAs angegeben, ersetzen sie die Mozilla-CAs vollständig."
+      },
+      "connection.tls.passphrase": {
+        "label": "Passphrase",
+        "description": "Passphrase zum Entschlüsseln des privaten Schlüssels"
+      },
+      "connection.tls.rejectUnauthorized": {
+        "label": "Nicht autorisierte ablehnen",
+        "description": "Wenn true, wird jede Verbindung abgelehnt, die nicht durch die angegebenen CAs autorisiert ist"
+      },
       "topics": {
         "label": "Topics",
         "description": "Zu abonnierende Topics"
@@ -109,6 +199,96 @@
       "connection": {
         "label": "Verbindung",
         "description": "Verbindungseinstellungen"
+      },
+      "connection.brokers": {
+        "label": "Broker",
+        "description": "Für den Client muss mindestens ein Broker angegeben sein. Die Broker der Liste dienen nur dazu, den Client zu starten und die ersten Metadaten zu laden."
+      },
+      "connection.clientId": {
+        "label": "Client-ID",
+        "description": "Logische Kennung einer Anwendung. Broker können damit Kontingente anwenden oder Anfragen einer bestimmten Anwendung zuordnen."
+      },
+      "connection.timeout": {
+        "label": "Zeitlimit",
+        "description": "Zeitlimit in Sekunden für Kafka-Anfragen, die diesen Parameter unterstützen."
+      },
+      "connection.retries": {
+        "label": "Wiederholungen",
+        "description": "Wie oft ein Vorgang wiederholt wird, bevor er fehlschlägt. `-1` bedeutet unbegrenzt."
+      },
+      "connection.retryDelay": {
+        "label": "Wartezeit bis zur Wiederholung",
+        "description": "Wartezeit in Sekunden zwischen den Wiederholungen."
+      },
+      "connection.metadataMaxAge": {
+        "label": "Maximales Alter der Metadaten",
+        "description": "Maximale Lebensdauer der Cluster-Metadaten in Sekunden."
+      },
+      "connection.connectTimeout": {
+        "label": "Verbindungszeitlimit",
+        "description": "Zeitlimit in Sekunden für den Verbindungsaufbau des Clients."
+      },
+      "connection.requestTimeout": {
+        "label": "Anfragezeitlimit",
+        "description": "Lokales Zeitlimit in Sekunden beim Warten auf die Antwort auf eine gesendete Anfrage."
+      },
+      "connection.maxInflights": {
+        "label": "Maximale parallele Anfragen",
+        "description": "Anzahl der Anfragen, die parallel an Kafka gesendet werden, ohne auf Antworten zu warten, sofern das Protokoll es erlaubt."
+      },
+      "connection.sasl_enabled": {
+        "label": "SASL aktiviert"
+      },
+      "connection.sasl": {
+        "label": "SASL",
+        "description": "Optionen der SASL-Authentifizierung"
+      },
+      "connection.sasl.mechanism": {
+        "label": "Mechanismus",
+        "description": "SASL-Mechanismus"
+      },
+      "connection.sasl.username": {
+        "label": "Benutzername",
+        "description": "Benutzername. Für die Mechanismen PLAIN, SCRAM-SHA-256 und SCRAM-SHA-512."
+      },
+      "connection.sasl.password": {
+        "label": "Passwort",
+        "description": "Passwort. Für die Mechanismen PLAIN, SCRAM-SHA-256 und SCRAM-SHA-512."
+      },
+      "connection.sasl.token": {
+        "label": "Token",
+        "description": "Token (z. B. ein AWS-Sitzungstoken)."
+      },
+      "connection.tls_enabled": {
+        "label": "TLS aktiviert"
+      },
+      "connection.tls": {
+        "label": "TLS",
+        "description": "TLS-Optionen"
+      },
+      "connection.tls.servername": {
+        "label": "SNI",
+        "description": "SNI (Server Name Indication)"
+      },
+      "connection.tls.key": {
+        "label": "Schlüssel",
+        "description": "Private Schlüssel im PEM-Format"
+      },
+      "connection.tls.cert": {
+        "label": "Zertifikat",
+        "description": "Zertifikatsketten im PEM-Format"
+      },
+      "connection.tls.ca": {
+        "label": "CA-Zertifikate",
+        "description": "Ersetzt optional die vertrauenswürdigen CA-Zertifikate. Standardmäßig wird den bekannten, von Mozilla gepflegten CAs vertraut. Werden hier CAs angegeben, ersetzen sie die Mozilla-CAs vollständig."
+      },
+      "connection.tls.passphrase": {
+        "label": "Passphrase",
+        "description": "Passphrase zum Entschlüsseln des privaten Schlüssels"
+      },
+      "connection.tls.rejectUnauthorized": {
+        "label": "Nicht autorisierte ablehnen",
+        "description": "Wenn true, wird jede Verbindung abgelehnt, die nicht durch die angegebenen CAs autorisiert ist"
       },
       "producerId": {
         "label": "Producer-ID",

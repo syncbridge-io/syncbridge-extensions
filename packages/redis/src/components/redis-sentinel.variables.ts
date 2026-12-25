@@ -15,6 +15,7 @@ export class Address {
   declare host: string;
 
   @DefineVariable({
+    type: VariableType.Integer,
     label: 'Port',
     description: 'Port number of target listener',
     required: true,

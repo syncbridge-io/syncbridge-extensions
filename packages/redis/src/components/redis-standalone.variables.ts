@@ -11,6 +11,7 @@ export class RedisStandaloneVariables extends CommonRedisVariables {
   declare host: string;
 
   @DefineVariable({
+    type: VariableType.Integer,
     label: 'Port',
     description: 'Port number of target listener',
     default: 6379,

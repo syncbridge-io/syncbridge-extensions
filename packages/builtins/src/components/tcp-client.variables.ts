@@ -1,6 +1,6 @@
 import { DefineVariable, EnumSource, VariableType } from '@syncbridge/common';
 import { IoClientBaseComponent } from './io-client-base.component.js';
-import type { SocksVariables } from './socks.variables.js';
+import { SocksVariables } from './socks.variables.js';
 
 /**
  * TLS variables
@@ -69,6 +69,7 @@ export class TcpClientReconnectVariables {
   declare strategy: 'exponential' | 'fibonacci';
 
   @DefineVariable({
+    type: VariableType.Integer,
     label: 'Initial delay',
     description: 'Initial delay in milliseconds',
     default: 2000,
@@ -77,6 +78,7 @@ export class TcpClientReconnectVariables {
   declare initialDelay: number;
 
   @DefineVariable({
+    type: VariableType.Integer,
     label: 'Maximum delay',
     description: 'Maximum delay in milliseconds',
     default: 10000,
@@ -99,6 +101,7 @@ export class TcpClientVariables extends IoClientBaseComponent.Variables {
   declare host: string;
 
   @DefineVariable({
+    type: VariableType.Integer,
     label: 'Port',
     description: 'Port number of target listener',
     required: true,
@@ -129,6 +132,7 @@ export class TcpClientVariables extends IoClientBaseComponent.Variables {
   declare keepAlive: boolean;
 
   @DefineVariable({
+    type: VariableType.Integer,
     label: 'Connect timeout',
     description: 'Connection timeout in milliseconds',
     default: 10000,

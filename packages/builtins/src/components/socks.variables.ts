@@ -14,6 +14,7 @@ export class SocksVariables {
   declare host: string;
 
   @DefineVariable({
+    type: VariableType.Integer,
     label: 'Port',
     description: 'Port number of proxy listener',
     required: true,

@@ -48,6 +48,18 @@ describe('KafkaProducerComponent', () => {
     await component.stop();
   });
 
+  it('should give its client the durations in milliseconds', () => {
+    const client: any = component.producer;
+    const options = Object.getOwnPropertySymbols(client).find(
+      s => s.description === 'plt.kafka.base.options',
+    )!;
+    expect(client[options]).toMatchObject({
+      timeout: 1000,
+      connectTimeout: 200,
+      requestTimeout: 1000,
+    });
+  });
+
   it('should be made without a producer id, an epoch or acks', () => {
     expect(component.producer).toBeDefined();
   });

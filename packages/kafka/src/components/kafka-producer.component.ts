@@ -123,7 +123,7 @@ export class KafkaProducerComponent<
         // Client options
         clientId: this.values.connection.clientId || this._context.path,
         bootstrapBrokers: this.values.connection.brokers,
-        timeout: this.values.connection.timeout,
+        timeout: this.values.connection.timeout * 1000,
         retries:
           this.values.connection.retries < 0
             ? true

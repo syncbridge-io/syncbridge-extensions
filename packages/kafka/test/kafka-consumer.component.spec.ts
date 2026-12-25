@@ -74,6 +74,18 @@ describe('KafkaConsumerComponent', () => {
     await component.stop();
   });
 
+  it('should give its client the durations in milliseconds', () => {
+    const client: any = component.consumer;
+    const options = Object.getOwnPropertySymbols(client).find(
+      s => s.description === 'plt.kafka.base.options',
+    )!;
+    expect(client[options]).toMatchObject({
+      timeout: 1000,
+      connectTimeout: 200,
+      requestTimeout: 1000,
+    });
+  });
+
   it('should tell the messages it reads, and write them to its channel', async () => {
     const consumer = takeConsumer();
     await component.start();

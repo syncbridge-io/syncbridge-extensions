@@ -1,5 +1,5 @@
 import { TcpClientComponent } from '@syncbridge/builtins';
-import { DefineVariable, EnumSource } from '@syncbridge/common';
+import { DefineVariable, EnumSource, VariableType } from '@syncbridge/common';
 import {
   defineHL7ProtocolVariables,
   type HL7ProtocolVariables,
@@ -13,6 +13,7 @@ export class HL7ClientVariables
   implements HL7ProtocolVariables
 {
   @DefineVariable({
+    type: VariableType.Integer,
     label: 'Response timeout',
     description: 'Response timeout in milliseconds',
     default: 30000,

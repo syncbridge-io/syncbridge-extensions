@@ -15,6 +15,7 @@ export class NgrokTcpClientVariables extends IoClientBaseComponent.Variables {
   declare authToken: string;
 
   @DefineVariable({
+    type: VariableType.Integer,
     label: 'Local Port',
     description:
       'Local port number which ngrok process connection to be served. If not set, a port number will be automatically selected',

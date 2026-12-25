@@ -87,6 +87,7 @@ export class KafkaConnectionVariables {
   declare timeout: number;
 
   @DefineVariable({
+    type: VariableType.Integer,
     label: 'Retries',
     description:
       'Number of times to retry an operation before failing. `-1` means "infinity"',
@@ -99,8 +100,7 @@ export class KafkaConnectionVariables {
 
   @DefineVariable({
     label: 'Retry Delay',
-    description:
-      'Amount of time in seconds to wait between retries, or a function to calculate custom delays. See section below.',
+    description: 'Amount of time in seconds to wait between retries.',
     index: 102,
     default: 1,
     hotPlug: true,
@@ -139,6 +139,7 @@ export class KafkaConnectionVariables {
   declare requestTimeout: number;
 
   @DefineVariable({
+    type: VariableType.Integer,
     label: 'Max Inflights',
     description:
       'Amount of request to send in parallel to Kafka without awaiting for responses, when allowed from the protocol.   ',

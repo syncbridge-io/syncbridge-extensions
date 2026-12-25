@@ -8,6 +8,96 @@
         "label": "Conexión",
         "description": "Parámetros de conexión"
       },
+      "connection.brokers": {
+        "label": "Brokers",
+        "description": "El cliente debe configurarse con al menos un broker. Los brokers de la lista solo se usan para iniciar el cliente y cargar los metadatos iniciales."
+      },
+      "connection.clientId": {
+        "label": "ID de cliente",
+        "description": "Identificador lógico de una aplicación. Los brokers pueden usarlo para aplicar cuotas o rastrear las solicitudes de una aplicación concreta."
+      },
+      "connection.timeout": {
+        "label": "Tiempo de espera",
+        "description": "Tiempo de espera en segundos para las solicitudes de Kafka que admiten este parámetro."
+      },
+      "connection.retries": {
+        "label": "Reintentos",
+        "description": "Número de veces que se reintenta una operación antes de fallar. `-1` significa sin límite."
+      },
+      "connection.retryDelay": {
+        "label": "Espera entre reintentos",
+        "description": "Tiempo en segundos que se espera entre reintentos."
+      },
+      "connection.metadataMaxAge": {
+        "label": "Antigüedad máxima de los metadatos",
+        "description": "Vida máxima en segundos de los metadatos del clúster."
+      },
+      "connection.connectTimeout": {
+        "label": "Tiempo de espera de conexión",
+        "description": "Tiempo de espera de conexión del cliente en segundos."
+      },
+      "connection.requestTimeout": {
+        "label": "Tiempo de espera de solicitud",
+        "description": "Tiempo de espera local en segundos mientras se espera la respuesta a una solicitud enviada."
+      },
+      "connection.maxInflights": {
+        "label": "Máximo de solicitudes en curso",
+        "description": "Cantidad de solicitudes que se envían en paralelo a Kafka sin esperar respuestas, cuando el protocolo lo permite."
+      },
+      "connection.sasl_enabled": {
+        "label": "SASL activado"
+      },
+      "connection.sasl": {
+        "label": "SASL",
+        "description": "Opciones de autenticación SASL"
+      },
+      "connection.sasl.mechanism": {
+        "label": "Mecanismo",
+        "description": "Mecanismo SASL"
+      },
+      "connection.sasl.username": {
+        "label": "Nombre de usuario",
+        "description": "Nombre de usuario. Para los mecanismos PLAIN, SCRAM-SHA-256 y SCRAM-SHA-512."
+      },
+      "connection.sasl.password": {
+        "label": "Contraseña",
+        "description": "Contraseña. Para los mecanismos PLAIN, SCRAM-SHA-256 y SCRAM-SHA-512."
+      },
+      "connection.sasl.token": {
+        "label": "Token",
+        "description": "Token (por ejemplo, un token de sesión de AWS)."
+      },
+      "connection.tls_enabled": {
+        "label": "TLS habilitado"
+      },
+      "connection.tls": {
+        "label": "TLS",
+        "description": "Opciones de TLS"
+      },
+      "connection.tls.servername": {
+        "label": "SNI",
+        "description": "SNI (indicación del nombre del servidor)"
+      },
+      "connection.tls.key": {
+        "label": "Clave",
+        "description": "Claves privadas en formato PEM"
+      },
+      "connection.tls.cert": {
+        "label": "Certificado",
+        "description": "Cadenas de certificados en formato PEM"
+      },
+      "connection.tls.ca": {
+        "label": "Certificados de CA",
+        "description": "Reemplaza, de forma opcional, los certificados de CA de confianza. De forma predeterminada se confía en las CA conocidas que mantiene Mozilla; si se especifican CA con esta opción, estas sustituyen por completo a las de Mozilla."
+      },
+      "connection.tls.passphrase": {
+        "label": "Frase de contraseña",
+        "description": "Frase de contraseña para descifrar la clave privada"
+      },
+      "connection.tls.rejectUnauthorized": {
+        "label": "Rechazar no autorizadas",
+        "description": "Si es true, rechaza toda conexión que no esté autorizada por la lista de CA proporcionada"
+      },
       "topics": {
         "label": "Topics",
         "description": "Topics a los que suscribirse"
@@ -109,6 +199,96 @@
       "connection": {
         "label": "Conexión",
         "description": "Parámetros de conexión"
+      },
+      "connection.brokers": {
+        "label": "Brokers",
+        "description": "El cliente debe configurarse con al menos un broker. Los brokers de la lista solo se usan para iniciar el cliente y cargar los metadatos iniciales."
+      },
+      "connection.clientId": {
+        "label": "ID de cliente",
+        "description": "Identificador lógico de una aplicación. Los brokers pueden usarlo para aplicar cuotas o rastrear las solicitudes de una aplicación concreta."
+      },
+      "connection.timeout": {
+        "label": "Tiempo de espera",
+        "description": "Tiempo de espera en segundos para las solicitudes de Kafka que admiten este parámetro."
+      },
+      "connection.retries": {
+        "label": "Reintentos",
+        "description": "Número de veces que se reintenta una operación antes de fallar. `-1` significa sin límite."
+      },
+      "connection.retryDelay": {
+        "label": "Espera entre reintentos",
+        "description": "Tiempo en segundos que se espera entre reintentos."
+      },
+      "connection.metadataMaxAge": {
+        "label": "Antigüedad máxima de los metadatos",
+        "description": "Vida máxima en segundos de los metadatos del clúster."
+      },
+      "connection.connectTimeout": {
+        "label": "Tiempo de espera de conexión",
+        "description": "Tiempo de espera de conexión del cliente en segundos."
+      },
+      "connection.requestTimeout": {
+        "label": "Tiempo de espera de solicitud",
+        "description": "Tiempo de espera local en segundos mientras se espera la respuesta a una solicitud enviada."
+      },
+      "connection.maxInflights": {
+        "label": "Máximo de solicitudes en curso",
+        "description": "Cantidad de solicitudes que se envían en paralelo a Kafka sin esperar respuestas, cuando el protocolo lo permite."
+      },
+      "connection.sasl_enabled": {
+        "label": "SASL activado"
+      },
+      "connection.sasl": {
+        "label": "SASL",
+        "description": "Opciones de autenticación SASL"
+      },
+      "connection.sasl.mechanism": {
+        "label": "Mecanismo",
+        "description": "Mecanismo SASL"
+      },
+      "connection.sasl.username": {
+        "label": "Nombre de usuario",
+        "description": "Nombre de usuario. Para los mecanismos PLAIN, SCRAM-SHA-256 y SCRAM-SHA-512."
+      },
+      "connection.sasl.password": {
+        "label": "Contraseña",
+        "description": "Contraseña. Para los mecanismos PLAIN, SCRAM-SHA-256 y SCRAM-SHA-512."
+      },
+      "connection.sasl.token": {
+        "label": "Token",
+        "description": "Token (por ejemplo, un token de sesión de AWS)."
+      },
+      "connection.tls_enabled": {
+        "label": "TLS habilitado"
+      },
+      "connection.tls": {
+        "label": "TLS",
+        "description": "Opciones de TLS"
+      },
+      "connection.tls.servername": {
+        "label": "SNI",
+        "description": "SNI (indicación del nombre del servidor)"
+      },
+      "connection.tls.key": {
+        "label": "Clave",
+        "description": "Claves privadas en formato PEM"
+      },
+      "connection.tls.cert": {
+        "label": "Certificado",
+        "description": "Cadenas de certificados en formato PEM"
+      },
+      "connection.tls.ca": {
+        "label": "Certificados de CA",
+        "description": "Reemplaza, de forma opcional, los certificados de CA de confianza. De forma predeterminada se confía en las CA conocidas que mantiene Mozilla; si se especifican CA con esta opción, estas sustituyen por completo a las de Mozilla."
+      },
+      "connection.tls.passphrase": {
+        "label": "Frase de contraseña",
+        "description": "Frase de contraseña para descifrar la clave privada"
+      },
+      "connection.tls.rejectUnauthorized": {
+        "label": "Rechazar no autorizadas",
+        "description": "Si es true, rechaza toda conexión que no esté autorizada por la lista de CA proporcionada"
       },
       "producerId": {
         "label": "ID de productor",

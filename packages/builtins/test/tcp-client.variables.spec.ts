@@ -24,20 +24,25 @@ describe('TcpClientComponent settings', () => {
     for (const values of [
       { port: 5000.5 },
       { port: 5000, connectTimeout: 0.5 },
-      { port: 5000, proxy: { host: 'proxy', port: 1080.5 } },
+      {
+        port: 5000,
+        proxy_enabled: true,
+        proxy: { host: 'proxy', port: 1080.5 },
+      },
     ])
       expect((await decode(values)).result).toBe(false);
   });
 
   it('should check the settings of its proxy, and give them their defaults', async () => {
     const proxy = { host: 'proxy', port: 1080 };
-    expect(await decode({ port: 5000, proxy })).toMatchObject({
+    const on = { port: 5000, proxy_enabled: true };
+    expect(await decode({ ...on, proxy })).toMatchObject({
       result: true,
       values: { proxy: { ...proxy, proxyType: 'v5' } },
     });
-    expect(
-      (await decode({ port: 5000, proxy: { host: 'proxy' } })).result,
-    ).toBe(false);
+    expect((await decode({ ...on, proxy: { host: 'proxy' } })).result).toBe(
+      false,
+    );
     expect((await decode({ port: 5000 })).result).toBe(true);
   });
 

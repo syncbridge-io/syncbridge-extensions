@@ -1,7 +1,15 @@
 # Changelog
 
 
-<!-- rman:documented-up-to 7be5a943d233ce54c35b2cf74dc5742f42822fdf -->
+<!-- rman:documented-up-to 34c39ce223c7e1af0ccdbec4444711d6fc0d7926 -->
+
+## @syncbridge/builtins@2.6.0 (2026-12-25)
+
+### 🐛 Bug Fixes
+
+- **builtins:** the proxy's settings checked, given their defaults and its password encrypted (d84cf41)
+
+---
 
 ## @syncbridge/builtins@2.5.1 (2026-12-17)
 

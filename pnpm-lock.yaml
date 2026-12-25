@@ -298,10 +298,10 @@ importers:
         version: 4.1.3
       hl7v2:
         specifier: '>=2.4.4 <3'
-        version: 2.4.4(hl7v2-dictionary@2.4.4)
+        version: 2.4.6(hl7v2-dictionary@2.4.6)
       hl7v2-net:
         specifier: '>=2.4.4 <3'
-        version: 2.4.4(hl7v2-dictionary@2.4.4)(hl7v2@2.4.4(hl7v2-dictionary@2.4.4))
+        version: 2.4.6(hl7v2-dictionary@2.4.6)(hl7v2@2.4.6(hl7v2-dictionary@2.4.6))
       tslib:
         specifier: ^2.9.1
         version: 2.9.1
@@ -491,7 +491,7 @@ importers:
         version: 6.11.2(@sqb/builder@6.11.2(supports-color@8.1.1))(@sqb/connect@6.11.2(@sqb/builder@6.11.2(supports-color@8.1.1))(reflect-metadata@0.2.2)(supports-color@8.1.1))(@sqb/mysql-dialect@6.11.2(@sqb/builder@6.11.2(supports-color@8.1.1)))(mysql2@3.27.0(@types/node@26.6.12))
       '@sqb/oracle':
         specifier: '>=6.11.1 <7'
-        version: 6.11.2(@sqb/builder@6.11.2(supports-color@8.1.1))(@sqb/connect@6.11.2(@sqb/builder@6.11.2(supports-color@8.1.1))(reflect-metadata@0.2.2)(supports-color@8.1.1))(@sqb/oracle-dialect@6.11.2(@sqb/builder@6.11.2(supports-color@8.1.1)))(oracledb@26.1.0)
+        version: 6.11.2(@sqb/builder@6.11.2(supports-color@8.1.1))(@sqb/connect@6.11.2(@sqb/builder@6.11.2(supports-color@8.1.1))(reflect-metadata@0.2.2)(supports-color@8.1.1))(@sqb/oracle-dialect@6.11.2(@sqb/builder@6.11.2(supports-color@8.1.1)))(oracledb@26.2.0)
       '@sqb/postgres':
         specifier: '>=6.11.1 <7'
         version: 6.11.2(@sqb/builder@6.11.2(supports-color@8.1.1))(@sqb/connect@6.11.2(@sqb/builder@6.11.2(supports-color@8.1.1))(reflect-metadata@0.2.2)(supports-color@8.1.1))(@sqb/postgres-dialect@6.11.2(@sqb/builder@6.11.2(supports-color@8.1.1)))(postgrejs@3.18.1)
@@ -515,7 +515,7 @@ importers:
         version: 3.27.0(@types/node@26.6.12)
       oracledb:
         specifier: '>=7.0.1'
-        version: 26.1.0
+        version: 26.2.0
       postgrejs:
         specifier: '>=3.8.0 <4'
         version: 3.18.1
@@ -2481,22 +2481,22 @@ packages:
     resolution: {integrity: sha512-T2UbfbBEF32wiepXIsMlTW9+dDYC6wMh/t/vYA4tuOMKqWz/n3vr1NFSxQiyP+zk2mXsoMA/i/7qV6LKut1t1A==}
     engines: {node: '>= 0.4'}
 
-  hl7v2-dictionary@2.4.4:
-    resolution: {integrity: sha512-lMVmnVAk9KyzTDLRa4Vq9iu283OQjgDklXqbmDerk74+CQpE2qyObkW7IkFxnZsC4Fr84jtbI9Yca0kWQu50xg==}
+  hl7v2-dictionary@2.4.6:
+    resolution: {integrity: sha512-UHSIm3vSQ7hH6VDtDCYb3Pl61yW3v+mZ/gTE7bKdPwJlAsquq6KB4taNoybQXEGCECQ7q3Qhm/1SEQI5DwxvxQ==}
     engines: {node: '>=22.0'}
 
-  hl7v2-net@2.4.4:
-    resolution: {integrity: sha512-4YsjohnfpQ3KJo1wp1piPchrpcV9b+7t8gu4l5F51ulq5U3DArpOPsCqi/LeNwkBo09zfXIjlA65TOsueZG5Wg==}
+  hl7v2-net@2.4.6:
+    resolution: {integrity: sha512-hiX8F6gDy5CxvPL6iL3Ni4slHUHOdYHqBhk3F3d0SnhHcYRG/kwjQM4Q6y4IEtRP6XyIBl71I6r6GIyFrxG2PA==}
     engines: {node: '>=22.0'}
     peerDependencies:
-      hl7v2: ^2.4.4
-      hl7v2-dictionary: ^2.4.4
+      hl7v2: ^2.4.6
+      hl7v2-dictionary: ^2.4.6
 
-  hl7v2@2.4.4:
-    resolution: {integrity: sha512-i5kE8aN/w9XJaVWdLUxbnnfX9YyhMMP4dU1KknKY7eGttPeaUE9DcixTXcbzKHDd61nG6lhTVy0QyzHgp1lFnw==}
+  hl7v2@2.4.6:
+    resolution: {integrity: sha512-7hzla/Tfsm4FHsbmSX66ygQRR0kGPW+0YdcbBTRbBnFzGQ5bPP1LpnZxFaxPG4rfwcDvfXGsU0mbolpIV2hZRg==}
     engines: {node: '>=22.0'}
     peerDependencies:
-      hl7v2-dictionary: ^2.4.4
+      hl7v2-dictionary: ^2.4.6
 
   hookified@1.15.1:
     resolution: {integrity: sha512-MvG/clsADq1GPM2KGo2nyfaWVyn9naPiXrqIe4jYjXNZQt238kWyOGrsyc/DmRAQ+Re6yeo6yX/yoNCG5KAEVg==}
@@ -3029,8 +3029,8 @@ packages:
     resolution: {integrity: sha512-6VlU9MLXbjVQD04AZCMX28hVtA5bUoadvUqO76MUCVA0ilwJbMiHsITRPfyVm6p/BC0Av/BXMujx39WCe1LEqw==}
     engines: {node: '>=20'}
 
-  oracledb@26.1.0:
-    resolution: {integrity: sha512-pfxAMA9WrUU/vjTpbWEvB3y/XyKz5dnJRgcGnMDWVJricDqXUt1vjrYmPGiBesQrlOBbJMw+HD29aLdANnzu+Q==}
+  oracledb@26.2.0:
+    resolution: {integrity: sha512-IMGUQnv1KSRIsFLvOknWyzT7TwggmP5+d0qBjbJAOO77phOjhGPYAU3xEZ8p97okfSWfIH8+uRdNWk9hnPlQ1g==}
     engines: {node: '>=18.12'}
 
   oxc-resolver@11.24.2:
@@ -4448,12 +4448,12 @@ snapshots:
       tslib: 2.9.1
       valgen: 7.0.18
 
-  '@sqb/oracle@6.11.2(@sqb/builder@6.11.2(supports-color@8.1.1))(@sqb/connect@6.11.2(@sqb/builder@6.11.2(supports-color@8.1.1))(reflect-metadata@0.2.2)(supports-color@8.1.1))(@sqb/oracle-dialect@6.11.2(@sqb/builder@6.11.2(supports-color@8.1.1)))(oracledb@26.1.0)':
+  '@sqb/oracle@6.11.2(@sqb/builder@6.11.2(supports-color@8.1.1))(@sqb/connect@6.11.2(@sqb/builder@6.11.2(supports-color@8.1.1))(reflect-metadata@0.2.2)(supports-color@8.1.1))(@sqb/oracle-dialect@6.11.2(@sqb/builder@6.11.2(supports-color@8.1.1)))(oracledb@26.2.0)':
     dependencies:
       '@sqb/builder': 6.11.2(supports-color@8.1.1)
       '@sqb/connect': 6.11.2(@sqb/builder@6.11.2(supports-color@8.1.1))(reflect-metadata@0.2.2)(supports-color@8.1.1)
       '@sqb/oracle-dialect': 6.11.2(@sqb/builder@6.11.2(supports-color@8.1.1))
-      oracledb: 26.1.0
+      oracledb: 26.2.0
       tslib: 2.9.1
 
   '@sqb/postgres-dialect@6.11.2(@sqb/builder@6.11.2(supports-color@8.1.1))':
@@ -5389,17 +5389,17 @@ snapshots:
     dependencies:
       function-bind: 1.1.2
 
-  hl7v2-dictionary@2.4.4:
+  hl7v2-dictionary@2.4.6:
     dependencies:
       '@jsopen/objects': 2.3.4
       ts-gems: 4.0.6
       tslib: 2.9.1
 
-  hl7v2-net@2.4.4(hl7v2-dictionary@2.4.4)(hl7v2@2.4.4(hl7v2-dictionary@2.4.4)):
+  hl7v2-net@2.4.6(hl7v2-dictionary@2.4.6)(hl7v2@2.4.6(hl7v2-dictionary@2.4.6)):
     dependencies:
       backoff: 2.5.0
-      hl7v2: 2.4.4(hl7v2-dictionary@2.4.4)
-      hl7v2-dictionary: 2.4.4
+      hl7v2: 2.4.6(hl7v2-dictionary@2.4.6)
+      hl7v2-dictionary: 2.4.6
       node-events-async: 2.0.1
       reconnect-core: 1.3.0
       socks: 2.8.11
@@ -5407,10 +5407,10 @@ snapshots:
       tslib: 2.9.1
       uid: 2.0.2
 
-  hl7v2@2.4.4(hl7v2-dictionary@2.4.4):
+  hl7v2@2.4.6(hl7v2-dictionary@2.4.6):
     dependencies:
       any-ascii: 0.3.3
-      hl7v2-dictionary: 2.4.4
+      hl7v2-dictionary: 2.4.6
       iconv-lite: 0.7.3
       is-typedarray: 1.0.0
       tslib: 2.9.1
@@ -6155,7 +6155,7 @@ snapshots:
       stdin-discarder: 0.3.2
       string-width: 8.3.0
 
-  oracledb@26.1.0: {}
+  oracledb@26.2.0: {}
 
   oxc-resolver@11.24.2:
     optionalDependencies:

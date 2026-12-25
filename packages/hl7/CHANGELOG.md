@@ -1,7 +1,15 @@
 # Changelog
 
 
-<!-- rman:documented-up-to a4283c3a774f83ae690eedeafc3a4c67a6b0d894 -->
+<!-- rman:documented-up-to 34c39ce223c7e1af0ccdbec4444711d6fc0d7926 -->
+
+## @syncbridge/hl7@2.5.0 (2026-12-25)
+
+### 🐛 Bug Fixes
+
+- **builtins:** the proxy's settings checked, given their defaults and its password encrypted (d84cf41)
+
+---
 
 ## @syncbridge/hl7@2.4.3 (2026-12-18)
 

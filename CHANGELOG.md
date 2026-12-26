@@ -1,6 +1,18 @@
 # Changelog
 
-<!-- rman:documented-up-to 34c39ce223c7e1af0ccdbec4444711d6fc0d7926 -->
+<!-- rman:documented-up-to c8020e376da63afc971de226d25833942668f005 -->
+
+## v2026.12.26-1627 (2026-12-26)
+
+### 🧹 Chores
+
+- @syncbridge/common 2.46.1 as the modules' peer, spm 2.24.1, and the in-range releases (e382392)
+
+### 💬 General Changes
+
+- Merge pull request #18 from syncbridge-io/dev (c8020e3)
+
+---
 
 ## v2026.12.25-927 (2026-12-25)
 

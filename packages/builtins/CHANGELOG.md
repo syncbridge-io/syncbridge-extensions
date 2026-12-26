@@ -1,7 +1,24 @@
 # Changelog
 
 
-<!-- rman:documented-up-to 7be5a943d233ce54c35b2cf74dc5742f42822fdf -->
+<!-- rman:documented-up-to c8020e376da63afc971de226d25833942668f005 -->
+
+## @syncbridge/builtins@2.6.1 (2026-12-26)
+
+### 🧪 Tests
+
+- **builtins:** the proxy's checks are tried with its switch on (02a31b2)
+- **builtins:** a proxy that is off is not checked (8c2c4f7)
+
+---
+
+## @syncbridge/builtins@2.6.0 (2026-12-25)
+
+### 🐛 Bug Fixes
+
+- **builtins:** the proxy's settings checked, given their defaults and its password encrypted (d84cf41)
+
+---
 
 ## @syncbridge/builtins@2.5.1 (2026-12-17)
 

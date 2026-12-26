@@ -1,3 +1,3 @@
-export const version = '2.4.3';
+export const version = '2.5.1';
 
 export const noOp = () => undefined;

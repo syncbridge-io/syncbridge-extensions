@@ -1,6 +1,31 @@
 # Changelog
 
-<!-- rman:documented-up-to a4283c3a774f83ae690eedeafc3a4c67a6b0d894 -->
+<!-- rman:documented-up-to c8020e376da63afc971de226d25833942668f005 -->
+
+## v2026.12.26-1627 (2026-12-26)
+
+### 🧹 Chores
+
+- @syncbridge/common 2.46.1 as the modules' peer, spm 2.24.1, and the in-range releases (e382392)
+
+### 💬 General Changes
+
+- Merge pull request #18 from syncbridge-io/dev (c8020e3)
+
+---
+
+## v2026.12.25-927 (2026-12-25)
+
+### ✨ Features
+
+- ports, counts, sizes and milliseconds take whole numbers only (9610273)
+
+### 🧹 Chores
+
+- @syncbridge/common 2.45, and the in-range releases (8ac46f0)
+- hl7v2 2.4.6 and oracledb 26.2.0 in the lockfile (3aa7ab0)
+
+---
 
 ## v2026.12.18-1428 (2026-12-18)
 

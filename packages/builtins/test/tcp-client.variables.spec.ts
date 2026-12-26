@@ -46,6 +46,12 @@ describe('TcpClientComponent settings', () => {
     expect((await decode({ port: 5000 })).result).toBe(true);
   });
 
+  it('should not check the settings of a proxy that is off', async () => {
+    for (const proxy of [{}, { host: 'proxy' }])
+      for (const off of [{}, { proxy_enabled: false }])
+        expect((await decode({ port: 5000, ...off, proxy })).result).toBe(true);
+  });
+
   it("should keep the proxy's password as a secret", async () => {
     const { metadata } =
       await ExtensionRegistry.registerClass(TcpClientComponent);

@@ -1,7 +1,16 @@
 # Changelog
 
 
-<!-- rman:documented-up-to 34c39ce223c7e1af0ccdbec4444711d6fc0d7926 -->
+<!-- rman:documented-up-to c8020e376da63afc971de226d25833942668f005 -->
+
+## @syncbridge/builtins@2.6.1 (2026-12-26)
+
+### 🧪 Tests
+
+- **builtins:** the proxy's checks are tried with its switch on (02a31b2)
+- **builtins:** a proxy that is off is not checked (8c2c4f7)
+
+---
 
 ## @syncbridge/builtins@2.6.0 (2026-12-25)
 

@@ -191,8 +191,8 @@ importers:
         specifier: workspace:*
         version: link:packages/builtins
       '@syncbridge/common':
-        specifier: ^2.46.1
-        version: 2.46.1(@opra/common@1.33.0)
+        specifier: ^2.47.0
+        version: 2.47.0(@opra/common@1.33.0)
       '@syncbridge/hl7':
         specifier: workspace:*
         version: link:packages/hl7
@@ -219,10 +219,10 @@ importers:
         version: link:packages/sqb
       '@syncbridge/syncbuild':
         specifier: ^2.24.1
-        version: 2.24.1(@syncbridge/common@2.46.1(@opra/common@1.33.0))(supports-color@8.1.1)
+        version: 2.24.1(@syncbridge/common@2.47.0(@opra/common@1.33.0))(supports-color@8.1.1)
       '@syncbridge/testing':
-        specifier: ^2.10.0
-        version: 2.10.0(@syncbridge/common@2.46.1(@opra/common@1.33.0))
+        specifier: ^2.11.0
+        version: 2.11.0(@syncbridge/common@2.47.0(@opra/common@1.33.0))
       '@types/mocha':
         specifier: ^10.0.10
         version: 10.0.10
@@ -260,8 +260,8 @@ importers:
         specifier: ^2.3.4
         version: 2.3.4
       '@syncbridge/common':
-        specifier: ^2.46.1
-        version: 2.46.1(@opra/common@1.33.0)
+        specifier: ^2.47.0
+        version: 2.47.0(@opra/common@1.33.0)
       ansi-colors:
         specifier: ^4.1.3
         version: 4.1.3
@@ -282,8 +282,8 @@ importers:
         version: 2.9.1
     devDependencies:
       '@syncbridge/testing':
-        specifier: ^2.10.0
-        version: 2.10.0(@syncbridge/common@2.46.1(@opra/common@1.33.0))
+        specifier: ^2.11.0
+        version: 2.11.0(@syncbridge/common@2.47.0(@opra/common@1.33.0))
       expect:
         specifier: ^30.5.2
         version: 30.5.2
@@ -291,17 +291,17 @@ importers:
   packages/hl7:
     dependencies:
       '@syncbridge/common':
-        specifier: ^2.46.1
-        version: 2.46.1(@opra/common@1.33.0)
+        specifier: ^2.47.0
+        version: 2.47.0(@opra/common@1.33.0)
       ansi-colors:
         specifier: '>=4.1.0 <5'
         version: 4.1.3
       hl7v2:
         specifier: '>=2.4.4 <3'
-        version: 2.4.6(hl7v2-dictionary@2.4.6)
+        version: 2.4.7(hl7v2-dictionary@2.4.7)
       hl7v2-net:
         specifier: '>=2.4.4 <3'
-        version: 2.4.6(hl7v2-dictionary@2.4.6)(hl7v2@2.4.6(hl7v2-dictionary@2.4.6))
+        version: 2.4.7(hl7v2-dictionary@2.4.7)(hl7v2@2.4.7(hl7v2-dictionary@2.4.7))
       tslib:
         specifier: ^2.9.1
         version: 2.9.1
@@ -310,8 +310,8 @@ importers:
         specifier: workspace:^
         version: link:../builtins
       '@syncbridge/testing':
-        specifier: ^2.10.0
-        version: 2.10.0(@syncbridge/common@2.46.1(@opra/common@1.33.0))
+        specifier: ^2.11.0
+        version: 2.11.0(@syncbridge/common@2.47.0(@opra/common@1.33.0))
       expect:
         specifier: ^30.5.2
         version: 30.5.2
@@ -322,8 +322,8 @@ importers:
         specifier: '>=1.34.0 <3'
         version: 2.24.0(supports-color@8.1.1)
       '@syncbridge/common':
-        specifier: ^2.46.1
-        version: 2.46.1(@opra/common@1.33.0)
+        specifier: ^2.47.0
+        version: 2.47.0(@opra/common@1.33.0)
       tslib:
         specifier: ^2.9.1
         version: 2.9.1
@@ -332,8 +332,8 @@ importers:
         specifier: workspace:^
         version: link:../builtins
       '@syncbridge/testing':
-        specifier: ^2.10.0
-        version: 2.10.0(@syncbridge/common@2.46.1(@opra/common@1.33.0))
+        specifier: ^2.11.0
+        version: 2.11.0(@syncbridge/common@2.47.0(@opra/common@1.33.0))
       expect:
         specifier: ^30.5.2
         version: 30.5.2
@@ -347,8 +347,8 @@ importers:
         specifier: '>=1.7.0 <2'
         version: 1.8.1
       '@syncbridge/common':
-        specifier: ^2.46.1
-        version: 2.46.1(@opra/common@1.33.0)
+        specifier: ^2.47.0
+        version: 2.47.0(@opra/common@1.33.0)
       ansi-colors:
         specifier: '>=4.1.3 <5'
         version: 4.1.3
@@ -370,10 +370,10 @@ importers:
     dependencies:
       '@syncbridge/common':
         specifier: ^2.27.0
-        version: 2.46.1(@opra/common@1.33.0)
+        version: 2.47.0(@opra/common@1.33.0)
       '@syncbridge/plugin-api':
         specifier: ^2.6.0
-        version: 2.6.3(@syncbridge/common@2.46.1(@opra/common@1.33.0))
+        version: 2.6.3(@syncbridge/common@2.47.0(@opra/common@1.33.0))
       adm-zip:
         specifier: ^0.6.1
         version: 0.6.1
@@ -397,8 +397,8 @@ importers:
         specifier: '>=0.6.0 <0.7'
         version: 0.6.1(supports-color@8.1.1)
       '@syncbridge/common':
-        specifier: ^2.46.1
-        version: 2.46.1(@opra/common@1.33.0)
+        specifier: ^2.47.0
+        version: 2.47.0(@opra/common@1.33.0)
       ansi-colors:
         specifier: '>=4.1.3 <5'
         version: 4.1.3
@@ -419,8 +419,8 @@ importers:
         specifier: '>=2.3.4 <3'
         version: 2.3.4
       '@syncbridge/common':
-        specifier: ^2.46.1
-        version: 2.46.1(@opra/common@1.33.0)
+        specifier: ^2.47.0
+        version: 2.47.0(@opra/common@1.33.0)
       ioredis:
         specifier: '>=6.0.0 <7'
         version: 6.2.0(supports-color@8.1.1)
@@ -432,8 +432,8 @@ importers:
         specifier: workspace:^
         version: link:../builtins
       '@syncbridge/testing':
-        specifier: ^2.10.0
-        version: 2.10.0(@syncbridge/common@2.46.1(@opra/common@1.33.0))
+        specifier: ^2.11.0
+        version: 2.11.0(@syncbridge/common@2.47.0(@opra/common@1.33.0))
       expect:
         specifier: ^30.5.2
         version: 30.5.2
@@ -444,8 +444,8 @@ importers:
         specifier: '>=1.2.2 <2'
         version: 1.2.2
       '@syncbridge/common':
-        specifier: ^2.46.1
-        version: 2.46.1(@opra/common@1.33.0)
+        specifier: ^2.47.0
+        version: 2.47.0(@opra/common@1.33.0)
       ansi-colors:
         specifier: '>=4.1.3 <5'
         version: 4.1.3
@@ -466,8 +466,8 @@ importers:
         specifier: workspace:^
         version: link:../builtins
       '@syncbridge/testing':
-        specifier: ^2.10.0
-        version: 2.10.0(@syncbridge/common@2.46.1(@opra/common@1.33.0))
+        specifier: ^2.11.0
+        version: 2.11.0(@syncbridge/common@2.47.0(@opra/common@1.33.0))
       expect:
         specifier: ^30.5.2
         version: 30.5.2
@@ -499,8 +499,8 @@ importers:
         specifier: '>=6.11.1 <7'
         version: 6.11.2(@sqb/builder@6.11.2(supports-color@8.1.1))(@sqb/connect@6.11.2(@sqb/builder@6.11.2(supports-color@8.1.1))(reflect-metadata@0.2.2)(supports-color@8.1.1))(@sqb/sqlite-dialect@6.11.2(@sqb/builder@6.11.2(supports-color@8.1.1)))
       '@syncbridge/common':
-        specifier: ^2.46.1
-        version: 2.46.1(@opra/common@1.33.0)
+        specifier: ^2.47.0
+        version: 2.47.0(@opra/common@1.33.0)
       ansi-colors:
         specifier: '>=4.1.3 <5'
         version: 4.1.3
@@ -527,8 +527,8 @@ importers:
         specifier: workspace:^
         version: link:../builtins
       '@syncbridge/testing':
-        specifier: ^2.10.0
-        version: 2.10.0(@syncbridge/common@2.46.1(@opra/common@1.33.0))
+        specifier: ^2.11.0
+        version: 2.11.0(@syncbridge/common@2.47.0(@opra/common@1.33.0))
       expect:
         specifier: ^30.5.2
         version: 30.5.2
@@ -1633,8 +1633,8 @@ packages:
   '@swc/types@0.1.28':
     resolution: {integrity: sha512-V6Mnml8v09QALx6K0elJ7o9K/MkVDtW3t6L+7Ou/JcWtb3xwId2AH4FeOceySd2JaO87IMw4+6vSZxLm34LPbw==}
 
-  '@syncbridge/common@2.46.1':
-    resolution: {integrity: sha512-QbDWoce3tFO/1Yme3th0hRVWsBXiC74wNhzV4DhAHEa1ufpEbccC4K+2yp9n/jZS1dAEHyzKZBt1coE+vKUE8w==}
+  '@syncbridge/common@2.47.0':
+    resolution: {integrity: sha512-1qR+IaITtA/0JAiJ91P3dZSXln3uzUZvc0rjMogEzQYIJeNuIyUgas0pL7Zduo5kcZFKqk0mPzDCBMeg35blOQ==}
     engines: {node: '>=22.12.0'}
     peerDependencies:
       '@opra/common': '>=1.17.1 <2'
@@ -1662,11 +1662,11 @@ packages:
     peerDependencies:
       '@syncbridge/common': ^2.46.1
 
-  '@syncbridge/testing@2.10.0':
-    resolution: {integrity: sha512-JMDyjmX2AI4d9OPclW8uKykzmmaRkVUnZ7rQ/xHhhiFhNU8KVBUFizZg8qg4r4Y7CrT7R0c1qZOPnVs7Mepoiw==}
+  '@syncbridge/testing@2.11.0':
+    resolution: {integrity: sha512-wa9kL1HJ53h7aidlYTOXFIr0alZcrfx6k/ZY74N2BHs4eTCzl7WU5kAL+1dhWiP1uBIUHcdX+FQzPNIj4P2GiA==}
     engines: {node: '>=22.12.0'}
     peerDependencies:
-      '@syncbridge/common': ^2.42.0
+      '@syncbridge/common': ^2.47.0
 
   '@tediousjs/connection-string@1.1.3':
     resolution: {integrity: sha512-9ZCb//U/Ua1XCDRPyeGPUXG5HGHpoq/6QxPv79q17ntBD5YeEGBQ0q2WlAfr9YvYOkcMRAXFUNY/qfJ6dheWDg==}
@@ -2481,22 +2481,22 @@ packages:
     resolution: {integrity: sha512-T2UbfbBEF32wiepXIsMlTW9+dDYC6wMh/t/vYA4tuOMKqWz/n3vr1NFSxQiyP+zk2mXsoMA/i/7qV6LKut1t1A==}
     engines: {node: '>= 0.4'}
 
-  hl7v2-dictionary@2.4.6:
-    resolution: {integrity: sha512-UHSIm3vSQ7hH6VDtDCYb3Pl61yW3v+mZ/gTE7bKdPwJlAsquq6KB4taNoybQXEGCECQ7q3Qhm/1SEQI5DwxvxQ==}
+  hl7v2-dictionary@2.4.7:
+    resolution: {integrity: sha512-Y6il+8x/JEnGXDcU7ka1xWN4LH64Ckilof+aTr3LNCw30qr9uBJWQqkjH+g0asgJAlTGM2HVEp7di4EhBXWL0g==}
     engines: {node: '>=22.0'}
 
-  hl7v2-net@2.4.6:
-    resolution: {integrity: sha512-hiX8F6gDy5CxvPL6iL3Ni4slHUHOdYHqBhk3F3d0SnhHcYRG/kwjQM4Q6y4IEtRP6XyIBl71I6r6GIyFrxG2PA==}
+  hl7v2-net@2.4.7:
+    resolution: {integrity: sha512-yfxNTYOTglXaeLcE+ZlTwqFsOhgqMk/F0ESjlZmdFh9qe+JmyUp8PHu5mcVrRzzJk6KUElY8EzLMNnCSnWkQoA==}
     engines: {node: '>=22.0'}
     peerDependencies:
-      hl7v2: ^2.4.6
-      hl7v2-dictionary: ^2.4.6
+      hl7v2: ^2.4.7
+      hl7v2-dictionary: ^2.4.7
 
-  hl7v2@2.4.6:
-    resolution: {integrity: sha512-7hzla/Tfsm4FHsbmSX66ygQRR0kGPW+0YdcbBTRbBnFzGQ5bPP1LpnZxFaxPG4rfwcDvfXGsU0mbolpIV2hZRg==}
+  hl7v2@2.4.7:
+    resolution: {integrity: sha512-cea4PIBLBKVktFEZHelveSrA8OkjWk9LyJ6NsJ4hhuEFeGZ9SLPiypvX9TXoX35td77bZ+dH/CVa+EXnGpvA8w==}
     engines: {node: '>=22.0'}
     peerDependencies:
-      hl7v2-dictionary: ^2.4.6
+      hl7v2-dictionary: ^2.4.7
 
   hookified@1.15.1:
     resolution: {integrity: sha512-MvG/clsADq1GPM2KGo2nyfaWVyn9naPiXrqIe4jYjXNZQt238kWyOGrsyc/DmRAQ+Re6yeo6yX/yoNCG5KAEVg==}
@@ -4573,7 +4573,7 @@ snapshots:
     dependencies:
       '@swc/counter': 0.1.3
 
-  '@syncbridge/common@2.46.1(@opra/common@1.33.0)':
+  '@syncbridge/common@2.47.0(@opra/common@1.33.0)':
     dependencies:
       '@jsopen/objects': 2.3.4
       '@opra/common': 1.33.0
@@ -4586,28 +4586,28 @@ snapshots:
       tslib: 2.9.1
       valgen: 7.0.18
 
-  '@syncbridge/plugin-api@2.6.3(@syncbridge/common@2.46.1(@opra/common@1.33.0))':
+  '@syncbridge/plugin-api@2.6.3(@syncbridge/common@2.47.0(@opra/common@1.33.0))':
     dependencies:
-      '@syncbridge/common': 2.46.1(@opra/common@1.33.0)
+      '@syncbridge/common': 2.47.0(@opra/common@1.33.0)
       reflect-metadata: 0.2.2
       ts-gems: 4.0.6
 
   '@syncbridge/pnpm-config@1.0.1': {}
 
-  '@syncbridge/runtime@2.16.0(@syncbridge/common@2.46.1(@opra/common@1.33.0))':
+  '@syncbridge/runtime@2.16.0(@syncbridge/common@2.47.0(@opra/common@1.33.0))':
     dependencies:
       '@jsopen/objects': 2.3.4
-      '@syncbridge/common': 2.46.1(@opra/common@1.33.0)
+      '@syncbridge/common': 2.47.0(@opra/common@1.33.0)
       adm-zip: 0.6.1
       jsonc-parser: 3.3.1
       semver: 7.8.6
 
-  '@syncbridge/syncbuild@2.24.1(@syncbridge/common@2.46.1(@opra/common@1.33.0))(supports-color@8.1.1)':
+  '@syncbridge/syncbuild@2.24.1(@syncbridge/common@2.47.0(@opra/common@1.33.0))(supports-color@8.1.1)':
     dependencies:
       '@jsopen/objects': 2.3.4
-      '@syncbridge/common': 2.46.1(@opra/common@1.33.0)
+      '@syncbridge/common': 2.47.0(@opra/common@1.33.0)
       '@syncbridge/pnpm-config': 1.0.1
-      '@syncbridge/runtime': 2.16.0(@syncbridge/common@2.46.1(@opra/common@1.33.0))
+      '@syncbridge/runtime': 2.16.0(@syncbridge/common@2.47.0(@opra/common@1.33.0))
       adm-zip: 0.6.1
       ansi-colors: 4.1.3
       commander: 15.1.0
@@ -4625,9 +4625,9 @@ snapshots:
     transitivePeerDependencies:
       - supports-color
 
-  '@syncbridge/testing@2.10.0(@syncbridge/common@2.46.1(@opra/common@1.33.0))':
+  '@syncbridge/testing@2.11.0(@syncbridge/common@2.47.0(@opra/common@1.33.0))':
     dependencies:
-      '@syncbridge/common': 2.46.1(@opra/common@1.33.0)
+      '@syncbridge/common': 2.47.0(@opra/common@1.33.0)
       caller-callsite: 6.0.0
       reflect-metadata: 0.2.2
       ts-gems: 4.0.6
@@ -5389,17 +5389,17 @@ snapshots:
     dependencies:
       function-bind: 1.1.2
 
-  hl7v2-dictionary@2.4.6:
+  hl7v2-dictionary@2.4.7:
     dependencies:
       '@jsopen/objects': 2.3.4
       ts-gems: 4.0.6
       tslib: 2.9.1
 
-  hl7v2-net@2.4.6(hl7v2-dictionary@2.4.6)(hl7v2@2.4.6(hl7v2-dictionary@2.4.6)):
+  hl7v2-net@2.4.7(hl7v2-dictionary@2.4.7)(hl7v2@2.4.7(hl7v2-dictionary@2.4.7)):
     dependencies:
       backoff: 2.5.0
-      hl7v2: 2.4.6(hl7v2-dictionary@2.4.6)
-      hl7v2-dictionary: 2.4.6
+      hl7v2: 2.4.7(hl7v2-dictionary@2.4.7)
+      hl7v2-dictionary: 2.4.7
       node-events-async: 2.0.1
       reconnect-core: 1.3.0
       socks: 2.8.11
@@ -5407,10 +5407,10 @@ snapshots:
       tslib: 2.9.1
       uid: 2.0.2
 
-  hl7v2@2.4.6(hl7v2-dictionary@2.4.6):
+  hl7v2@2.4.7(hl7v2-dictionary@2.4.7):
     dependencies:
       any-ascii: 0.3.3
-      hl7v2-dictionary: 2.4.6
+      hl7v2-dictionary: 2.4.7
       iconv-lite: 0.7.3
       is-typedarray: 1.0.0
       tslib: 2.9.1

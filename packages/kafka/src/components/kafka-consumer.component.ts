@@ -101,7 +101,7 @@ export class KafkaConsumerComponent<
         this.setStatus(ServiceStatus.unhealthy, err.message);
       });
     });
-    await this._configureConsumer();
+    await this._createConsumer();
   }
 
   protected async _start(abortSignal: AbortSignal): Promise<void> {
@@ -115,14 +115,17 @@ export class KafkaConsumerComponent<
       },
     });
     /* Closed as it stopped, it never opens again */
-    if (this._closed || !this.consumer) await this._configureConsumer();
+    if (this._closed || !this.consumer) await this._createConsumer();
+    if (!this.consumer) return;
     await this._startConsumer();
   }
 
   protected async _stop(): Promise<void> {
     this._stopping = true;
     this._closed = true;
-    await this.stream?.close().catch(noOp);
+    const stream = this.stream;
+    this.stream = undefined as any;
+    await stream?.close().catch(noOp);
     await this.consumer?.close();
     return super._stop();
   }
@@ -130,6 +133,17 @@ export class KafkaConsumerComponent<
   protected async _terminate(): Promise<void> {
     this._stopping = true;
     await this.consumer?.close(true).catch(noOp);
+  }
+
+  /** Its client; none, and unhealthy telling why, of settings it refuses */
+  protected async _createConsumer(): Promise<void> {
+    this.consumer = undefined as any;
+    try {
+      await this._configureConsumer();
+    } catch (err: any) {
+      this.logger?.error(err);
+      this.setStatus(ServiceStatus.unhealthy, err.message);
+    }
   }
 
   /** A client of the current values, for the next start */

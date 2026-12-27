@@ -91,6 +91,7 @@ describe('Kafka network permission', () => {
     const calls = fake(app);
     const { consumer } = app.consumer;
     await app.start();
+    await env.update(app, profile('seed-3'));
     await env.update(app, profile('seed-2'));
     expect(told(network.waiting)).toEqual(['seed-2:9092', 'seed-2:9092']);
     network.allow();
@@ -112,6 +113,18 @@ describe('Kafka network permission', () => {
     await app.stop();
     expect(app.consumer.status).toBe('stopped');
     expect(app.producer.status).toBe('stopped');
+  });
+
+  it('should be unhealthy alone of settings its client refuses, until they change', async () => {
+    const refused = profile('127.0.0.1:1');
+    refused.components.consumer.values.groupId = 'my group';
+    const app = await env.create(OrdersApp, refused);
+    await app.start();
+    expect(app.consumer.status).toBe('unhealthy');
+    expect(app.consumer.statusMessage).toMatch(/groupId/);
+    expect(app.stopped).toBe(false);
+    await env.update(app, profile('127.0.0.1:1'));
+    expect(app.consumer.consumer.closed).toBe(false);
   });
 
   it('should start again with a client that is open', async () => {

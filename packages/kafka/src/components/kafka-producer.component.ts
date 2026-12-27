@@ -96,7 +96,7 @@ export class KafkaProducerComponent<
         this.setStatus(ServiceStatus.unhealthy, err.message);
       });
     });
-    await this._configureProducer();
+    await this._createProducer();
   }
 
   protected async _start(abortSignal: AbortSignal): Promise<void> {
@@ -110,7 +110,8 @@ export class KafkaProducerComponent<
       },
     });
     /* Closed as it stopped, it never opens again */
-    if (this._closed || !this.producer) await this._configureProducer();
+    if (this._closed || !this.producer) await this._createProducer();
+    if (!this.producer) return;
     await this._startProducer();
   }
 
@@ -124,6 +125,17 @@ export class KafkaProducerComponent<
   protected async _terminate(): Promise<void> {
     this._stopping = true;
     await this.producer?.close(true).catch(noOp);
+  }
+
+  /** Its client; none, and unhealthy telling why, of settings it refuses */
+  protected async _createProducer(): Promise<void> {
+    this.producer = undefined as any;
+    try {
+      await this._configureProducer();
+    } catch (err: any) {
+      this.logger?.error(err);
+      this.setStatus(ServiceStatus.unhealthy, err.message);
+    }
   }
 
   /** A client of the current values, for the next start */

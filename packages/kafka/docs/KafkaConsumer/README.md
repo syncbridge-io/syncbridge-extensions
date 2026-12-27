@@ -10,8 +10,8 @@ settings work.
 
 All connection settings can change while the component runs. The component
 then closes its client and creates a new one; if it was running, it starts
-again, with the status `starting` while it does. A component that is
-stopped stays stopped.
+again. A component that is stopped stays stopped, and takes the new
+settings at its next start.
 
 ## Events
 
@@ -82,6 +82,19 @@ export class MyApp extends AppBase {
   component runs (`Kafka broker disconnected unexpectedly`).
 - Stopped: the stream and the client are closed. A disconnect while stopping is
   expected and does not make the component unhealthy.
+
+## Network permission
+
+SyncBridge can hold a worker's network to rules an admin gives. There this
+component asks for its `brokers` as it starts, with its reason. Until an
+admin allows it, it opens nothing and is `unhealthy` with the message
+`Waiting for permission: ...`, while the rest of the app runs; allowed, it
+goes on by itself. Refused, it stays `unhealthy` until its settings change
+or the worker restarts. Where the network is not held, nothing is asked.
+
+Allowed, it reads from them which brokers the cluster has, and asks for
+those as well: the messages go through them. A broker added later is not
+asked for before the component starts again.
 
 ## Example
 

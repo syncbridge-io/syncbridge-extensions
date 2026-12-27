@@ -91,6 +91,19 @@ The records have `details` set to `peerAddress`.
 - `stopped`: the local connection is closed, the tunnel is stopped, then
   the local server.
 
+## Network permission
+
+SyncBridge can hold a worker's network to rules an admin gives. There this
+component asks for `a.pinggy.io`, port 443, as it starts, with its reason.
+Until an admin allows it, it opens nothing and is `unhealthy` with the
+message `Waiting for permission: ...`, while the rest of the app runs;
+allowed, it goes on by itself. Refused, it stays `unhealthy` until its
+settings change or the worker restarts. Where the network is not held,
+nothing is asked.
+
+If the tunnel does not open although it was allowed, the request that
+follows shows the address that was refused: allow that one too.
+
 ## Example
 
 ```ts

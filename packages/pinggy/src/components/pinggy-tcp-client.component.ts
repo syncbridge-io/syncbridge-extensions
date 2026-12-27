@@ -9,6 +9,9 @@ import colors from 'ansi-colors';
 import { noOp } from '../constants.js';
 import { PinggyTcpClientVariables } from './pinggy-tcp-client.variables.js';
 
+/* Where the SDK opens its tunnels: read from its library, it tells it nowhere */
+const TUNNEL_SERVER = { host: 'a.pinggy.io', port: 443 };
+
 @Component({
   displayName: 'Pinggy Tcp Tunnel Client',
   description:
@@ -60,6 +63,13 @@ export class PinggyTcpClientComponent<
     await super._start(abortSignal);
     this._stopping = false;
     this._tunnelUp = false;
+    await this.requestNetwork({
+      connect: TUNNEL_SERVER,
+      reason: {
+        en: 'The Pinggy service its tunnel goes through',
+        tr: 'Tünelinin geçtiği Pinggy servisi',
+      },
+    });
     if (this._server) {
       this._server.close();
     }

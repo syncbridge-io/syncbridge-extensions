@@ -63,6 +63,13 @@ export class RedisStandaloneComponent<
   protected async _start(abortSignal: AbortSignal): Promise<void> {
     await super._start(abortSignal);
     this._stopping = false;
+    await this.requestNetwork({
+      connect: { host: this.values.host, port: this.values.port },
+      reason: {
+        en: 'The Redis server it uses',
+        tr: 'Kullandığı Redis sunucusu',
+      },
+    });
     await new Promise<void>((resolve, reject) => {
       if (this._client.status === 'ready') return resolve();
       const onError = (err: any) => {

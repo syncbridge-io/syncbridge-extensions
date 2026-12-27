@@ -91,6 +91,21 @@ export class RecordsApp extends AppBase {
   query made after that, with a client taken before the stop, fails with
   `Pool is closed`: the pool is not opened again.
 
+## Network permission
+
+SyncBridge can hold a worker's network to rules an admin gives. There this
+component asks for its database server as it starts, with its reason. Until
+an admin allows it, it opens nothing and is `unhealthy` with the message
+`Waiting for permission: ...`, while the rest of the app runs; allowed, it
+goes on by itself. Refused, it stays `unhealthy` until its settings change
+or the worker restarts. Where the network is not held, nothing is asked.
+
+The address is read from `host` and `port` as the driver does, its default
+port included. SQLite asks for nothing, nor does a PostgreSQL Unix socket.
+For a named SQL Server instance (`server\instance`) it asks for the SQL
+Server Browser (UDP 1434) alone: the instance's own port is not known, so
+allow it by hand.
+
 ## Example
 
 ```ts

@@ -15,6 +15,7 @@ import {
 } from '@syncbridge/common';
 import colors from 'ansi-colors';
 import { noOp } from '../constants.js';
+import { databaseServers } from '../utils/database-servers.js';
 import { SqbClientDashboard } from './sqb-client.dashboard.js';
 import {
   SqbClientPoolVariables,
@@ -193,6 +194,10 @@ export class SqbClientComponent<
 
   protected async _start(abortSignal: AbortSignal): Promise<void> {
     await super._start(abortSignal);
+    await this.requestNetwork({
+      connect: databaseServers(this.values),
+      reason: { en: 'The database it uses', tr: 'Kullandığı veritabanı' },
+    });
     // The values are the client's: it is built again to take them
     await this.client?.close().catch(noOp);
     await this._createClient();

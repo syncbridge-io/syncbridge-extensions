@@ -89,6 +89,22 @@ export class RecordsApp extends AppBase {
   Durdurmadan önce alınmış bir istemciyle sonradan yapılan sorgu
   `Pool is closed` hatasıyla düşer; havuz yeniden açılmaz.
 
+## Ağ izni
+
+SyncBridge bir worker'ın ağını yöneticinin verdiği kurallarla
+sınırlayabilir. Böyle bir worker'da bu bileşen başlarken veritabanı sunucusu
+için, nedenini de yazarak izin ister. Yönetici izin verene kadar hiçbir şey
+açmaz. Durumu `unhealthy`, mesajı `Waiting for permission: ...` olur;
+uygulamanın geri kalanı çalışır. İzin verilince kendiliğinden devam eder.
+Reddedilirse ayarları değişene ya da worker yeniden başlayana kadar
+`unhealthy` kalır. Ağ sınırlanmıyorsa hiçbir şey sorulmaz.
+
+Adres, sürücünün yaptığı gibi `host` ve `port` ayarlarından okunur; port
+boşsa sürücünün varsayılanı alınır. SQLite için ve PostgreSQL'in Unix soketi
+için izin istenmez. Adlandırılmış bir SQL Server örneğinde
+(`server\instance`) yalnızca SQL Server Browser (UDP 1434) için izin
+istenir: örneğin kendi portu bilinmez, ona elle izin verin.
+
 ## Örnek
 
 ```ts

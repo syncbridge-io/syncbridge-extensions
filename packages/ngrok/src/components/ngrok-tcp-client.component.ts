@@ -10,6 +10,9 @@ import { splitString } from 'fast-tokenizer';
 import { noOp } from '../constants.js';
 import { NgrokTcpClientVariables } from './ngrok-tcp-client.variables.js';
 
+/* Where the SDK opens its tunnels: read from its library, it tells it nowhere */
+const TUNNEL_SERVER = { host: 'connect.ngrok-agent.com', port: 443 };
+
 @Component({
   displayName: 'Ngrok TCP Client Tunnel',
   description: 'Tcp client tunnel for Ngrok (https://ngrok.com)',
@@ -57,6 +60,13 @@ export class NgrokTcpClientComponent<
     await super._start(abortSignal);
     this._stopping = false;
     this._tunnelUp = false;
+    await this.requestNetwork({
+      connect: TUNNEL_SERVER,
+      reason: {
+        en: 'The ngrok service its tunnel goes through',
+        tr: 'Tünelinin geçtiği ngrok servisi',
+      },
+    });
     if (this._server) {
       this._server.close();
     }

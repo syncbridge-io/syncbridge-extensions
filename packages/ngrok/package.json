@@ -46,6 +46,7 @@
   },
   "devDependencies": {
     "@syncbridge/builtins": "workspace:^",
+    "@syncbridge/testing": "^2.11.0",
     "expect": "^30.5.2"
   }
 }

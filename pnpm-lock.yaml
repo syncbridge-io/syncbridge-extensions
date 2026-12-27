@@ -362,6 +362,9 @@ importers:
       '@syncbridge/builtins':
         specifier: workspace:^
         version: link:../builtins
+      '@syncbridge/testing':
+        specifier: ^2.11.0
+        version: 2.11.0(@syncbridge/common@2.47.0(@opra/common@1.33.0))
       expect:
         specifier: ^30.5.2
         version: 30.5.2
@@ -409,6 +412,9 @@ importers:
       '@syncbridge/builtins':
         specifier: workspace:^
         version: link:../builtins
+      '@syncbridge/testing':
+        specifier: ^2.11.0
+        version: 2.11.0(@syncbridge/common@2.47.0(@opra/common@1.33.0))
       expect:
         specifier: ^30.5.2
         version: 30.5.2

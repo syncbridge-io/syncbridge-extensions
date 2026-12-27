@@ -81,6 +81,20 @@ The records have `details` set to the tunnel's public address.
   component is `started`.
 - `stopped`: the tunnel is closed, then the local server.
 
+## Network permission
+
+SyncBridge can hold a worker's network to rules an admin gives. There this
+component asks for `connect.ngrok-agent.com`, port 443, as it starts, with
+its reason. Until an admin allows it, it opens nothing and is `unhealthy`
+with the message `Waiting for permission: ...`, while the rest of the app
+runs; allowed, it goes on by itself. Refused, it stays `unhealthy` until its
+settings change or the worker restarts. Where the network is not held,
+nothing is asked.
+
+The addresses behind that name change, so one a rule does not have yet may
+be refused. If the tunnel does not open although it was allowed, allow TCP
+443 to any address.
+
 ## Example
 
 ```ts

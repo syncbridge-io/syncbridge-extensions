@@ -80,14 +80,15 @@ export class RedisSentinelComponent<
         tr: "Redis'in yerini söyleyen Sentinel sunucuları",
       },
     });
+    const servers = await this._findServers();
+    if (abortSignal.aborted) return;
     await this.requestNetwork({
-      connect: await this._findServers(),
+      connect: servers,
       reason: {
         en: 'The Redis servers its Sentinels tell of',
         tr: "Sentinel'lerin bildirdiği Redis sunucuları",
       },
     });
-    if (abortSignal.aborted) return;
     await new Promise<void>((resolve, reject) => {
       this._client.connect(err => {
         if (err) {

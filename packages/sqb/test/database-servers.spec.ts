@@ -1,4 +1,5 @@
 import { expect } from 'expect';
+import { getConnectionConfig } from 'postgrejs';
 import { databaseServers } from '../src/utils/database-servers.js';
 
 describe('databaseServers', () => {
@@ -40,8 +41,25 @@ describe('databaseServers', () => {
   });
 
   it('should tell every server of a PostgreSQL list', () => {
-    expect(of('postgres', 'a:5433,b', 5440)).toEqual(['a:5433', 'b:5440']);
     expect(of('postgres', '[::1]:5433')).toEqual(['::1:5433']);
+  });
+
+  it("should tell the servers of PostgreSQL's driver itself", () => {
+    for (const [host, port] of [
+      ['a:5433,b', 5440],
+      ['a:5433,b', undefined],
+      ['a,b:5433', 5440],
+      ['a,b', undefined],
+      ['postgres://app:pass@a:5433,b/shop', 5440],
+      ['db', 5440],
+      ['db:5433', 5440],
+    ] as [string, number | undefined][]) {
+      const config = getConnectionConfig({ host, port });
+      const servers = config.hosts ?? [config];
+      expect(of('postgres', host, port)).toEqual(
+        servers.map(s => `${s.host}:${s.port ?? 5432}`),
+      );
+    }
   });
 
   it("should tell a named instance's browser: its own port is not known", () => {

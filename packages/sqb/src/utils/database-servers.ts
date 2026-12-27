@@ -25,12 +25,15 @@ export function databaseServers(
   if (dialect === 'postgres' || dialect === 'oracle') {
     /* Oracle's address is in its host alone */
     if (!host && dialect === 'oracle') return [];
-    return addressesOf(host || '127.0.0.1').map(address => ({
+    const addresses = addressesOf(host || '127.0.0.1');
+    /* PostgreSQL's driver gives the first one's port to those without */
+    const shared =
+      dialect === 'postgres'
+        ? addresses[0]?.port || port
+        : port || addresses[0]?.port;
+    return addresses.map(address => ({
       host: address.host,
-      port:
-        (dialect === 'postgres'
-          ? address.port || port
-          : port || address.port) || defaultPort,
+      port: (dialect === 'postgres' && address.port) || shared || defaultPort,
     }));
   }
   /* A named instance: SQL Server Browser is asked for its port, not known here */

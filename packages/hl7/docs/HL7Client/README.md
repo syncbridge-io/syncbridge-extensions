@@ -68,6 +68,16 @@ Its `messages` dashboard shows messages a second, errors, the types received and
 - Stopped: the connection is closed. It waits up to 30 seconds for running
   handlers.
 
+## Network permission
+
+SyncBridge can hold a worker's network to rules an admin gives. There this
+component asks for its `host` and `port`, or for its proxy's when it has
+one, as it starts, with its reason. Until an admin allows it, it opens
+nothing and is `unhealthy` with the message `Waiting for permission: ...`,
+while the rest of the app runs; allowed, it goes on by itself. Refused, it
+stays `unhealthy` until its settings change or the worker restarts. Where
+the network is not held, nothing is asked.
+
 ## Example
 
 ```ts

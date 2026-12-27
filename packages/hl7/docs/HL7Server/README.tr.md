@@ -82,6 +82,16 @@ mesajlar. Bkz. [HL7Endpoint](../HL7Endpoint/README.md#pano).
 - Stopped: sunucu kapalıdır. Çalışan işleyiciler için en fazla 30 saniye
   bekler.
 
+## Ağ izni
+
+SyncBridge bir worker'ın ağını yöneticinin verdiği kurallarla
+sınırlayabilir. Böyle bir worker'da bu bileşen başlarken dinlediği `port`
+için, nedenini de yazarak izin ister. Yönetici izin verene kadar hiçbir şey
+açmaz. Durumu `unhealthy`, mesajı `Waiting for permission: ...` olur;
+uygulamanın geri kalanı çalışır. İzin verilince kendiliğinden devam eder.
+Reddedilirse ayarları değişene ya da worker yeniden başlayana kadar
+`unhealthy` kalır. Ağ sınırlanmıyorsa hiçbir şey sorulmaz.
+
 ## Örnek
 
 ```ts

@@ -94,6 +94,16 @@ Starting does not wait for the connection: it returns at once, and the
 component is `unhealthy` while it connects or retries. An app that needs
 the connection waits for `connect` or for `status-change`.
 
+## Network permission
+
+SyncBridge can hold a worker's network to rules an admin gives. There this
+component asks for its `host` and `port`, or for its proxy's when it has
+one, as it starts, with its reason. Until an admin allows it, it opens
+nothing and is `unhealthy` with the message `Waiting for permission: ...`,
+while the rest of the app runs; allowed, it goes on by itself. Refused, it
+stays `unhealthy` until its settings change or the worker restarts. Where
+the network is not held, nothing is asked.
+
 ## Example
 
 ```ts

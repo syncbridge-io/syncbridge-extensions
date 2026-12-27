@@ -76,6 +76,19 @@ ve gönderilen baytları ve saniyedeki baytların grafiğini gösterir; bkz.
 | `unhealthy` | Soket bir hata bildirdi; mesaj hatanın metnidir.                                         |
 | `stopped`   | Durdurulduktan sonra. Soket kapanmıştır.                                                 |
 
+## Ağ izni
+
+SyncBridge bir worker'ın ağını yöneticinin verdiği kurallarla
+sınırlayabilir. Böyle bir worker'da bu bileşen başlarken `host` ve `port`
+(UDP) için, nedenini de yazarak izin ister. Yönetici izin verene kadar
+hiçbir şey açmaz. Durumu `unhealthy`, mesajı `Waiting for permission: ...`
+olur; uygulamanın geri kalanı çalışır. İzin verilince kendiliğinden devam
+eder. Reddedilirse ayarları değişene ya da worker yeniden başlayana kadar
+`unhealthy` kalır. Ağ sınırlanmıyorsa hiçbir şey sorulmaz.
+
+`port` boşsa izin istemez: kime göndereceğini `write()` çağrısından öğrenir.
+Bu adresler için uygulama `requestNetwork()` ile kendisi izin ister.
+
 ## Örnek
 
 ```ts

@@ -74,6 +74,19 @@ Its `connection` dashboard shows `Listening on port <port>` once the socket is b
 | `unhealthy` | The socket reported an error, with the error text as message. |
 | `stopped` | After a stop. The socket is closed.     |
 
+## Network permission
+
+SyncBridge can hold a worker's network to rules an admin gives. There this
+component asks for the `port` it listens on (UDP) as it starts, with its
+reason. Until an admin allows it, it opens nothing and is `unhealthy` with
+the message `Waiting for permission: ...`, while the rest of the app runs;
+allowed, it goes on by itself. Refused, it stays `unhealthy` until its
+settings change or the worker restarts. Where the network is not held,
+nothing is asked.
+
+It asks for nothing to `write()` to: the app asks for the addresses it sends
+to itself, with `requestNetwork()`.
+
 ## Example
 
 ```ts

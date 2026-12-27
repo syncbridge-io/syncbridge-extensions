@@ -93,6 +93,17 @@ Başlatma bağlantıyı beklemez: hemen döner. Bileşen bağlanırken ya da
 yeniden denerken `unhealthy` durumundadır. Bağlantıya ihtiyacı olan bir
 uygulama `connect` ya da `status-change` olayını bekler.
 
+## Ağ izni
+
+SyncBridge bir worker'ın ağını yöneticinin verdiği kurallarla
+sınırlayabilir. Böyle bir worker'da bu bileşen başlarken `host` ve `port`
+için, proxy'si varsa proxy'nin adresi için, nedenini de yazarak izin ister.
+Yönetici izin verene kadar hiçbir şey açmaz. Durumu `unhealthy`, mesajı
+`Waiting for permission: ...` olur; uygulamanın geri kalanı çalışır. İzin
+verilince kendiliğinden devam eder. Reddedilirse ayarları değişene ya da
+worker yeniden başlayana kadar `unhealthy` kalır. Ağ sınırlanmıyorsa hiçbir
+şey sorulmaz.
+
 ## Örnek
 
 ```ts

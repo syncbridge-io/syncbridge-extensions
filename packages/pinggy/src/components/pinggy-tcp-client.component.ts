@@ -1,6 +1,7 @@
 import { Buffer } from 'node:buffer';
 import net from 'node:net';
 import { clearInterval, clearTimeout } from 'node:timers';
+import { setTimeout as delay } from 'node:timers/promises';
 import { updateErrorMessage } from '@jsopen/objects';
 import { pinggy, TunnelInstance } from '@pinggy/pinggy';
 import { IoClientBaseComponent } from '@syncbridge/builtins';
@@ -11,6 +12,8 @@ import { PinggyTcpClientVariables } from './pinggy-tcp-client.variables.js';
 
 /* Where the SDK opens its tunnels: read from its library, it tells it nowhere */
 const TUNNEL_SERVER = { host: 'a.pinggy.io', port: 443 };
+/* How long a start waits for its tunnel, in milliseconds */
+const MAX_OPEN_WAIT = 10000;
 
 @Component({
   displayName: 'Pinggy Tcp Tunnel Client',
@@ -99,7 +102,32 @@ export class PinggyTcpClientComponent<
       );
       throw error;
     });
-    this._startPinggy().catch(noOp);
+    await this._firstAttempt(this._startPinggy(), abortSignal);
+  }
+
+  /**
+   * Starting until the first attempt ends: started once the tunnel is open,
+   * unhealthy when it fails, or is not open in time: it is tried on. The wait
+   * is bounded, so it never turns into a start timeout of the worker.
+   */
+  protected async _firstAttempt(
+    attempt: Promise<void>,
+    abortSignal: AbortSignal,
+  ): Promise<void> {
+    const { startMaxWaitMs } = this._context;
+    const wait = Math.min(MAX_OPEN_WAIT, (startMaxWaitMs || Infinity) / 2);
+    const waited = new AbortController();
+    await Promise.race([
+      attempt,
+      delay(wait, undefined, {
+        signal: AbortSignal.any([abortSignal, waited.signal]),
+        ref: false,
+      }),
+    ])
+      .catch(noOp)
+      .finally(() => waited.abort());
+    if (this._tunnelUp || abortSignal.aborted) return;
+    this.setStatus(ServiceStatus.unhealthy, 'The tunnel is not open yet');
   }
 
   protected async _stop(): Promise<void> {

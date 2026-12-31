@@ -78,10 +78,14 @@ The records have `details` set to `peerAddress`.
 
 ## Status
 
-- Starting: `start()` returns once the local server listens; it does not wait
-  for the tunnel. If the local server cannot listen (the `localPort` is
-  taken), the start fails with `Can't create local listener. <reason>`.
+- `starting`: the local server listens and the tunnel is being opened.
+  `start()` waits for the first attempt to end, 10 seconds at most (or half
+  of the worker's start timeout, when that is shorter). If the local server
+  cannot listen (the `localPort` is taken), the start fails with
+  `Can't create local listener. <reason>`.
 - `started`: the tunnel is open. The component emits `connect` once.
+- `unhealthy` with `The tunnel is not open yet`: Pinggy did not answer in that
+  time. The attempt goes on, and the component is `started` when it succeeds.
 - `unhealthy` with `Can't create tunnel. <reason>`: Pinggy refused the tunnel
   (for example a wrong token) or is unreachable. The component writes the
   error to its log and tries again every 5 seconds, until it is stopped. It

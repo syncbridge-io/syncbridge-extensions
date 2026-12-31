@@ -1,7 +1,19 @@
 # Changelog
 
 
-<!-- rman:documented-up-to 34c39ce223c7e1af0ccdbec4444711d6fc0d7926 -->
+<!-- rman:documented-up-to 78b03e663699a9bcaa86aa4ebae6dd43d656c81b -->
+
+## @syncbridge/kafka@2.6.0 (2026-12-31)
+
+### ✨ Features
+
+- **kafka:** ask for the network permission a component needs as it starts (9289e79)
+
+### 🐛 Bug Fixes
+
+- **kafka:** be unhealthy alone of settings the client refuses, and close a stream once (67af0ad)
+
+---
 
 ## @syncbridge/kafka@2.5.0 (2026-12-25)
 

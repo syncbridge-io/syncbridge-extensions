@@ -37,6 +37,8 @@ export class NgrokTcpClientComponent<
   protected _reconnectTimer?: NodeJS.Timeout;
   /** Whether the tunnel is open: started and connected are told once */
   protected _tunnelUp = false;
+  /** The attempt whose tunnel is wanted: a stop or a later one ends it */
+  protected _attempt = 0;
 
   @Component.UseVariables()
   declare values: NgrokTcpClientVariables;
@@ -63,6 +65,7 @@ export class NgrokTcpClientComponent<
     await super._start(abortSignal);
     this._stopping = false;
     this._tunnelUp = false;
+    const run = ++this._attempt;
     await this.requestNetwork({
       connect: TUNNEL_SERVER,
       reason: {
@@ -82,7 +85,7 @@ export class NgrokTcpClientComponent<
       this._socket = undefined;
     };
 
-    this._server = await createServer(this.values.localPort, socket => {
+    const server = await createServer(this.values.localPort, socket => {
       // The last connected socket is ngrok agent, we will use it to read and write operations
       if (this._socket) {
         this._socket.off('data', onSocketData);
@@ -98,7 +101,13 @@ export class NgrokTcpClientComponent<
       );
       throw error;
     });
-    await this._firstAttempt(this._startNgrok(abortSignal), abortSignal);
+    // Stopped, or started anew, as it began to listen
+    if (run !== this._attempt) {
+      server.close();
+      return;
+    }
+    this._server = server;
+    await this._firstAttempt(this._startNgrok(), abortSignal);
   }
 
   /**
@@ -110,6 +119,7 @@ export class NgrokTcpClientComponent<
     attempt: Promise<void>,
     abortSignal: AbortSignal,
   ): Promise<void> {
+    const current = this._attempt;
     const { startMaxWaitMs } = this._context;
     const wait = Math.min(MAX_OPEN_WAIT, (startMaxWaitMs || Infinity) / 2);
     const waited = new AbortController();
@@ -123,11 +133,13 @@ export class NgrokTcpClientComponent<
       .catch(noOp)
       .finally(() => waited.abort());
     if (this._tunnelUp || abortSignal.aborted) return;
+    if (current !== this._attempt) return;
     this.setStatus(ServiceStatus.unhealthy, 'The tunnel is not open yet');
   }
 
   protected async _stop(): Promise<void> {
     this._stopping = true;
+    this._attempt++;
     this._tunnelUp = false;
     clearTimeout(this._reconnectTimer);
     if (this._ngrokListener) {
@@ -162,7 +174,8 @@ export class NgrokTcpClientComponent<
     this.emit('connect');
   }
 
-  protected async _startNgrok(abortSignal: AbortSignal) {
+  protected async _startNgrok() {
+    const attempt = ++this._attempt;
     this.logger?.trace('Starting Ngrok tunnel');
     clearTimeout(this._reconnectTimer);
     /** Close previous tunnels */
@@ -174,6 +187,8 @@ export class NgrokTcpClientComponent<
     let tries = -1;
     /*  */
     const _ngrokStatusChange = (status: string) => {
+      // Of a former tunnel, once another is wanted
+      if (attempt !== this._attempt && !this._stopping) return;
       if (status === 'closed') {
         this._tunnelUp = false;
         if (this._stopping) this.emit('disconnect');
@@ -184,7 +199,7 @@ export class NgrokTcpClientComponent<
         }
         return;
       }
-      if (status === 'connected') {
+      if (status === 'connected' && !this._stopping) {
         tries = -1;
         if (this._ngrokListener) {
           this.logger?.info(
@@ -218,8 +233,8 @@ export class NgrokTcpClientComponent<
         onStatusChange: _ngrokStatusChange,
         onLogEvent: _ngrokLogEvent,
       });
-      // Stopped while the tunnel was being opened: nothing would close it
-      if (this._stopping || abortSignal?.aborted) {
+      // Stopped or changed while it was being opened: nothing would close it
+      if (attempt !== this._attempt) {
         await listener.close().catch(noOp);
         return;
       }
@@ -229,7 +244,7 @@ export class NgrokTcpClientComponent<
         `Ngrok tunnel connected: ${colors.blueBright(this._ngrokListener.url()!)}`,
       );
     } catch (err: any) {
-      if (this._stopping || abortSignal?.aborted) return;
+      if (attempt !== this._attempt) return;
       tries++;
       this.logger?.error(
         `Can't create Ngrok tunnel. ${err?.message}\n` +
@@ -240,7 +255,7 @@ export class NgrokTcpClientComponent<
         `Can't create Ngrok tunnel. ${err?.message}`,
       );
       this._reconnectTimer = setTimeout(() => {
-        this._startNgrok(abortSignal).catch(noOp);
+        this._startNgrok().catch(noOp);
       }, 5000);
       return;
     }

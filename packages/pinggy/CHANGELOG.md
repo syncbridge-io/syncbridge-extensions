@@ -1,7 +1,20 @@
 # Changelog
 
 
-<!-- rman:documented-up-to 692aadf9f7e2433b378dca4bf842f56658f576ff -->
+<!-- rman:documented-up-to 78b03e663699a9bcaa86aa4ebae6dd43d656c81b -->
+
+## @syncbridge/pinggy@2.5.0 (2026-12-31)
+
+### ✨ Features
+
+- **pinggy:** ask for the network permission a component needs as it starts (7a1bd81)
+
+### 🐛 Bug Fixes
+
+- **pinggy:** be started once the tunnel is open, not before (08fe55f)
+- **pinggy:** close the tunnel of former settings when they change as it opens (ad339fb)
+
+---
 
 ## @syncbridge/pinggy@2.3.2 (2026-12-17)
 

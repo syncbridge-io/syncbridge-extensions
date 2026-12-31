@@ -93,13 +93,43 @@ describe('NgrokTcpClientComponent', () => {
   it('should not leave a tunnel open when stopped while it is being opened', async () => {
     let release!: () => void;
     fake.gate = new Promise<void>(resolve => (release = resolve));
-    await component.start();
+    const starting = component.start();
     await until(() => fake.options.length === 1, 'the tunnel request');
 
     await component.stop();
+    await starting;
     release();
     await until(() => fake.closed === 1, 'the tunnel to be closed');
     expect(component.peerAddress).toBeUndefined();
+  });
+
+  it('should not be started before its tunnel is open', async () => {
+    let release!: () => void;
+    fake.gate = new Promise<void>(resolve => (release = resolve));
+    const starting = component.start();
+    await until(() => fake.options.length === 1, 'the tunnel request');
+    await new Promise(resolve => setImmediate(resolve));
+    expect(component.status).toBe('starting');
+
+    release();
+    await starting;
+    expect(component.status).toBe('started');
+  });
+
+  it('should be unhealthy when its tunnel is not open in time, and started once it is', async () => {
+    /* It waits for half of it, so its start never times out */
+    (component as any)._context.startMaxWaitMs = 200;
+    let release!: () => void;
+    fake.gate = new Promise<void>(resolve => (release = resolve));
+    const starting = component.start();
+    await until(() => fake.options.length === 1, 'the tunnel request');
+    await starting;
+    expect(component.status).toBe('unhealthy');
+    expect(component.statusMessage).toBe('The tunnel is not open yet');
+
+    release();
+    await until(() => component.status === 'started', 'started');
+    expect(fake.options.length).toBe(1);
   });
 
   it('should try again after it fails to open a tunnel', async () => {

@@ -1,6 +1,19 @@
 # Changelog
 
-<!-- rman:documented-up-to c8020e376da63afc971de226d25833942668f005 -->
+<!-- rman:documented-up-to 78b03e663699a9bcaa86aa4ebae6dd43d656c81b -->
+
+## v2026.12.31-741 (2026-12-31)
+
+### ✨ Features
+
+- **ngrok:** ask for the network permission a component needs as it starts (5f6624a)
+
+### 🧹 Chores
+
+- @syncbridge/common 2.47.0 as the modules' peer, testing 2.11.0, and the in-range releases (010560e)
+- tests against @syncbridge/common 2.48.1, and the in-range releases (dcd7f38)
+
+---
 
 ## v2026.12.26-1627 (2026-12-26)
 

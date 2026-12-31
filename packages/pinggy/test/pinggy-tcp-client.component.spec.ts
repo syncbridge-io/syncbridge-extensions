@@ -302,4 +302,27 @@ describe('PinggyTcpClientComponent', () => {
     expect(fake.tunnels[0].stopped).toBe(1);
     expect(fake.options[1].token).toBe('token-2');
   });
+
+  it('should leave one tunnel open when its values change as it opens another', async () => {
+    await component.start();
+    let release!: () => void;
+    fake.gate = new Promise<void>(resolve => (release = resolve));
+    for (const authToken of ['token-2', 'token-3']) {
+      const asked = fake.options.length;
+      component.values.authToken = authToken;
+      component.emit('values-updated', ['authToken']);
+      await until(() => fake.options.length > asked, 'the tunnel request');
+    }
+    expect(fake.options.at(-1).token).toBe('token-3');
+    release();
+    await until(
+      () => fake.tunnels.filter(t => t.stopped).length === 2,
+      'the former two to be closed',
+    );
+    await until(() => !!component.peerAddress, 'the tunnel');
+    expect(component.status).toBe('started');
+
+    await component.stop();
+    expect(fake.tunnels.filter(t => t.stopped).length).toBe(3);
+  });
 });

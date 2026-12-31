@@ -1,7 +1,15 @@
 # Changelog
 
 
-<!-- rman:documented-up-to 34c39ce223c7e1af0ccdbec4444711d6fc0d7926 -->
+<!-- rman:documented-up-to 78b03e663699a9bcaa86aa4ebae6dd43d656c81b -->
+
+## @syncbridge/hl7@2.6.0 (2026-12-31)
+
+### ✨ Features
+
+- **hl7:** ask for the network permission a component needs as it starts (b7f6e2d)
+
+---
 
 ## @syncbridge/hl7@2.5.0 (2026-12-25)
 

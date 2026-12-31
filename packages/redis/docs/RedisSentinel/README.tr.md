@@ -57,6 +57,22 @@ ve ne sıklıkla yeniden bağlandığını gösterir; bkz.
 - Stopped: istemci `QUIT` gönderir ve tamamen kapanana kadar bekler. Bileşen yeniden
   başlatılabilir.
 
+## Ağ izni
+
+SyncBridge bir worker'ın ağını yöneticinin verdiği kurallarla
+sınırlayabilir. Böyle bir worker'da bu bileşen başlarken `sentinels`
+listesindeki sunucular için, nedenini de yazarak izin ister. Yönetici izin
+verene kadar hiçbir şey açmaz. Durumu `unhealthy`, mesajı
+`Waiting for permission: ...` olur; uygulamanın geri kalanı çalışır. İzin
+verilince kendiliğinden devam eder. Reddedilirse ayarları değişene ya da
+worker yeniden başlayana kadar `unhealthy` kalır. Ağ sınırlanmıyorsa hiçbir
+şey sorulmaz.
+
+İzin verilince Sentinel'lere grubun ana sunucusunun (master) ve kopyalarının
+(replica) yerini sorar, sonra onlar için de izin ister: herhangi biri ana
+sunucu olabilir. Sonradan eklenen bir kopya için, bileşen yeniden başlayana
+kadar izin istenmez.
+
 ## Örnek
 
 ```ts

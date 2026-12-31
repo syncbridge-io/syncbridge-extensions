@@ -55,6 +55,19 @@ Its `connection` dashboard shows whether it is connected and how often it connec
 - Stopped: the client sends `QUIT` and waits until it has ended. The component
   can be started again.
 
+## Network permission
+
+SyncBridge can hold a worker's network to rules an admin gives. There this
+component asks for its `sentinels` as it starts, with its reason. Until an
+admin allows it, it opens nothing and is `unhealthy` with the message
+`Waiting for permission: ...`, while the rest of the app runs; allowed, it
+goes on by itself. Refused, it stays `unhealthy` until its settings change
+or the worker restarts. Where the network is not held, nothing is asked.
+
+Allowed, it asks the Sentinels where the group's master and replicas are,
+and then asks for those as well: any of them may become the master. A
+replica added later is not asked for before the component starts again.
+
 ## Example
 
 ```ts

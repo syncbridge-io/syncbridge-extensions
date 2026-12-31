@@ -17,6 +17,7 @@ import {
   UseDashboard,
 } from '@syncbridge/common';
 import { noOp } from '../constants.js';
+import { brokerAddress } from '../utils/broker-address.js';
 import {
   COMMUNICATION_CHANNEL,
   messageData,
@@ -48,6 +49,8 @@ export class KafkaProducerComponent<
   HeaderValue = Buffer,
 > extends ComponentBase<TEvents> {
   protected _stopping?: boolean;
+  /* Its client is closed, or of former values */
+  protected _closed?: boolean;
   declare producer: Producer<Key, Value, HeaderKey, HeaderValue>;
 
   @Component.UseVariables()
@@ -85,20 +88,36 @@ export class KafkaProducerComponent<
     this.kafka?.link.set('unknown', 'Not connected');
     this.kafka?.errors.set(0);
     this.on('error', (error: Error) => this._countError(error));
-    this.on('values-updated', async () => {
-      await this._configureProducer();
+    this.on('values-updated', () => {
+      /* The next start makes its client of them */
+      this._closed = true;
+      return this._restart().catch(err => {
+        this.logger?.error(err);
+        this.setStatus(ServiceStatus.unhealthy, err.message);
+      });
     });
-    await this._configureProducer();
+    await this._createProducer();
   }
 
   protected async _start(abortSignal: AbortSignal): Promise<void> {
     await super._start(abortSignal);
     this._stopping = false;
+    await this.requestNetwork({
+      connect: (this.values.connection.brokers ?? []).map(brokerAddress),
+      reason: {
+        en: 'The Kafka brokers it uses',
+        tr: "Kullandığı Kafka broker'ları",
+      },
+    });
+    /* Closed as it stopped, it never opens again */
+    if (this._closed || !this.producer) await this._createProducer();
+    if (!this.producer) return;
     await this._startProducer();
   }
 
   protected async _stop(): Promise<void> {
     this._stopping = true;
+    this._closed = true;
     await this.producer?.close();
     return super._stop();
   }
@@ -108,108 +127,123 @@ export class KafkaProducerComponent<
     await this.producer?.close(true).catch(noOp);
   }
 
-  protected async _configureProducer(options?: {
-    serializers?: Partial<Serializers<any, any, any, any>>;
-  }) {
-    const isStopped = this.stopped;
-    if (!isStopped) this.setStatus(ServiceStatus.starting);
+  /** Its client; none, and unhealthy telling why, of settings it refuses */
+  protected async _createProducer(): Promise<void> {
+    this.producer = undefined as any;
     try {
-      // The old client's disconnect is expected, not a failure
-      this._stopping = true;
-      await this.producer?.close();
-      this._stopping = isStopped;
-      this.producer = new Producer({
-        ...options,
-        // Client options
-        clientId: this.values.connection.clientId || this._context.path,
-        bootstrapBrokers: this.values.connection.brokers,
-        timeout: this.values.connection.timeout * 1000,
-        retries:
-          this.values.connection.retries < 0
-            ? true
-            : this.values.connection.retries,
-        retryDelay: this.values.connection.retryDelay * 1000,
-        metadataMaxAge: this.values.connection.metadataMaxAge * 1000,
-        connectTimeout: this.values.connection.connectTimeout * 1000,
-        requestTimeout: this.values.connection.requestTimeout * 1000,
-        maxInflights: this.values.connection.maxInflights,
-        ssl: this.values.connection.tls_enabled
-          ? this.values.connection.tls
-          : undefined,
-        tlsServerName: this.values.connection.tls_enabled
-          ? this.values.connection.tls?.servername
-          : undefined,
-        sasl: this.values.connection.sasl_enabled
-          ? this.values.connection.sasl
-          : undefined,
-        // Producer options
-        producerId: this.values.producerId,
-        producerEpoch: this.values.producerEpoch,
-        autocreateTopics: this.values.autocreateTopics,
-        idempotent: this.values.idempotent,
-        transactionalId: this.values.transactionalId,
-        acks: this.values.acks
-          ? this.values.acks === 'all'
-            ? ProduceAcks.ALL
-            : this.values.acks === 'no-response'
-              ? ProduceAcks.NO_RESPONSE
-              : ProduceAcks.LEADER
-          : undefined,
-        compression: this.values.compression,
-        repeatOnStaleMetadata: this.values.repeatOnStaleMetadata,
-      });
-
-      this.producer.on('client:broker:connect', () => {
-        this.setStatus(ServiceStatus.started);
-        this.kafka?.link.set('ok', 'Connected');
-        this.communicationLog?.write({
-          direction: 'info',
-          event: 'connect',
-          message: 'Connected',
-        });
-        this.emit('connect');
-      });
-      this.producer.on('client:broker:failed', () => {
-        this.setStatus(ServiceStatus.unhealthy, 'Kafka broker failed');
-        this.kafka?.link.set('error', 'Kafka broker failed');
-        this.communicationLog?.write({
-          direction: 'info',
-          event: 'error',
-          message: 'Kafka broker failed',
-        });
-      });
-      this.producer.on('client:broker:disconnect', () => {
-        if (!this._stopping) {
-          this.setStatus(
-            ServiceStatus.unhealthy,
-            'Kafka broker disconnected unexpectedly',
-          );
-        }
-        this.kafka?.link.set(
-          this._stopping ? 'unknown' : 'warning',
-          'Disconnected',
-        );
-        this.communicationLog?.write({
-          direction: 'info',
-          event: 'disconnect',
-          message: 'Disconnected',
-        });
-        this.emit('disconnect');
-      });
-      if (!isStopped) {
-        await this._startProducer();
-      }
+      await this._configureProducer();
     } catch (err: any) {
       this.logger?.error(err);
       this.setStatus(ServiceStatus.unhealthy, err.message);
     }
   }
 
+  /** A client of the current values, for the next start */
+  protected async _configureProducer(options?: {
+    serializers?: Partial<Serializers<any, any, any, any>>;
+  }) {
+    this.producer = new Producer({
+      ...options,
+      // Client options
+      clientId: this.values.connection.clientId || this._context.path,
+      bootstrapBrokers: this.values.connection.brokers,
+      timeout: this.values.connection.timeout * 1000,
+      retries:
+        this.values.connection.retries < 0
+          ? true
+          : this.values.connection.retries,
+      retryDelay: this.values.connection.retryDelay * 1000,
+      metadataMaxAge: this.values.connection.metadataMaxAge * 1000,
+      connectTimeout: this.values.connection.connectTimeout * 1000,
+      requestTimeout: this.values.connection.requestTimeout * 1000,
+      maxInflights: this.values.connection.maxInflights,
+      ssl: this.values.connection.tls_enabled
+        ? this.values.connection.tls
+        : undefined,
+      tlsServerName: this.values.connection.tls_enabled
+        ? this.values.connection.tls?.servername
+        : undefined,
+      sasl: this.values.connection.sasl_enabled
+        ? this.values.connection.sasl
+        : undefined,
+      // Producer options
+      producerId: this.values.producerId,
+      producerEpoch: this.values.producerEpoch,
+      autocreateTopics: this.values.autocreateTopics,
+      idempotent: this.values.idempotent,
+      transactionalId: this.values.transactionalId,
+      acks: this.values.acks
+        ? this.values.acks === 'all'
+          ? ProduceAcks.ALL
+          : this.values.acks === 'no-response'
+            ? ProduceAcks.NO_RESPONSE
+            : ProduceAcks.LEADER
+        : undefined,
+      compression: this.values.compression,
+      repeatOnStaleMetadata: this.values.repeatOnStaleMetadata,
+    });
+
+    this.producer.on('client:broker:connect', () => {
+      this.setStatus(ServiceStatus.started);
+      this.kafka?.link.set('ok', 'Connected');
+      this.communicationLog?.write({
+        direction: 'info',
+        event: 'connect',
+        message: 'Connected',
+      });
+      this.emit('connect');
+    });
+    this.producer.on('client:broker:failed', () => {
+      this.setStatus(ServiceStatus.unhealthy, 'Kafka broker failed');
+      this.kafka?.link.set('error', 'Kafka broker failed');
+      this.communicationLog?.write({
+        direction: 'info',
+        event: 'error',
+        message: 'Kafka broker failed',
+      });
+    });
+    this.producer.on('client:broker:disconnect', () => {
+      if (!this._stopping) {
+        this.setStatus(
+          ServiceStatus.unhealthy,
+          'Kafka broker disconnected unexpectedly',
+        );
+      }
+      this.kafka?.link.set(
+        this._stopping ? 'unknown' : 'warning',
+        'Disconnected',
+      );
+      this.communicationLog?.write({
+        direction: 'info',
+        event: 'disconnect',
+        message: 'Disconnected',
+      });
+      this.emit('disconnect');
+    });
+    this._closed = false;
+  }
+
   protected async _startProducer(): Promise<void> {
     /* Test connection */
-    await this.producer.listApis().catch(async e => {
-      this.emit('error', e);
-      this.setStatus(ServiceStatus.unhealthy, e.message);
+    const metadata = await this.producer
+      .listApis()
+      .then(() => this.producer.metadata({ topics: [] }))
+      .catch(e => {
+        if (this._stopping) return;
+        this.emit('error', e);
+        this.setStatus(ServiceStatus.unhealthy, e.message);
+      });
+    /* The given ones lead to the cluster's own, which it writes to */
+    if (!metadata) return;
+    await this.requestNetwork({
+      connect: [...metadata.brokers.values()].map(({ host, port }) => ({
+        host,
+        port,
+      })),
+      reason: {
+        en: 'The brokers of its Kafka cluster',
+        tr: "Kafka kümesinin broker'ları",
+      },
     });
   }
 

@@ -156,6 +156,21 @@ export class HL7ClientComponent<
   protected async _start(abortSignal: AbortSignal): Promise<void> {
     await super._start(abortSignal);
     this._stopping = false;
+    /* Of the proxy where there is one: the server is reached by it alone */
+    const { proxy_enabled: proxied, proxy } = this.values;
+    const { host, port } = proxied ? proxy : this.values;
+    await this.requestNetwork({
+      connect: { host: host || '127.0.0.1', port },
+      reason: proxied
+        ? {
+            en: 'The SOCKS proxy to its HL7 server',
+            tr: 'HL7 sunucusuna giden SOCKS proxy',
+          }
+        : {
+            en: 'The HL7 server it connects to',
+            tr: 'Bağlandığı HL7 sunucusu',
+          },
+    });
     this._createClient();
     /*
      * Starting until the first attempt ends: started once connected (the

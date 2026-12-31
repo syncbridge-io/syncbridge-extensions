@@ -68,10 +68,14 @@ The records have `details` set to the tunnel's public address.
 
 ## Status
 
-- Starting: `start()` returns once the local server listens; it does not wait
-  for the tunnel. If the local server cannot listen (the `localPort` is
-  taken), the start fails with `Can't create local listener. <reason>`.
+- `starting`: the local server listens and the tunnel is being opened.
+  `start()` waits for the first attempt to end, 10 seconds at most (or half
+  of the worker's start timeout, when that is shorter). If the local server
+  cannot listen (the `localPort` is taken), the start fails with
+  `Can't create local listener. <reason>`.
 - `started`: the tunnel is open. The component emits `connect` once.
+- `unhealthy` with `The tunnel is not open yet`: ngrok did not answer in that
+  time. The attempt goes on, and the component is `started` when it succeeds.
 - `unhealthy` with `Can't create Ngrok tunnel. <reason>`: ngrok refused the
   tunnel (for example a wrong token) or is unreachable. The component writes
   the error to its log and tries again every 5 seconds, until it is stopped.
@@ -80,6 +84,20 @@ The records have `details` set to the tunnel's public address.
   became `closed`. When the tunnel's status is `connected` again, the
   component is `started`.
 - `stopped`: the tunnel is closed, then the local server.
+
+## Network permission
+
+SyncBridge can hold a worker's network to rules an admin gives. There this
+component asks for `connect.ngrok-agent.com`, port 443, as it starts, with
+its reason. Until an admin allows it, it opens nothing and is `unhealthy`
+with the message `Waiting for permission: ...`, while the rest of the app
+runs; allowed, it goes on by itself. Refused, it stays `unhealthy` until its
+settings change or the worker restarts. Where the network is not held,
+nothing is asked.
+
+The addresses behind that name change, so one a rule does not have yet may
+be refused. If the tunnel does not open although it was allowed, allow TCP
+443 to any address.
 
 ## Example
 

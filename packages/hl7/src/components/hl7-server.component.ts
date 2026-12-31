@@ -53,6 +53,13 @@ export class HL7ServerComponent<
 
   protected async _start(abortSignal: AbortSignal): Promise<void> {
     this._stopping = false;
+    await this.requestNetwork({
+      listen: { port: this.values.port },
+      reason: {
+        en: 'The HL7 messages it receives',
+        tr: 'Aldığı HL7 mesajları',
+      },
+    });
     this._createServer();
     await this.server.listen(this.values.port, this.values.bindInterface);
     await super._start(abortSignal);

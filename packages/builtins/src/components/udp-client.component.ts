@@ -41,6 +41,16 @@ export class UdpClientComponent<
 
   protected async _start(abortSignal: AbortSignal): Promise<void> {
     await super._start(abortSignal);
+    /* Without a port it is told whom to send to as it writes */
+    if (this.values.port)
+      await this.requestNetwork({
+        connect: {
+          host: this.values.host || '127.0.0.1',
+          port: this.values.port,
+          protocol: 'udp',
+        },
+        reason: { en: 'The device it sends to', tr: 'Veri gönderdiği cihaz' },
+      });
     this.socket = dgram.createSocket('udp4') as any;
     let isBroadcastEnabled = false;
     Object.defineProperty(this.socket, 'isBroadcastEnabled', {
@@ -90,10 +100,10 @@ export class UdpClientComponent<
   }
 
   protected async _stop(): Promise<void> {
-    await new Promise<void>(resolve => {
-      if (this.socket) this.socket.close(resolve);
-      else resolve();
-    });
+    const socket = this.socket;
+    /* A socket closes once: none is left for a stop before the next opens */
+    this.socket = undefined as any;
+    if (socket) await new Promise<void>(resolve => socket.close(resolve));
   }
 
   write(data: string | Buffer, port?: number, host?: string): void {
@@ -103,7 +113,9 @@ export class UdpClientComponent<
       throw new Error(
         'You must provide "host" variable to send message over UDP socket',
       );
-    this.socket!.send(data, port, host);
+    if (!this.socket)
+      throw new Error(`Can't write while UDP socket is not open`);
+    this.socket.send(data, port, host);
     const info2 = {
       address: host,
       port: port,

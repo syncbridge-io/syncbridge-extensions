@@ -120,12 +120,29 @@ export class TcpClientComponent<
   protected async _start(abortSignal: AbortSignal): Promise<void> {
     await super._start(abortSignal);
     this._stopping = false;
+    await this._requestNetwork();
     this._createClient();
     this.logger?.info(
       `TCP socket connecting to ${colors.cyan(this._client.host + ':' + this._client.port)}`,
     );
     this._client.connect();
     if (!this._client.connected) this.setStatus(ServiceStatus.unhealthy);
+  }
+
+  /** Of the proxy where there is one: the server is reached by it alone */
+  protected async _requestNetwork(): Promise<void> {
+    const { proxy_enabled: proxied, proxy } = this.values;
+    const { host, port } = proxied ? proxy : this.values;
+    if (!port) return;
+    await this.requestNetwork({
+      connect: { host: host || '127.0.0.1', port },
+      reason: proxied
+        ? {
+            en: 'The SOCKS proxy it connects through',
+            tr: 'Üzerinden bağlandığı SOCKS proxy',
+          }
+        : { en: 'The server it connects to', tr: 'Bağlandığı sunucu' },
+    });
   }
 
   protected async _stop(): Promise<void> {

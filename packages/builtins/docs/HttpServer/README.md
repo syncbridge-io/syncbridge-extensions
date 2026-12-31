@@ -72,6 +72,16 @@ The start fails, and its error is reported, when the server cannot listen.
 When the server is listening, the component logs `Http listener started on`
 the URL.
 
+## Network permission
+
+SyncBridge can hold a worker's network to rules an admin gives. There this
+component asks for the `port` it listens on, as it starts, with its reason.
+Until an admin allows it, it opens nothing and is `unhealthy` with the
+message `Waiting for permission: ...`, while the rest of the app runs;
+allowed, it goes on by itself. Refused, it stays `unhealthy` until its
+settings change or the worker restarts. Where the network is not held,
+nothing is asked.
+
 ## Example
 
 ```ts

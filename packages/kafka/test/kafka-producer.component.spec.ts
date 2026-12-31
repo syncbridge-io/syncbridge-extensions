@@ -22,6 +22,7 @@ describe('KafkaProducerComponent', () => {
   function takeProducer(overrides: Record<string, unknown> = {}) {
     const producer: any = component.producer;
     producer.listApis = async () => [];
+    producer.metadata = async () => ({ brokers: new Map() });
     producer.send = async () => ({ offsets: [] });
     producer.close = async () => undefined;
     return Object.assign(producer, overrides);

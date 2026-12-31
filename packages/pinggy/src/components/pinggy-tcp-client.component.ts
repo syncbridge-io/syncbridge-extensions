@@ -1,6 +1,7 @@
 import { Buffer } from 'node:buffer';
 import net from 'node:net';
 import { clearInterval, clearTimeout } from 'node:timers';
+import { setTimeout as delay } from 'node:timers/promises';
 import { updateErrorMessage } from '@jsopen/objects';
 import { pinggy, TunnelInstance } from '@pinggy/pinggy';
 import { IoClientBaseComponent } from '@syncbridge/builtins';
@@ -8,6 +9,11 @@ import { Component, ServiceStatus, WorkerPermission } from '@syncbridge/common';
 import colors from 'ansi-colors';
 import { noOp } from '../constants.js';
 import { PinggyTcpClientVariables } from './pinggy-tcp-client.variables.js';
+
+/* Where the SDK opens its tunnels: read from its library, it tells it nowhere */
+const TUNNEL_SERVER = { host: 'a.pinggy.io', port: 443 };
+/* How long a start waits for its tunnel, in milliseconds */
+const MAX_OPEN_WAIT = 10000;
 
 @Component({
   displayName: 'Pinggy Tcp Tunnel Client',
@@ -35,6 +41,8 @@ export class PinggyTcpClientComponent<
   protected _retries: number = 0;
   /** Whether the tunnel is open: started and connected are told once */
   protected _tunnelUp = false;
+  /** The attempt whose tunnel is wanted: a stop or a later one ends it */
+  protected _attempt = 0;
 
   @Component.UseVariables()
   declare values: PinggyTcpClientVariables;
@@ -60,6 +68,14 @@ export class PinggyTcpClientComponent<
     await super._start(abortSignal);
     this._stopping = false;
     this._tunnelUp = false;
+    const run = ++this._attempt;
+    await this.requestNetwork({
+      connect: TUNNEL_SERVER,
+      reason: {
+        en: 'The Pinggy service its tunnel goes through',
+        tr: 'Tünelinin geçtiği Pinggy servisi',
+      },
+    });
     if (this._server) {
       this._server.close();
     }
@@ -73,7 +89,7 @@ export class PinggyTcpClientComponent<
     };
 
     this._retries = 0;
-    this._server = await createServer(this.values.localPort, socket => {
+    const server = await createServer(this.values.localPort, socket => {
       // The last connected socket is tunnel agent, we will use it to read and write operations
       if (this._socket) {
         this._socket.off('data', onSocketData);
@@ -89,11 +105,45 @@ export class PinggyTcpClientComponent<
       );
       throw error;
     });
-    this._startPinggy().catch(noOp);
+    // Stopped, or started anew, as it began to listen
+    if (run !== this._attempt) {
+      server.close();
+      return;
+    }
+    this._server = server;
+    await this._firstAttempt(this._startPinggy(), abortSignal);
+  }
+
+  /**
+   * Starting until the first attempt ends: started once the tunnel is open,
+   * unhealthy when it fails, or is not open in time: it is tried on. The wait
+   * is bounded, so it never turns into a start timeout of the worker.
+   */
+  protected async _firstAttempt(
+    attempt: Promise<void>,
+    abortSignal: AbortSignal,
+  ): Promise<void> {
+    const current = this._attempt;
+    const { startMaxWaitMs } = this._context;
+    const wait = Math.min(MAX_OPEN_WAIT, (startMaxWaitMs || Infinity) / 2);
+    const waited = new AbortController();
+    await Promise.race([
+      attempt,
+      delay(wait, undefined, {
+        signal: AbortSignal.any([abortSignal, waited.signal]),
+        ref: false,
+      }),
+    ])
+      .catch(noOp)
+      .finally(() => waited.abort());
+    if (this._tunnelUp || abortSignal.aborted) return;
+    if (current !== this._attempt) return;
+    this.setStatus(ServiceStatus.unhealthy, 'The tunnel is not open yet');
   }
 
   protected async _stop(): Promise<void> {
     this._stopping = true;
+    this._attempt++;
     this._tunnelUp = false;
     clearInterval(this._tunnelHealthcheckTimer);
     clearTimeout(this._reconnectTimer);
@@ -127,6 +177,7 @@ export class PinggyTcpClientComponent<
   }
 
   protected async _startPinggy() {
+    const attempt = ++this._attempt;
     /** Close previous tunnels */
     if (this._tunnel) {
       this.logger?.debug('Closing previous tunnel');
@@ -144,14 +195,16 @@ export class PinggyTcpClientComponent<
         reconnectInterval: 5,
         maxReconnectAttempts: Number.MAX_SAFE_INTEGER,
       });
-      // Stopped while the tunnel was being opened: nothing would close it
-      if (this._stopping) {
+      // Stopped or changed while it was being opened: nothing would close it
+      if (attempt !== this._attempt) {
         await tunnel.stop().catch(noOp);
         return;
       }
       this._tunnel = tunnel;
       this._retries = 0;
       tunnel.setTunnelErrorCallback(payload => {
+        // Of a former tunnel, once another is wanted
+        if (attempt !== this._attempt && !this._stopping) return;
         const { errorNo, error, recoverable } = payload;
         const err: any = new Error(error);
         err.code = errorNo;
@@ -166,14 +219,16 @@ export class PinggyTcpClientComponent<
       });
 
       const urls = await tunnel.urls();
+      if (attempt !== this._attempt) return;
       this._urls = urls;
       await this.tunnelHealthCheck();
+      if (attempt !== this._attempt) return;
       this._onTunnelUp();
       this.logger?.info(
         `Tunnel started: tcp://${colors.blueBright(urls.join(', '))}`,
       );
     } catch (err: any) {
-      if (this._stopping) return;
+      if (attempt !== this._attempt) return;
       this._retries++;
       this.logger?.error(
         `Can't create tunnel. ${err?.message}\n` +

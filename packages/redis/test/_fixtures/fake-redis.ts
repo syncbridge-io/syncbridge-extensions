@@ -9,6 +9,8 @@ export class FakeRedis {
   connections = 0;
   /** Answers to Sentinel's `get-master-addr-by-name`: where the master is */
   master?: { host: string; port: number };
+  /** Answers to Sentinel's `slaves` */
+  replicas: { host: string; port: number }[] = [];
   private readonly sockets = new Set<net.Socket>();
   private readonly server = net.createServer(socket => this.accept(socket));
 
@@ -57,6 +59,13 @@ export class FakeRedis {
     const name = command[0].toUpperCase();
     if (name === 'INFO')
       return bulk('# Server\r\nredis_version:7.0.0\r\nloading:0\r\n');
+    if (name === 'SENTINEL' && command[1] === 'slaves')
+      return `*${this.replicas.length}\r\n${this.replicas
+        .map(
+          ({ host, port }) =>
+            `*4\r\n${['ip', host, 'port', String(port)].map(bulk).join('')}`,
+        )
+        .join('')}`;
     if (name === 'SENTINEL' && this.master)
       return `*2\r\n${bulk(this.master.host)}${bulk(String(this.master.port))}`;
     if (name === 'ROLE') return `*3\r\n${bulk('master')}:0\r\n*0\r\n`;

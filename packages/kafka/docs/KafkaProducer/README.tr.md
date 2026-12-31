@@ -7,8 +7,9 @@ mesaj yazması gerekiyorsa bu bileşeni kullanın. Uygulama
 ## Ayarları değiştirmek
 
 Bileşen çalışırken bütün bağlantı ayarları değişebilir. Bileşen o zaman
-istemcisini kapatır ve yenisini oluşturur. Çalışıyorduysa yeniden başlar; bu
-sırada durumu `starting` olur. Durdurulmuş bir bileşen durmuş olarak kalır.
+istemcisini kapatır ve yenisini oluşturur. Çalışıyorduysa yeniden başlar.
+Durdurulmuş bir bileşen durmuş olarak kalır, yeni ayarları bir sonraki
+başlangıcında kullanır.
 
 ## Olaylar
 
@@ -81,6 +82,21 @@ export class MyApp extends AppBase {
 - Stopped: istemci kapanmıştır. Durdurma sırasında bağlantının kopması
   beklenen bir durumdur. Bileşeni unhealthy yapmaz.
 
+## Ağ izni
+
+SyncBridge bir worker'ın ağını yöneticinin verdiği kurallarla
+sınırlayabilir. Böyle bir worker'da bu bileşen başlarken `brokers`
+listesindeki sunucular için, nedenini de yazarak izin ister. Yönetici izin
+verene kadar hiçbir şey açmaz. Durumu `unhealthy`, mesajı
+`Waiting for permission: ...` olur; uygulamanın geri kalanı çalışır. İzin
+verilince kendiliğinden devam eder. Reddedilirse ayarları değişene ya da
+worker yeniden başlayana kadar `unhealthy` kalır. Ağ sınırlanmıyorsa hiçbir
+şey sorulmaz.
+
+İzin verilince bunlardan kümedeki broker'ları öğrenir, sonra onlar için de
+izin ister: mesajlar onların üzerinden geçer. Sonradan eklenen bir broker
+için, bileşen yeniden başlayana kadar izin istenmez.
+
 ## Örnek
 
 ```ts
@@ -104,5 +120,4 @@ export class OrderPublisherApp extends AppBase {
 
 ## Notlar
 
-- Bir ayar değişince istemci kapanır ve yenisi oluşturulur. Bu sırada
-  bileşen `starting` durumundadır.
+- Bir ayar değişince istemci kapanır ve yenisi oluşturulur.

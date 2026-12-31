@@ -37,6 +37,9 @@ describe('Kafka dashboard', () => {
     const app = await createApp();
     const consumer = app.consumer;
     const stream = new EventEmitter();
+    (consumer.consumer as any).metadata = async () => ({
+      brokers: new Map(),
+    });
     (consumer.consumer as any).consume = async () => stream;
     expect(env.dashboard(app, 'consumer/kafka/link')).toMatchObject({
       value: { status: 'unknown', text: 'Not connected' },
@@ -118,6 +121,9 @@ describe('Kafka dashboard', () => {
     expect(producer.glance).toEqual({ text: '127.0.0.1:1' });
 
     const stream = new EventEmitter();
+    (consumer.consumer as any).metadata = async () => ({
+      brokers: new Map(),
+    });
     (consumer.consumer as any).consume = async () => stream;
     await (consumer as any)._startConsumer();
     stream.emit('data', { topic: 'orders', partition: 0, offset: 1n });

@@ -136,6 +136,13 @@ export class HttpServerComponent<
 
   // eslint-disable-next-line @typescript-eslint/no-unused-vars
   protected async _start(abortSignal: AbortSignal): Promise<void> {
+    await this.requestNetwork({
+      listen: { port: this.values.port },
+      reason: {
+        en: 'The HTTP requests it answers',
+        tr: 'Yanıtladığı HTTP istekleri',
+      },
+    });
     return new Promise((resolve, reject) => {
       const onListening = () => {
         this.server.removeListener('error', onError);

@@ -17,6 +17,7 @@ import {
   UseDashboard,
 } from '@syncbridge/common';
 import { noOp } from '../constants.js';
+import { brokerAddress } from '../utils/broker-address.js';
 import {
   COMMUNICATION_CHANNEL,
   messageData,
@@ -42,6 +43,8 @@ export class KafkaConsumerComponent<
   TEvents extends KafkaConsumerComponent.Events = KafkaConsumerComponent.Events,
 > extends ComponentBase<TEvents> {
   protected _stopping?: boolean;
+  /* Its client is closed, or of former values */
+  protected _closed?: boolean;
   declare consumer: Consumer;
   declare stream: MessagesStream<any, any, any, any>;
 
@@ -90,21 +93,39 @@ export class KafkaConsumerComponent<
       this._perMinute.failed.add();
       this._renewActivity();
     });
-    this.on('values-updated', async () => {
-      await this._configureConsumer();
+    this.on('values-updated', () => {
+      /* The next start makes its client of them */
+      this._closed = true;
+      return this._restart().catch(err => {
+        this.logger?.error(err);
+        this.setStatus(ServiceStatus.unhealthy, err.message);
+      });
     });
-    await this._configureConsumer();
+    await this._createConsumer();
   }
 
   protected async _start(abortSignal: AbortSignal): Promise<void> {
     await super._start(abortSignal);
     this._stopping = false;
+    await this.requestNetwork({
+      connect: (this.values.connection.brokers ?? []).map(brokerAddress),
+      reason: {
+        en: 'The Kafka brokers it uses',
+        tr: "Kullandığı Kafka broker'ları",
+      },
+    });
+    /* Closed as it stopped, it never opens again */
+    if (this._closed || !this.consumer) await this._createConsumer();
+    if (!this.consumer) return;
     await this._startConsumer();
   }
 
   protected async _stop(): Promise<void> {
     this._stopping = true;
-    await this.stream?.close().catch(noOp);
+    this._closed = true;
+    const stream = this.stream;
+    this.stream = undefined as any;
+    await stream?.close().catch(noOp);
     await this.consumer?.close();
     return super._stop();
   }
@@ -114,104 +135,122 @@ export class KafkaConsumerComponent<
     await this.consumer?.close(true).catch(noOp);
   }
 
-  protected async _configureConsumer() {
-    const isStopped = this.stopped;
-    if (!isStopped) this.setStatus(ServiceStatus.starting);
+  /** Its client; none, and unhealthy telling why, of settings it refuses */
+  protected async _createConsumer(): Promise<void> {
+    this.consumer = undefined as any;
     try {
-      // The old client's disconnect is expected, not a failure
-      this._stopping = true;
-      await this.stream?.close().catch(noOp);
-      await this.consumer?.close();
-      this._stopping = isStopped;
-      this.consumer = new Consumer({
-        // Client options
-        clientId: this.values.connection.clientId || this._context.path,
-        bootstrapBrokers: this.values.connection.brokers,
-        timeout: this.values.connection.timeout * 1000,
-        retries:
-          this.values.connection.retries < 0
-            ? true
-            : this.values.connection.retries,
-        retryDelay: this.values.connection.retryDelay * 1000,
-        metadataMaxAge: this.values.connection.metadataMaxAge * 1000,
-        connectTimeout: this.values.connection.connectTimeout * 1000,
-        requestTimeout: this.values.connection.requestTimeout * 1000,
-        maxInflights: this.values.connection.maxInflights,
-        ssl: this.values.connection.tls_enabled
-          ? this.values.connection.tls
-          : undefined,
-        tlsServerName: this.values.connection.tls_enabled
-          ? this.values.connection.tls?.servername
-          : undefined,
-        sasl: this.values.connection.sasl_enabled
-          ? this.values.connection.sasl
-          : undefined,
-        // Consumer options
-        groupId: this.values.groupId,
-        groupInstanceId: this.values.groupInstanceId,
-        autocommit: this.values.autocommit,
-        autocreateTopics: this.values.autocreateTopics,
-        minBytes: this.values.minBytes,
-        maxBytes: this.values.maxBytes,
-        maxWaitTime: this.values.maxWaitTime * 1000,
-        isolationLevel:
-          this.values.isolationLevel === 'read-committed'
-            ? FetchIsolationLevels.READ_COMMITTED
-            : FetchIsolationLevels.READ_UNCOMMITTED,
-        highWaterMark: this.values.highWaterMark,
-        sessionTimeout: this.values.sessionTimeout * 1000,
-        rebalanceTimeout: this.values.rebalanceTimeout * 1000,
-        heartbeatInterval: this.values.heartbeatInterval * 1000,
-        groupProtocol: this.values.groupProtocol,
-      });
-
-      this.consumer.on('client:broker:connect', () => {
-        this.setStatus(ServiceStatus.started);
-        this.kafka?.link.set('ok', 'Connected');
-        this.communicationLog?.write({
-          direction: 'info',
-          event: 'connect',
-          message: 'Connected',
-        });
-        this.emit('connect');
-      });
-      this.consumer.on('client:broker:failed', () => {
-        this.setStatus(ServiceStatus.unhealthy, 'Kafka broker failed');
-        this.kafka?.link.set('error', 'Kafka broker failed');
-        this.communicationLog?.write({
-          direction: 'info',
-          event: 'error',
-          message: 'Kafka broker failed',
-        });
-      });
-      this.consumer.on('client:broker:disconnect', () => {
-        if (!this._stopping) {
-          this.setStatus(
-            ServiceStatus.unhealthy,
-            'Kafka broker disconnected unexpectedly',
-          );
-        }
-        this.kafka?.link.set(
-          this._stopping ? 'unknown' : 'warning',
-          'Disconnected',
-        );
-        this.communicationLog?.write({
-          direction: 'info',
-          event: 'disconnect',
-          message: 'Disconnected',
-        });
-        this.emit('disconnect');
-      });
-      if (!isStopped) {
-        await this._startConsumer();
-      }
+      await this._configureConsumer();
     } catch (err: any) {
       this.logger?.error(err);
       this.setStatus(ServiceStatus.unhealthy, err.message);
     }
   }
 
+  /** A client of the current values, for the next start */
+  protected async _configureConsumer(): Promise<void> {
+    this.consumer = new Consumer({
+      // Client options
+      clientId: this.values.connection.clientId || this._context.path,
+      bootstrapBrokers: this.values.connection.brokers,
+      timeout: this.values.connection.timeout * 1000,
+      retries:
+        this.values.connection.retries < 0
+          ? true
+          : this.values.connection.retries,
+      retryDelay: this.values.connection.retryDelay * 1000,
+      metadataMaxAge: this.values.connection.metadataMaxAge * 1000,
+      connectTimeout: this.values.connection.connectTimeout * 1000,
+      requestTimeout: this.values.connection.requestTimeout * 1000,
+      maxInflights: this.values.connection.maxInflights,
+      ssl: this.values.connection.tls_enabled
+        ? this.values.connection.tls
+        : undefined,
+      tlsServerName: this.values.connection.tls_enabled
+        ? this.values.connection.tls?.servername
+        : undefined,
+      sasl: this.values.connection.sasl_enabled
+        ? this.values.connection.sasl
+        : undefined,
+      // Consumer options
+      groupId: this.values.groupId,
+      groupInstanceId: this.values.groupInstanceId,
+      autocommit: this.values.autocommit,
+      autocreateTopics: this.values.autocreateTopics,
+      minBytes: this.values.minBytes,
+      maxBytes: this.values.maxBytes,
+      maxWaitTime: this.values.maxWaitTime * 1000,
+      isolationLevel:
+        this.values.isolationLevel === 'read-committed'
+          ? FetchIsolationLevels.READ_COMMITTED
+          : FetchIsolationLevels.READ_UNCOMMITTED,
+      highWaterMark: this.values.highWaterMark,
+      sessionTimeout: this.values.sessionTimeout * 1000,
+      rebalanceTimeout: this.values.rebalanceTimeout * 1000,
+      heartbeatInterval: this.values.heartbeatInterval * 1000,
+      groupProtocol: this.values.groupProtocol,
+    });
+
+    this.consumer.on('client:broker:connect', () => {
+      this.setStatus(ServiceStatus.started);
+      this.kafka?.link.set('ok', 'Connected');
+      this.communicationLog?.write({
+        direction: 'info',
+        event: 'connect',
+        message: 'Connected',
+      });
+      this.emit('connect');
+    });
+    this.consumer.on('client:broker:failed', () => {
+      this.setStatus(ServiceStatus.unhealthy, 'Kafka broker failed');
+      this.kafka?.link.set('error', 'Kafka broker failed');
+      this.communicationLog?.write({
+        direction: 'info',
+        event: 'error',
+        message: 'Kafka broker failed',
+      });
+    });
+    this.consumer.on('client:broker:disconnect', () => {
+      if (!this._stopping) {
+        this.setStatus(
+          ServiceStatus.unhealthy,
+          'Kafka broker disconnected unexpectedly',
+        );
+      }
+      this.kafka?.link.set(
+        this._stopping ? 'unknown' : 'warning',
+        'Disconnected',
+      );
+      this.communicationLog?.write({
+        direction: 'info',
+        event: 'disconnect',
+        message: 'Disconnected',
+      });
+      this.emit('disconnect');
+    });
+    this._closed = false;
+  }
+
   protected async _startConsumer(): Promise<void> {
+    const onError = (e: Error) => {
+      if (this._stopping) return;
+      this.emit('error', e);
+      this.setStatus(ServiceStatus.unhealthy, e.message);
+    };
+    const metadata = await this.consumer
+      .metadata({ topics: [] })
+      .catch(onError);
+    /* The given ones lead to the cluster's own, which it reads from */
+    if (!metadata) return;
+    await this.requestNetwork({
+      connect: [...metadata.brokers.values()].map(({ host, port }) => ({
+        host,
+        port,
+      })),
+      reason: {
+        en: 'The brokers of its Kafka cluster',
+        tr: "Kafka kümesinin broker'ları",
+      },
+    });
     await Promise.resolve()
       .then(async () => {
         this.stream = await this.consumer.consume({
@@ -223,16 +262,9 @@ export class KafkaConsumerComponent<
         this.stream.on('data', message => {
           this._onMessage(message).catch(e => this.emit('error', e));
         });
-        this.stream.on('error', e => {
-          if (this._stopping) return;
-          this.emit('error', e);
-          this.setStatus(ServiceStatus.unhealthy, e.message);
-        });
+        this.stream.on('error', onError);
       })
-      .catch(async e => {
-        this.emit('error', e);
-        this.setStatus(ServiceStatus.unhealthy, e.message);
-      });
+      .catch(onError);
   }
 
   protected async _onMessage(message: Message<any, any, any, any>) {

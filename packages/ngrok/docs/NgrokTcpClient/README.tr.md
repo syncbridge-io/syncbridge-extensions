@@ -67,10 +67,13 @@ kayıtlarını 14 gün saklar. Profilin günlük ayarlarından açılır. Kayıt
 
 ## Durum
 
-- `starting`: `start()`, yerel sunucu dinlemeye başlayınca döner; tüneli
-  beklemez. Yerel sunucu dinleyemezse (`localPort` kullanımdaysa) başlatma
-  `Can't create local listener. <reason>` hatasıyla başarısız olur.
+- `starting`: yerel sunucu dinliyor, tünel açılıyor. `start()` ilk denemenin
+  bitmesini en çok 10 saniye bekler (worker'ın başlatma süresinin yarısı daha
+  kısaysa o kadar). Yerel sunucu dinleyemezse (`localPort` kullanımdaysa)
+  başlatma `Can't create local listener. <reason>` hatasıyla başarısız olur.
 - `started`: tünel açık. Bileşen bir kez `connect` yayar.
+- `The tunnel is not open yet` mesajıyla `unhealthy`: ngrok bu sürede yanıt
+  vermedi. Deneme sürer, başarılı olunca bileşen `started` olur.
 - `Can't create Ngrok tunnel. <reason>` mesajıyla `unhealthy`: ngrok tüneli
   reddetti (örneğin token yanlış) ya da ngrok'a ulaşılamıyor. Bileşen hatayı
   günlüğüne yazar ve durdurulana kadar 5 saniyede bir yeniden dener. Bir
@@ -79,6 +82,21 @@ kayıtlarını 14 gün saklar. Profilin günlük ayarlarından açılır. Kayıt
   durumu `closed` oldu. Tünelin durumu yeniden `connected` olunca bileşen
   `started` olur.
 - `stopped`: önce tünel, sonra yerel sunucu kapanır.
+
+## Ağ izni
+
+SyncBridge bir worker'ın ağını yöneticinin verdiği kurallarla
+sınırlayabilir. Böyle bir worker'da bu bileşen başlarken
+`connect.ngrok-agent.com` adresi (port 443) için, nedenini de yazarak izin
+ister. Yönetici izin verene kadar hiçbir şey açmaz. Durumu `unhealthy`,
+mesajı `Waiting for permission: ...` olur; uygulamanın geri kalanı çalışır.
+İzin verilince kendiliğinden devam eder. Reddedilirse ayarları değişene ya
+da worker yeniden başlayana kadar `unhealthy` kalır. Ağ sınırlanmıyorsa
+hiçbir şey sorulmaz.
+
+Bu adın arkasındaki IP adresleri değişir; kuralda henüz olmayan bir adres
+reddedilebilir. İzin verildiği halde tünel açılmıyorsa her adrese TCP 443
+için izin verin.
 
 ## Örnek
 

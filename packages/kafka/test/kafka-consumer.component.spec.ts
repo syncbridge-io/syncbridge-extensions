@@ -39,6 +39,7 @@ describe('KafkaConsumerComponent', () => {
   function takeConsumer() {
     const consumer: any = component.consumer;
     stream = new FakeStream();
+    consumer.metadata = async () => ({ brokers: new Map() });
     consumer.consume = async () => stream;
     consumer.close = async () => undefined;
     return consumer;

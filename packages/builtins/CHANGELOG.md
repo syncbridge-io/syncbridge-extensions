@@ -1,7 +1,15 @@
 # Changelog
 
 
-<!-- rman:documented-up-to c8020e376da63afc971de226d25833942668f005 -->
+<!-- rman:documented-up-to 78b03e663699a9bcaa86aa4ebae6dd43d656c81b -->
+
+## @syncbridge/builtins@2.7.0 (2026-12-31)
+
+### ✨ Features
+
+- **builtins:** ask for the network permission a component needs as it starts (f369470)
+
+---
 
 ## @syncbridge/builtins@2.6.1 (2026-12-26)
 

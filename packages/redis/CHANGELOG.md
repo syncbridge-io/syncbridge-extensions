@@ -1,7 +1,19 @@
 # Changelog
 
 
-<!-- rman:documented-up-to 7be5a943d233ce54c35b2cf74dc5742f42822fdf -->
+<!-- rman:documented-up-to 78b03e663699a9bcaa86aa4ebae6dd43d656c81b -->
+
+## @syncbridge/redis@2.6.0 (2026-12-31)
+
+### ✨ Features
+
+- **redis:** ask for the network permission a component needs as it starts (8375197)
+
+### 🐛 Bug Fixes
+
+- **redis:** ask for nothing more once stopped during the Sentinel lookup (ba30dd1)
+
+---
 
 ## @syncbridge/redis@2.4.1 (2026-12-17)
 

@@ -1,7 +1,19 @@
 # Changelog
 
 
-<!-- rman:documented-up-to a4283c3a774f83ae690eedeafc3a4c67a6b0d894 -->
+<!-- rman:documented-up-to 78b03e663699a9bcaa86aa4ebae6dd43d656c81b -->
+
+## @syncbridge/sqb@2.6.0 (2026-12-31)
+
+### ✨ Features
+
+- **sqb:** ask for the network permission a component needs as it starts (964759b)
+
+### 🐛 Bug Fixes
+
+- **sqb:** ask for the port PostgreSQL's driver takes for each server of a list (0d2f466)
+
+---
 
 ## @syncbridge/sqb@2.4.2 (2026-12-18)
 

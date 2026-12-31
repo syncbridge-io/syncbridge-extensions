@@ -1,7 +1,20 @@
 # Changelog
 
 
-<!-- rman:documented-up-to 7be5a943d233ce54c35b2cf74dc5742f42822fdf -->
+<!-- rman:documented-up-to 78b03e663699a9bcaa86aa4ebae6dd43d656c81b -->
+
+## @syncbridge/ngrok@2.5.0 (2026-12-31)
+
+### ✨ Features
+
+- **ngrok:** ask for the network permission a component needs as it starts (5f6624a)
+
+### 🐛 Bug Fixes
+
+- **ngrok:** be started once the tunnel is open, not before (b94ad9a)
+- **ngrok:** close the tunnel of former settings when they change as it opens (38e1472)
+
+---
 
 ## @syncbridge/ngrok@2.3.1 (2026-12-17)
 
